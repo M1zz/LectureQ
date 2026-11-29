@@ -124,21 +124,18 @@ struct PaywallView: View {
     // MARK: 칸
 
     private var freeCard: some View {
-        card(.free, tagline: "강의 10개까지, 질문을 남기고 답을 찾아 배운 점으로 정리해 보세요.") {
+        card(.free) {
             EmptyView()
         }
     }
 
     private func paidCard(_ tier: LectureQTier) -> some View {
-        let tagline: LocalizedStringKey = tier == .plus
-            ? "강의 수 걱정 없이, AI 프롬프트 다섯 단계 전부."
-            : "생각이 뻗어 간 지도와, 대화 기록을 바로 가져오기까지."
-        return card(tier, tagline: tagline) {
+        card(tier) {
             purchaseArea(tier)
         }
     }
 
-    private func card<Footer: View>(_ tier: LectureQTier, tagline: LocalizedStringKey,
+    private func card<Footer: View>(_ tier: LectureQTier,
                                     @ViewBuilder footer: () -> Footer) -> some View {
         let current = purchases.tier == tier
         let included = purchases.tier > tier && tier != .free
@@ -157,10 +154,6 @@ struct PaywallView: View {
                         .background(Color.accentColor, in: Capsule())
                 }
             }
-            Text(tagline)
-                .scaledFont(.body)
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
             Spacer(minLength: 0)
             if current {
                 Label("지금 쓰는 중", systemImage: "checkmark.seal.fill")
