@@ -22,10 +22,6 @@ struct GraphContainerView: View {
                 Text("그래프")
                     .scaledFont(.headline)
                     .accessibilityAddTraits(.isHeader)
-                Text(lecture.title)
-                    .scaledFont(.subheadline)
-                    .foregroundStyle(.secondary)
-                    .lineLimit(1)
                 Spacer()
                 legend
                 zoomControls

@@ -429,10 +429,6 @@ struct ContentView: View {
                 .keyboardShortcut("0", modifiers: .command)
             }
 
-            Divider()
-
-            Link("AI로 답 찾기 가이드", destination: SiteURL.page("ai-guide.html"))
-
             #if !os(macOS)
             // Mac 은 앱 메뉴 ▸ 설정… (⌘,)
             Divider()
