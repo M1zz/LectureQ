@@ -58,6 +58,11 @@ struct QuickCaptureView: View {
         .onAppear {
             focused = true
             if timeMark.isEmpty { timeMark = timeMarkString() }   // 열 때 지금 시각으로 채움
+            // 다른 앱에서 넘어온 글이 있으면 채워서 연다.
+            if text.isEmpty, !CaptureRequest.shared.draft.isEmpty {
+                text = CaptureRequest.shared.draft
+                CaptureRequest.shared.draft = ""
+            }
             #if DEBUG
             if DemoMode.isOn {
                 timeMark = DemoMode.captureTimeMark

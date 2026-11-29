@@ -10,6 +10,8 @@ final class CaptureRequest: ObservableObject {
     static let shared = CaptureRequest()
     /// "질문 추가" — 입력창을 연다.
     @Published var isPending = false
+    /// 다른 앱(장표스냅)이 넘긴 글. 입력창이 열릴 때 한 번 채우고 비운다 — 저장은 사용자가 누른다.
+    var draft = ""
     /// Spotlight · Siri 에서 고른 질문 — 그 강의와 질문을 연다.
     @Published var openQuestionID: UUID?
 }

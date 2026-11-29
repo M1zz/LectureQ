@@ -17,6 +17,7 @@ struct QuestionDetailView: View {
     @State private var purchases = PurchaseManager.shared
     @State private var paywallFeature: ProFeature?
     @Environment(\.fontScale) private var fontScale
+    @Environment(\.openURL) private var openURL
 
     var body: some View {
         ScrollView {
@@ -152,6 +153,33 @@ struct QuestionDetailView: View {
                             .allowsHitTesting(false)
                     }
                 }
+
+            // 배운 점으로 정리된 답은 이어생각에서 새 생각의 출발 문장이 된다.
+            if question.isResolved, question.isLearned, !learnedText.isEmpty {
+                Button("이어생각에서 이어 생각하기") { continueInThinkFlow() }
+                    .linkButtonStyle()
+                    .scaledFont(.caption)
+            }
+        }
+    }
+
+    private var learnedText: String {
+        question.answer.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    /// 배운 점을 이어생각의 새 생각으로 넘긴다 (thinkflow://handoff/thought?text=…).
+    /// 이어생각은 채워진 새 글 화면만 열고 저장은 사용자가 한다. 앱이 없으면 App Store 를 연다.
+    private func continueInThinkFlow() {
+        var link = URLComponents()
+        link.scheme = "thinkflow"
+        link.host = "handoff"
+        link.path = "/thought"
+        link.queryItems = [URLQueryItem(name: "text", value: String(learnedText.prefix(300)))]
+        guard let url = link.url else { return }
+        openURL(url) { accepted in
+            if !accepted, let store = URL(string: "https://apps.apple.com/app/id6779270691") {
+                openURL(store)
+            }
         }
     }
 

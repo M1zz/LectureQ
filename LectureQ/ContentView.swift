@@ -281,6 +281,7 @@ struct ContentView: View {
             restoreSelection()
             presentOnboardingIfNeeded()
         }
+        .onOpenURL { handleHandoff($0) }
         .onReceive(captureRequest.$isPending) { pending in
             guard pending else { return }
             captureRequest.isPending = false
@@ -500,9 +501,25 @@ struct ContentView: View {
         }
     }
 
+    /// com.lectureq.lectureq://handoff/question?text=…&lecture=… — 다른 앱(장표스냅)이 넘긴 글로 질문 입력창을 연다.
+    /// 값은 한 줄로 잇고 길이를 자른다. 적던 질문이 있으면 덮지 않는다.
+    private func handleHandoff(_ url: URL) {
+        guard url.host == "handoff", url.path == "/question", !showQuickCapture else { return }
+        let items = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems ?? []
+        func value(_ name: String, limit: Int) -> String {
+            let raw = items.first(where: { $0.name == name })?.value ?? ""
+            return String(raw.split(whereSeparator: \.isWhitespace).joined(separator: " ").prefix(limit))
+        }
+        let text = value("text", limit: 300)
+        guard !text.isEmpty else { return }
+        openCaptureFromShortcut(draft: text, lectureName: value("lecture", limit: 80))
+    }
+
     /// 단축어 "질문 추가": ⌘⇧N 과 같은 입력창을 연다. 강의가 하나도 없으면 먼저 하나 만든다
     /// (강의 없이 연 입력창은 저장할 곳이 없다). 열려 있던 다른 창(안내·요약 등)은 닫고 연다.
-    private func openCaptureFromShortcut() {
+    /// 다른 앱이 넘긴 글(`draft`)도 같은 문으로 들어온다 — 앱 밖에서 입력창을 여는 일이라 잠금도 같다.
+    /// 같은 이름의 강의가 있으면 그 강의에 적고, 없으면 지금 강의에 발표 이름을 앞에 붙여 적는다.
+    private func openCaptureFromShortcut(draft: String = "", lectureName: String = "") {
         let hadSheet = showOnboarding || showGraph || showSummary || showTimeline || showState || paywallFeature != nil
         if showOnboarding { hasSeenOnboarding = true }
         showOnboarding = false
@@ -519,6 +536,12 @@ struct ContentView: View {
             return
         }
         if lectures.isEmpty { addLectureQuick() }
+        if let lecture = lectures.first(where: { !lectureName.isEmpty && $0.title == lectureName }) {
+            selectedLecture = lecture
+            captureRequest.draft = draft
+        } else {
+            captureRequest.draft = lectureName.isEmpty ? draft : "\(lectureName) · \(draft)"
+        }
         // 닫히는 시트와 겹치면 새 시트가 뜨지 않으므로, 닫힌 뒤에 연다.
         DispatchQueue.main.asyncAfter(deadline: .now() + (hadSheet ? 0.4 : 0)) {
             showQuickCapture = true
