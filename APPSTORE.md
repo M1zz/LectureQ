@@ -87,7 +87,7 @@ Capture questions as you learn
 
 ### 키워드
 
-study,class,seminar,course,exam,student,learning,college,review,mindmap,timeline,prompt,webinar,Mac
+seminar,mindmap,timeline,prompt,webinar,workshop,reflection,syllabus,tutorial,recap,followup,ponder
 
 ### 프로모션 텍스트
 
@@ -231,7 +231,7 @@ LectureQ：听课提问笔记
 
 ### 키워드
 
-学习,考试,复习,研讨会,网课,大学,考研,自学,考证,思维导图,时间线,总结,提示词,课堂,记录,备忘,讲座,资格考试,知识管理,作业,在线课程,学习笔记,问答,复盘,错题本,自习,学生
+时间线,提示词,讲座,复盘,知识点,思考,知识卡片,学术,研讨会
 
 ### 프로모션 텍스트
 
@@ -375,7 +375,7 @@ LectureQ：授業の疑問ノート
 
 ### 키워드
 
-勉強,学習,試験,資格,復習,セミナー,大学,大学院,独学,メモ,マインドマップ,年表,要約,プロンプト,授業,講座,オンライン講座,宿題,Q&A,質疑応答,レポート,予習,社会人,自習
+復習,セミナー,大学院,マインドマップ,年表,プロンプト,社会人,自習,大学生,振り返り,板書,学会,気づき,ゼミ,卒論,質疑応答
 
 ### 프로모션 텍스트
 
