@@ -7,7 +7,7 @@ DeployBar 가 배포할 때 이 파일을 읽어 App Store 페이지에 올린�
 
 ### 이름
 
-질문노트
+질문노트 - 수업 필기와 복습
 
 ### 부제
 
@@ -15,7 +15,7 @@ DeployBar 가 배포할 때 이 파일을 읽어 App Store 페이지에 올린�
 
 ### 키워드
 
-질의응답,강의질문,강의필기,공부노트,학습노트,마인드맵,세미나노트,학습회고,강연메모,꼬리질문,질문정리,질문리스트,수업노트,메타인지,마크다운,학습일지,궁금한점,질문목록,강의복습
+질의응답,공부노트,학습노트,마인드맵,세미나노트,학습회고,강연메모,꼬리질문,질문정리,메타인지,마크다운,학습일지,궁금한점,인강,대학생,시험공부,예습,요약,스터디,자습,독학,대학원
 
 ### 프로모션 텍스트
 
@@ -231,7 +231,7 @@ LectureQ：听课提问笔记
 
 ### 키워드
 
-时间线,提示词,讲座,复盘,知识点,思考,知识卡片,学术,研讨会
+学习,考试,复习,网课,大学,考研,自学,思维导图,时间线,提示词,讲座,复盘,知识点,思考,学术,研讨会,总结,课堂,备忘,知识管理,作业,问答,学生,预习,自习,研究生,论文,公开课,学习方法
 
 ### 프로모션 텍스트
 
@@ -303,7 +303,7 @@ LectureQ：上課提問筆記
 
 ### 키워드
 
-學習,考試,複習,研討會,線上課程,大學,研究所,自學,證照,心智圖,時間軸,總結,提示詞,課堂,記錄,備忘,講座,知識管理,作業,學習筆記,問答,復盤,錯題本,自習,學生
+學習,考試,複習,研討會,線上課程,大學,研究所,自學,證照,心智圖,時間軸,總結,提示詞,課堂,記錄,備忘,講座,知識管理,作業,問答,復盤,錯題本,自習,學生,預習,論文,公開課,學術,思考
 
 ### 프로모션 텍스트
 
@@ -375,7 +375,7 @@ LectureQ：授業の疑問ノート
 
 ### 키워드
 
-復習,セミナー,大学院,マインドマップ,年表,プロンプト,社会人,自習,大学生,振り返り,板書,学会,気づき,ゼミ,卒論,質疑応答
+復習,セミナー,大学院,マインドマップ,年表,プロンプト,社会人,自習,大学生,振り返り,板書,学会,気づき,ゼミ,卒論,質疑応答,勉強,試験,テスト,講座,資格,大学,学習,メモ,まとめ,予習,質問
 
 ### 프로모션 텍스트
 
@@ -519,7 +519,7 @@ Tus dudas, hechas aprendizaje
 
 ### 키워드
 
-estudio,apuntes,examen,seminario,universidad,curso,repaso,cronología,prompt,máster,oposiciones
+estudio,apuntes,examen,seminario,universidad,curso,repaso,cronología,prompt,máster,oposiciones,notas
 
 ### 프로모션 텍스트
 
@@ -951,7 +951,7 @@ Biến thắc mắc thành kiến thức
 
 ### 키워드
 
-học tập,thi cử,ôn tập,hội thảo,đại học,khóa học,tự học,mindmap,dòng thời gian,prompt,sinh viên
+học tập,thi cử,ôn tập,hội thảo,đại học,khóa học,tự học,mindmap,dòng thời gian,prompt,sinh viên,lớp
 
 ### 프로모션 텍스트
 
@@ -1023,7 +1023,7 @@ Z pochybností znalosti
 
 ### 키워드
 
-studium,zkouška,učení,opakování,seminář,univerzita,kurz,mindmapa,prompt,webinář,úkoly,diplomka
+studium,zkouška,učení,opakování,seminář,univerzita,kurz,mindmapa,prompt,webinář,úkoly,diplomka,škola
 
 ### 프로모션 텍스트
 
@@ -1095,7 +1095,7 @@ Gør tvivl til viden
 
 ### 키워드
 
-studie,eksamen,gentagelse,seminar,universitet,kursus,tidslinje,prompt,opgave,webinar,speciale
+studie,eksamen,gentagelse,seminar,universitet,kursus,tidslinje,prompt,opgave,webinar,speciale,læring
 
 ### 프로모션 텍스트
 
@@ -1311,7 +1311,7 @@ Ubah keraguan jadi ilmu
 
 ### 키워드
 
-belajar,kuliah,ujian,ulangan,seminar,mahasiswa,kursus,linimasa,prompt,tugas,skripsi,webinar
+belajar,kuliah,ujian,ulangan,seminar,mahasiswa,kursus,linimasa,prompt,tugas,skripsi,webinar,kelas
 
 ### 프로모션 텍스트
 
