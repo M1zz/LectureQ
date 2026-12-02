@@ -173,15 +173,15 @@ struct ContentView: View {
         .appFontScale(fontScale)
         .sheet(isPresented: $showOnboarding) {
             LectureQOnboardingView(
-                onCreateLecture: {
-                    LeeoAnalyticsCenter.track(.custom(name: "onboarding_completed", parameters: [:]))
-                    hasSeenOnboarding = true
-                    showOnboarding = false
-                    addLecture()
+                createLecture: { name in
+                    let lecture = addLectureQuick()
+                    lecture.title = name
+                    return lecture
                 },
-                onDismiss: {
-                    // [둘러보기] — 첫 강의를 만들지 않고 닫았다
-                    LeeoAnalyticsCenter.track(.custom(name: "onboarding_skipped", parameters: [:]))
+                onFinish: { completed in
+                    // 끝까지 왔으면 completed, 도중에 [건너뛰기] 면 skipped — 한 번만 (본 것으로 표시되므로)
+                    LeeoAnalyticsCenter.track(.custom(
+                        name: completed ? "onboarding_completed" : "onboarding_skipped", parameters: [:]))
                     hasSeenOnboarding = true
                     showOnboarding = false
                 }
@@ -479,10 +479,7 @@ struct ContentView: View {
             return
         }
         let lecture = addLectureQuick()
-        // 온보딩 창이 닫히는 중이면 겹쳐서 뜨지 않으므로 닫힌 뒤에 묻는다.
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) {
-            askName(lecture, current: "")
-        }
+        askName(lecture, current: "")
     }
 
     /// 강의 이름을 묻는다. 새 강의는 빈 칸(자리 글자 "새 강의")으로 열어 바로 칠 수 있게 한다.
@@ -493,7 +490,8 @@ struct ContentView: View {
 
     /// 처음 쓰는 사람(강의 0개)에게만 안내를 띄운다. 이미 강의가 있으면 업데이트 사용자이므로 띄우지 않고 본 것으로 둔다.
     private func presentOnboardingIfNeeded() {
-        guard !hasSeenOnboarding, !DemoMode.isOn else { return }
+        // 스크린샷 데모 · 단위 테스트에서는 띄우지 않는다.
+        guard !hasSeenOnboarding, !DemoMode.isOn, !LectureQApp.isRunningUnitTests else { return }
         if lectures.isEmpty, !captureRequest.isPending {
             showOnboarding = true
         } else {
