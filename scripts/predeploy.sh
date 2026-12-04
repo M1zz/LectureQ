@@ -13,11 +13,25 @@ cd "$ROOT"
 
 xcodegen generate >/dev/null
 
+# Xcode 계정 로그인이 풀려 있어도 서명되게 App Store Connect API 키로 인증한다
+# (DeployBar 아카이브와 같은 키 — fastlane-shared/asc.env). 키가 없으면 Xcode 계정에 맡긴다.
+AUTH=""
+ASC_ENV="$HOME/Documents/workspace/fastlane-shared/asc.env"
+if [ -f "$ASC_ENV" ]; then
+  . "$ASC_ENV"
+  KEY="$HOME/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+  [ -f "$KEY" ] || KEY="$(eval echo "${ASC_KEY_PATH:-}")"
+  if [ -n "$ASC_KEY_ID" ] && [ -n "$ASC_ISSUER_ID" ] && [ -f "$KEY" ]; then
+    AUTH="-authenticationKeyPath $KEY -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID"
+  fi
+fi
+
 echo "🧪 단위 테스트 (LectureQTests)"
 xcodebuild test \
   -project LectureQ.xcodeproj \
   -scheme LectureQ \
   -destination 'platform=macOS' \
+  -allowProvisioningUpdates $AUTH \
   -quiet
 
 echo "🔨 Release 빌드 (LectureQ)"
@@ -26,6 +40,7 @@ xcodebuild build \
   -scheme LectureQ \
   -configuration Release \
   -destination 'platform=macOS' \
+  -allowProvisioningUpdates $AUTH \
   -quiet
 
 echo ""
