@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+새 강의를 만들면 바로 이름을 지어요
+강의 메뉴에서 이름을 언제든 바꿔요
+다른 앱에서 넘긴 글로 질문을 바로 적어요
+겹치던 안내를 줄여 화면이 더 깔끔해요
+
+### App Store (English)
+
+Name a lecture as soon as you create it
+Rename a lecture anytime from its menu
+Turn text from other apps into questions
+Cleaner screens with less repeated text
+
+### App Store (en-GB)
+
+Name a lecture as soon as you create it
+Rename a lecture anytime from its menu
+Turn text from other apps into questions
+Cleaner screens with less repeated text
+
+### 앱스토어 (중국어 간체)
+
+新建课程时可立即命名
+可随时在课程菜单中重命名
+可用其他 App 传来的文字直接写下问题
+减少了重复的提示，界面更清爽
+
+### 앱스토어 (중국어 번체)
+
+新增課程時可立即命名
+可隨時在課程選單中重新命名
+可用其他 App 傳來的文字直接寫下問題
+減少重複的提示，畫面更清爽
+
+### 앱스토어 (일본어)
+
+新しい講義を作るとすぐ名前を付けられます
+講義メニューからいつでも名前を変更できます
+ほかのアプリから渡された文章で質問を書けます
+重複していた案内を減らし、画面がすっきりしました
+
+### 앱스토어 (러시아어)
+
+Называйте лекцию сразу при создании
+Меняйте название лекции в её меню
+Вопросы из текста других приложений
+Экраны стали чище, без повторов
+
+### 앱스토어 (스페인어)
+
+Pon nombre a la clase al crearla
+Renombra la clase desde su menú
+Crea preguntas con texto de otras apps
+Pantallas más limpias, sin repeticiones
+
+### 앱스토어 (독일어)
+
+Vorlesung direkt beim Anlegen benennen
+Vorlesungen jederzeit im Menü umbenennen
+Text aus anderen Apps als Frage notieren
+Aufgeräumtere Ansichten ohne Doppelungen
+
+### 앱스토어 (프랑스어)
+
+Nommez le cours dès sa création
+Renommez un cours à tout moment
+Notez une question depuis une autre app
+Des écrans plus clairs, sans répétitions
+
+### 앱스토어 (이탈리아어)
+
+Dai un nome alla lezione appena la crei
+Rinomina la lezione dal menu quando vuoi
+Crea domande con testo da altre app
+Schermate più pulite, senza ripetizioni
+
+### 앱스토어 (포르투갈어(브라질))
+
+Dê nome à aula assim que criá-la
+Renomeie a aula pelo menu quando quiser
+Crie perguntas com texto de outros apps
+Telas mais limpas, sem textos repetidos
+
+### 앱스토어 (태국어)
+
+ตั้งชื่อวิชาได้ทันทีเมื่อสร้างใหม่
+เปลี่ยนชื่อวิชาได้ทุกเมื่อจากเมนู
+เขียนคำถามจากข้อความที่ส่งมาจากแอปอื่น
+หน้าจอสะอาดตาขึ้น ไม่มีข้อความซ้ำ
+
+### 앱스토어 (베트남어)
+
+Đặt tên bài giảng ngay khi tạo mới
+Đổi tên bài giảng bất cứ lúc nào từ menu
+Tạo câu hỏi từ văn bản của ứng dụng khác
+Màn hình gọn hơn, bớt nội dung lặp lại
+
+### 앱스토어 (체코어)
+
+Pojmenujte přednášku hned při vytvoření
+Přednášku kdykoli přejmenujete v nabídce
+Otázky z textu z jiných aplikací
+Přehlednější obrazovky bez opakování
+
+### 앱스토어 (덴마크어)
+
+Navngiv forelæsningen ved oprettelsen
+Omdøb en forelæsning fra dens menu
+Lav spørgsmål af tekst fra andre apps
+Renere skærme uden gentagelser
+
+### 앱스토어 (그리스어)
+
+Ονομάστε τη διάλεξη όταν τη φτιάχνετε
+Μετονομάστε τη διάλεξη από το μενού της
+Ερωτήσεις από κείμενο άλλων εφαρμογών
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+
+### 앱스토어 (핀란드어)
+
+Nimeä luento heti, kun luot sen
+Nimeä luento uudelleen valikosta
+Luo kysymyksiä muiden appien tekstistä
+Selkeämmät näkymät ilman toistoa
+
+### 앱스토어 (인도네시아어)
+
+Beri nama kuliah begitu dibuat
+Ganti nama kuliah kapan saja dari menu
+Buat pertanyaan dari teks app lain
+Layar lebih rapi tanpa teks berulang
+
+### 앱스토어 (노르웨이어 보크말, nb)
+
+Gi forelesningen navn når du lager den
+Gi forelesningen nytt navn fra menyen
+Lag spørsmål av tekst fra andre apper
+Ryddigere skjermer uten gjentakelser
+
+### 앱스토어 (네덜란드어)
+
+Geef een college meteen een naam
+Hernoem een college via het menu
+Maak vragen van tekst uit andere apps
+Rustigere schermen zonder herhaling
+
+### 앱스토어 (폴란드어)
+
+Nazwij wykład od razu przy tworzeniu
+Zmieniaj nazwę wykładu w jego menu
+Pytania z tekstu z innych aplikacji
+Czytelniejsze ekrany bez powtórzeń
+
+### 앱스토어 (스웨덴어)
+
+Namnge föreläsningen när du skapar den
+Byt namn på föreläsningen i menyn
+Skapa frågor av text från andra appar
+Renare vyer utan upprepningar
+
+### 앱스토어 (튀르키예어)
+
+Dersi oluştururken hemen adlandırın
+Ders adını menüden kolayca değiştirin
+Başka uygulamadan gelen metni soru yapın
+Tekrarsız, daha sade ekranlar
+
+### 앱스토어 (아랍어)
+
+سمِّ المحاضرة فور إنشائها
+أعد تسمية المحاضرة من قائمتها في أي وقت
+حوّل نصًّا من تطبيقات أخرى إلى سؤال
+شاشات أوضح بلا نصوص مكررة
+
 ## 1.0.5
 
 ### 앱스토어 (한국어)
