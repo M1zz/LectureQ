@@ -55,9 +55,12 @@ func parseClock(_ s: String) -> (h: Int, m: Int, s: Int)? {
     let parts = s.split(separator: ":").map { $0.trimmingCharacters(in: .whitespaces) }
     guard parts.count >= 2, parts.allSatisfy({ Int($0) != nil }) else { return nil }
     let n = parts.compactMap { Int($0) }
-    if n.count == 2 { return (n[0], n[1], 0) }
-    if n.count == 3 { return (n[0], n[1], n[2]) }
-    return nil
+    guard n.count == 2 || n.count == 3 else { return nil }
+    let t = (h: n[0], m: n[1], s: n.count == 3 ? n[2] : 0)
+    // 자유 입력 칸이라 "99999999:00" 도 들어온다 — 시계 범위 밖이면 버린다
+    // (엄청 먼 날짜가 블록 시각이 되면 Int(timeIntervalSince1970) 가 넘쳐 앱이 죽는다).
+    guard (0..<24).contains(t.h), (0..<60).contains(t.m), (0..<60).contains(t.s) else { return nil }
+    return t
 }
 
 /// 시각을 timeMark 표기("HH:mm", 24시간)로 만든다.

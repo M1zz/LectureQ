@@ -23,6 +23,8 @@ final class TimeMarkTests: XCTestCase {
         XCTAssertNil(parseClock("12"))
         XCTAssertNil(parseClock("ab:cd"))
         XCTAssertNil(parseClock("1:2:3:4"))
+        XCTAssertNil(parseClock("99999999999:00"))   // 범위 밖 — 먼 날짜로 Int 가 넘치던 입력
+        XCTAssertNil(parseClock("12:60"))
     }
 
     func testTimeMarkStringIsFixed24HourAndRoundTrips() {
