@@ -53,6 +53,10 @@ struct LectureQApp: App {
                 .appLocale()
         }
         .modelContainer(container)
+        #if os(macOS)
+        // 새 디자인의 메뉴 막대 명령. 새 화면이 떠 있을 때만 줄이 생긴다 (→ CornellMacView.swift).
+        .commands { CornellCommands() }
+        #endif
 
         #if os(macOS)
         // 앱 메뉴 ▸ 설정… (⌘,) — 피드백 · 리뷰 · 문의 · 정책 링크 (iPhone · iPad 는 사이드바의 설정 버튼)

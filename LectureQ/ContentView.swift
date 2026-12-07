@@ -102,10 +102,16 @@ struct ContentView: View {
     @State private var showState = false
     @State private var showUnresolvedOnly = false
     /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인 미리 써 보기. 꺼져 있으면(기본) 지금 화면 그대로다.
-    /// 켜면 iPhone 에서 "코넬 노트 한 장"(→ CornellNoteView.swift)이 보인다. 다른 기기는 켜도 지금 화면이다.
+    /// 켜면 iPhone 은 "코넬 노트 한 장"(→ CornellNoteView.swift), Mac 은 단서 칸과 메모 칸이 나란한 한 장
+    /// (→ CornellMacView.swift)이 보인다. iPad · Vision Pro 는 켜도 지금 화면이다.
     @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
-    #if os(iOS)
+    #if os(iOS) || os(macOS)
     @State private var cornellTab: CornellTab = .note
+    #endif
+    #if os(macOS)
+    /// 도구 막대의 "메모"가 커서를 둘 블록 (노트가 받아서 그 줄로 간다).
+    @State private var cornellMemoFocus: UUID?
+    private var usesCornellMac: Bool { newDesign && CornellDesign.isSupported }
     #endif
     @State private var showImporter = false
     @State private var importError: String?
@@ -161,10 +167,121 @@ struct ContentView: View {
         } else {
             legacySplit
         }
+        #elseif os(macOS)
+        if usesCornellMac {
+            cornellMacRoot
+        } else {
+            legacySplit
+        }
         #else
         legacySplit
         #endif
     }
+
+    #if os(macOS)
+    /// Mac 의 새 화면: 표준 사이드바(강의) | 코넬 노트 한 장 | 고른 질문(같은 창의 옆 칸).
+    private var cornellMacRoot: some View {
+        CornellMacRootView(
+            lectures: lectures,
+            selectedLecture: $selectedLecture,
+            selectedQuestion: $selectedQuestion,
+            tab: cornellTab,
+            totalQuestionCount: allQuestions.count,
+            memoFocus: $cornellMemoFocus,
+            onDeleteBlock: deleteBlock,
+            onDeleteQuestion: { question in
+                if selectedQuestion?.uuid == question.uuid { selectedQuestion = nil }
+                context.delete(question)
+            },
+            onRename: { askName($0, current: $0.title) },
+            onDeleteLecture: { lecture in
+                if selectedLecture?.uuid == lecture.uuid { selectedLecture = nil }
+                context.delete(lecture)
+            }
+        )
+        .focusedSceneValue(\.cornellActions, cornellActions)
+    }
+
+    /// 메뉴 막대 명령이 부르는 일들 (→ CornellMacView.swift 의 CornellCommands).
+    private var cornellActions: CornellActions {
+        CornellActions(
+            addLecture: addLecture,
+            importMarkdown: { unlock(.markdownImport) { showImporter = true } },
+            addQuestion: { showQuickCapture = true },
+            addMemo: addMemoFromToolbar,
+            showNote: { cornellTab = .note },
+            showReview: { cornellTab = .review },
+            showGraph: { if selectedLecture != nil { unlock(.graph) { showGraph = true } } },
+            showTimeline: { unlock(.timeline) { showTimeline = true } },
+            showState: {
+                if selectedLecture != nil {
+                    unlock(selectedLectureHasState ? nil : .learningState) { showState = true }
+                }
+            })
+    }
+
+    private func addMemoFromToolbar() {
+        cornellTab = .note
+        cornellMemoFocus = memoTargetBlock()
+    }
+
+    /// Mac 새 화면의 도구 막대: 노트 / 복습 · 질문 적기 · 메모 · 보기 · 강의.
+    @ToolbarContentBuilder
+    private var cornellMacToolbar: some ToolbarContent {
+        ToolbarItem(placement: .principal) {
+            Picker("보기", selection: $cornellTab) {
+                Text("노트").tag(CornellTab.note)
+                cornellReviewLabel.tag(CornellTab.review)
+            }
+            .pickerStyle(.segmented)
+            .labelsHidden()
+        }
+        ToolbarItemGroup(placement: .primaryAction) {
+            Button {
+                showQuickCapture = true
+            } label: {
+                Label { Text("질문 적기") } icon: { AddQuestionSymbol() }
+            }
+            .keyboardShortcut("n", modifiers: [.command, .shift])
+            .help("질문 추가 (⌘⇧N)")
+            .disabled(selectedLecture == nil)
+
+            Button(action: addMemoFromToolbar) {
+                Label("메모", systemImage: "square.and.pencil")
+            }
+            .help("메모")
+            .disabled(selectedLecture == nil)
+
+            Menu {
+                Button("블록 추가") { addBlockToCurrent() }
+                    .disabled(selectedLecture == nil)
+                Divider()
+                graphButton
+                timelineButton
+                stateButton
+                Divider()
+                fontSizeMenu
+            } label: {
+                Label("보기", systemImage: "ellipsis.circle")
+            }
+            .help("보기")
+
+            Menu {
+                lectureActionItems
+            } label: {
+                Label("강의 추가", systemImage: "plus")
+            }
+            .help("강의 추가")
+        }
+    }
+
+    private var cornellReviewLabel: Text {
+        let unsolved = selectedLecture?.questions.filter { !$0.isResolved }.count ?? 0
+        return unsolved > 0
+            ? Text("복습") + Text(verbatim: " · ") + Text("못 푼 질문 \(unsolved)")
+            : Text("복습")
+    }
+    #endif
 
     #if os(iOS)
     private var cornellRoot: some View {
@@ -200,7 +317,9 @@ struct ContentView: View {
         Button("설정") { showSettings = true }
             .keyboardShortcut(",", modifiers: .command)
     }
+    #endif
 
+    #if os(iOS) || os(macOS)
     /// "메모" 단추가 적을 블록: 지금 시각을 담은 블록이 있으면 그것, 없으면 지금 시각으로 새 블록.
     private func memoTargetBlock() -> UUID? {
         guard let lecture = selectedLecture else { return nil }
@@ -389,7 +508,13 @@ struct ContentView: View {
             ensureCoverage(selectedLecture)
         }
         #if os(macOS)
-        .toolbar { mainToolbar }
+        .toolbar {
+            if usesCornellMac {
+                cornellMacToolbar
+            } else {
+                mainToolbar
+            }
+        }
         #endif
         .onChange(of: selectedQuestion) { _, q in
             if q != nil { compactColumn = .detail }
@@ -685,6 +810,12 @@ struct ContentView: View {
             .pickerStyle(.inline)
 
             Divider()
+            lectureActionItems
+    }
+
+    /// 강의 추가 · 가져오기 · 이름 바꾸기 · 삭제. Mac 새 화면의 도구 막대 메뉴도 같은 줄을 쓴다.
+    @ViewBuilder
+    private var lectureActionItems: some View {
             Button("강의 추가", action: addLecture)
             // 가져오기도 결국 "강의를 하나 만드는" 동작이라 이 메뉴에 둔다.
             Button {
@@ -795,7 +926,7 @@ struct ContentView: View {
             case "memo": compactColumn = .content
             // 새 디자인의 복습 칸 · 아직 못 푼 꼬리질문 하나 (스위치가 꺼져 있으면 쓰이지 않는 장면)
             case "review":
-                #if os(iOS)
+                #if os(iOS) || os(macOS)
                 cornellTab = .review
                 #endif
             case "open":

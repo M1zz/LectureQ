@@ -8,16 +8,22 @@
 //  AI 프롬프트 다섯과 꼬리질문은 각각 한 줄이고, 시점은 위 막대의 작은 글자(누르면 고친다).
 //
 
-#if os(iOS)
+#if os(iOS) || os(macOS)
 import SwiftUI
 import SwiftData
+#if os(macOS)
+import AppKit
+#else
 import UIKit
+#endif
 import LeeoKit
 
 struct CornellQuestionView: View {
     @Bindable var question: Question
     /// 원질문 · 꼬리질문으로 건너간다.
     let onOpen: (Question) -> Void
+    /// Mac 의 옆 칸을 닫는다 (iPhone 은 뒤로 단추가 한다).
+    var onClose: (() -> Void)? = nil
 
     @Environment(\.modelContext) private var context
     @Environment(\.fontScale) private var fontScale
@@ -40,9 +46,21 @@ struct CornellQuestionView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
-                CornellMark(resolved: question.isResolved, size: 17)
-                    .accessibilityHidden(false)
-                    .accessibilityLabel(question.isResolved ? Text("해결됨") : Text("미해결"))
+                HStack {
+                    CornellMark(resolved: question.isResolved, size: 17)
+                        .accessibilityHidden(false)
+                        .accessibilityLabel(question.isResolved ? Text("해결됨") : Text("미해결"))
+                    #if os(macOS)
+                    // Mac 은 같은 창의 옆 칸이라 위 막대가 없다. 시점과 닫기를 이 줄에 둔다.
+                    Spacer()
+                    timeButton
+                        .buttonStyle(.borderless)
+                    if let onClose {
+                        Button("닫기", action: onClose)
+                            .keyboardShortcut(.escape, modifiers: [])
+                    }
+                    #endif
+                }
 
                 TextField("질문", text: $question.text, axis: .vertical)
                     .textFieldStyle(.plain)
@@ -103,29 +121,17 @@ struct CornellQuestionView: View {
         .scrollDismissesKeyboard(.interactively)
         .background(CornellPalette.paper)
         .safeAreaInset(edge: .bottom, spacing: 0) { bottomBar }
+        #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
-            // 시점: 작은 글자. 누르면 고친다.
-            ToolbarItem(placement: .topBarTrailing) {
-                Button {
-                    timeDraft = question.timeMark
-                    editingTime = true
-                } label: {
-                    if question.timeMark.isEmpty {
-                        Text("시점")
-                    } else {
-                        Text(verbatim: question.timeMark)
-                            .font(.system(.subheadline, design: .monospaced))
-                    }
-                }
-                .foregroundStyle(CornellPalette.sub)
-                .accessibilityLabel(Text("시점"))
-                .accessibilityValue(Text(verbatim: question.timeMark))
-            }
+            ToolbarItem(placement: .topBarTrailing) { timeButton }
         }
+        #endif
         .alert("시점", isPresented: $editingTime) {
             TextField("HH:mm", text: $timeDraft)
+                #if os(iOS)
                 .keyboardType(.numbersAndPunctuation)
+                #endif
             Button("저장") {
                 question.timeMark = AppLocale.latinDigits(timeDraft.trimmingCharacters(in: .whitespaces))
             }
@@ -137,6 +143,24 @@ struct CornellQuestionView: View {
                 .appFontScale(fontScale)
                 .appLocale()
         }
+    }
+
+    /// 시점: 작은 글자. 누르면 고친다.
+    private var timeButton: some View {
+        Button {
+            timeDraft = question.timeMark
+            editingTime = true
+        } label: {
+            if question.timeMark.isEmpty {
+                Text("시점")
+            } else {
+                Text(verbatim: question.timeMark)
+                    .font(.system(.subheadline, design: .monospaced))
+            }
+        }
+        .foregroundStyle(CornellPalette.sub)
+        .accessibilityLabel(Text("시점"))
+        .accessibilityValue(Text(verbatim: question.timeMark))
     }
 
     // MARK: 내 말로 적은 답
@@ -253,7 +277,14 @@ struct CornellQuestionView: View {
 
     private func copy(_ prompt: AIPrompt) {
         guard prompt.unavailableReason(for: question) == nil else { return }
-        UIPasteboard.general.string = makePrompt(prompt, for: question)
+        let text = makePrompt(prompt, for: question)
+        #if os(macOS)
+        let pasteboard = NSPasteboard.general
+        pasteboard.clearContents()
+        pasteboard.setString(text, forType: .string)
+        #else
+        UIPasteboard.general.string = text
+        #endif
         withAnimation { copiedPrompt = prompt }
     }
 

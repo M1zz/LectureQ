@@ -3,7 +3,8 @@
 //  LectureQ
 //
 //  새 디자인 "코넬 노트 한 장"의 스위치 · 색 · 함께 쓰는 조각.
-//  설정 ▸ 앞으로 만들 기능 ▸ 새 디자인 미리 써 보기(`design.new`)를 켠 iPhone 에서만 보인다.
+//  설정 ▸ 앞으로 만들 기능 ▸ 새 디자인 미리 써 보기(`design.new`)를 켠 iPhone 과 Mac 에서 보인다.
+//  iPhone 은 한 칸짜리 한 장(→ CornellNoteView.swift), Mac 은 단서 칸과 메모 칸이 나란한 한 장(→ CornellMacView.swift).
 //  꺼져 있으면(기본) 화면도 색도 지금 그대로다 (→ ContentView.rootLayout).
 //
 //  짜임: 왼쪽 좁은 칸(시각 · 질문 표시) | 하늘색 세로줄 | 오른쪽 내용. 보기는 노트 · 복습 둘.
@@ -16,20 +17,22 @@ import UIKit
 #endif
 
 enum CornellDesign {
-    /// 새 짜임을 맞춘 기기인가. 지금은 iPhone 뿐이다.
-    /// iPad · Mac · Vision Pro 는 스위치를 켜도 지금 화면이 나오고, 스위치 줄도 보이지 않는다 (→ LectureQRoadmap).
+    /// 새 짜임을 맞춘 기기인가. 지금은 iPhone 과 Mac 이다.
+    /// iPad · Vision Pro 는 스위치를 켜도 지금 화면이 나오고, 스위치 줄도 보이지 않는다 (→ LectureQRoadmap).
     static var isSupported: Bool {
         #if os(iOS)
         UIDevice.current.userInterfaceIdiom == .phone
+        #elseif os(macOS)
+        true
         #else
         false
         #endif
     }
 }
 
-#if os(iOS)
+#if os(iOS) || os(macOS)
 
-/// 색 (Assets.xcassets 의 Cornell*.colorset — 라이트 · 다크 · 고대비 네 모양).
+/// 색 (Assets.xcassets 의 Cornell*.colorset: 라이트 · 다크 · 고대비 네 모양).
 /// 주황은 아직 못 푼 질문, 초록은 내 말로 풀어 배운 점. 나머지는 흰 종이에 먹색 글자.
 enum CornellPalette {
     static let paper = Color("CornellPaper")

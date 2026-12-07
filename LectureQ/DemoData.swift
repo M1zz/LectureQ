@@ -32,7 +32,9 @@ extension DemoMode {
         let container = try! ModelContainer(for: schema, configurations: [config])
         seed(ModelContext(container))
         #if os(macOS)
-        NSApplication.shared.appearance = NSAppearance(named: .aqua)
+        // 스크린샷은 밝은 모양이 기본. 어두운 모양은 -DemoDark YES 로 찍는다.
+        let dark = UserDefaults.standard.bool(forKey: "DemoDark")
+        NSApplication.shared.appearance = NSAppearance(named: dark ? .darkAqua : .aqua)
         #endif
         return container
     }

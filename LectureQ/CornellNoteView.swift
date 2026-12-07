@@ -8,11 +8,15 @@
 //  그래프 · 타임블록 모아보기 · 학습 상태 · 글씨 크기 · 설정은 ⋯ 메뉴, 강의 바꾸기 · 추가 · 가져오기는 강의 이름 메뉴.
 //
 
-#if os(iOS)
+#if os(iOS) || os(macOS)
 import SwiftUI
 import SwiftData
 import LeeoKit
+#if os(macOS)
+import AppKit
+#endif
 
+#if os(iOS)
 struct CornellRootView<LectureItems: View, MoreItems: View>: View {
     let lecture: Lecture?
     @Binding var selectedQuestion: Question?
@@ -397,8 +401,10 @@ private struct CornellQuestionRow: View {
     }
 }
 
-/// 블록 하나의 색 · 시작 · 기간 · 삭제 (지금 화면의 블록 설정과 같은 일).
-private struct CornellBlockSettings: View {
+#endif
+
+/// 블록 하나의 색 · 시작 · 기간 · 삭제 (지금 화면의 블록 설정과 같은 일). iPhone 은 시트, Mac 은 팝오버.
+struct CornellBlockSettings: View {
     @Bindable var block: Block
     let onDelete: () -> Void
     @Environment(\.dismiss) private var dismiss
@@ -419,15 +425,39 @@ private struct CornellBlockSettings: View {
         Binding(
             get: { Color(hue: hue, saturation: 0.62, brightness: 0.9) },
             set: { newColor in
+                #if os(macOS)
+                let ns = NSColor(newColor).usingColorSpace(.deviceRGB) ?? NSColor(newColor)
+                block.colorHue = Double(ns.hueComponent)
+                #else
                 var hue: CGFloat = 0
                 UIColor(newColor).getHue(&hue, saturation: nil, brightness: nil, alpha: nil)
                 block.colorHue = Double(hue)
+                #endif
             }
         )
     }
 
     var body: some View {
+        #if os(macOS)
+        form
+            .formStyle(.grouped)
+            .frame(width: 320)
+            .fixedSize(horizontal: false, vertical: true)
+        #else
         NavigationStack {
+            form
+                .navigationTitle("블록 설정")
+                .navigationBarTitleDisplayMode(.inline)
+                .toolbar {
+                    ToolbarItem(placement: .cancellationAction) {
+                        Button("닫기") { dismiss() }
+                    }
+                }
+        }
+        #endif
+    }
+
+    private var form: some View {
             Form {
                 ColorPicker("색상", selection: colorBinding, supportsOpacity: false)
                 DatePicker("시작", selection: $block.startTime, displayedComponents: [.date, .hourAndMinute])
@@ -440,19 +470,11 @@ private struct CornellBlockSettings: View {
                     Button("블록 삭제", role: .destructive) { confirmingDelete = true }
                 }
             }
-            .navigationTitle("블록 설정")
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .cancellationAction) {
-                    Button("닫기") { dismiss() }
-                }
-            }
             .confirmationDialog("이 블록을 지울까요? 메모도 함께 사라져요.",
                                 isPresented: $confirmingDelete, titleVisibility: .visible) {
                 Button("삭제", role: .destructive) { onDelete() }
                 Button("취소", role: .cancel) {}
             }
-        }
     }
 }
 
