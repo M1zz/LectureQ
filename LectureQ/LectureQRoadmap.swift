@@ -16,7 +16,13 @@ import SwiftUI
 import LeeoKit
 
 extension LectureQSpec {
-    static var roadmap: [LeeoRoadmapItem] {[
+    static var roadmap: [LeeoRoadmapItem] {
+        // 새 디자인 "코넬 노트 한 장" 미리 써 보기 스위치 (→ CornellDesign.swift).
+        // 새 짜임을 맞춘 기기(iPhone)에서만 줄이 보인다. 다른 기기는 켜도 바뀌는 것이 없어 숨긴다.
+        (CornellDesign.isSupported ? [.newDesign()] : []) + plannedAndBuilding
+    }
+
+    private static var plannedAndBuilding: [LeeoRoadmapItem] {[
         // MARK: 다음에 만들어요
         .init(id: "siri-ai", status: .planned,
               title: NSLocalizedString("앱 이름 없이 Siri에게", comment: "Roadmap item: Siri without saying the app name"),

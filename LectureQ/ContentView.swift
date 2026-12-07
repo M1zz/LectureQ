@@ -101,6 +101,12 @@ struct ContentView: View {
     #endif
     @State private var showState = false
     @State private var showUnresolvedOnly = false
+    /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인 미리 써 보기. 꺼져 있으면(기본) 지금 화면 그대로다.
+    /// 켜면 iPhone 에서 "코넬 노트 한 장"(→ CornellNoteView.swift)이 보인다. 다른 기기는 켜도 지금 화면이다.
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
+    #if os(iOS)
+    @State private var cornellTab: CornellTab = .note
+    #endif
     @State private var showImporter = false
     @State private var importError: String?
     /// 이름을 바꾸는 중인 강의. 새 강의를 만들면 바로 묻는다 — 메모 칸까지 가지 않아도 되게.
@@ -145,7 +151,70 @@ struct ContentView: View {
         #endif
     }
 
-    var body: some View {
+    /// 화면의 뿌리. 새 디자인 스위치가 켜진 iPhone 은 코넬 노트 한 장, 그 밖에는 지금의 세 칸.
+    /// 시트 · 알림 · 단축어 처리는 둘이 함께 쓴다(→ body).
+    @ViewBuilder
+    private var rootLayout: some View {
+        #if os(iOS)
+        if newDesign && CornellDesign.isSupported {
+            cornellRoot
+        } else {
+            legacySplit
+        }
+        #else
+        legacySplit
+        #endif
+    }
+
+    #if os(iOS)
+    private var cornellRoot: some View {
+        CornellRootView(
+            lecture: selectedLecture,
+            selectedQuestion: $selectedQuestion,
+            tab: $cornellTab,
+            totalQuestionCount: allQuestions.count,
+            onAddQuestion: { showQuickCapture = true },
+            memoTarget: memoTargetBlock,
+            onDeleteBlock: deleteBlock,
+            onDeleteQuestion: { question in
+                if selectedQuestion?.uuid == question.uuid { selectedQuestion = nil }
+                context.delete(question)
+            },
+            lectureItems: { lectureMenuItems },
+            moreItems: { cornellMoreItems }
+        )
+    }
+
+    /// ⋯ 메뉴: 노트 · 복습 두 칸 밖으로 옮긴 것들 (블록 추가 · 그래프 · 타임블록 · 학습 상태 · 글씨 크기 · 설정).
+    @ViewBuilder
+    private var cornellMoreItems: some View {
+        Button("블록 추가") { addBlockToCurrent() }
+            .disabled(selectedLecture == nil)
+        Divider()
+        graphButton
+        timelineButton
+        stateButton
+        Divider()
+        fontSizeMenu
+        Divider()
+        Button("설정") { showSettings = true }
+            .keyboardShortcut(",", modifiers: .command)
+    }
+
+    /// "메모" 단추가 적을 블록: 지금 시각을 담은 블록이 있으면 그것, 없으면 지금 시각으로 새 블록.
+    private func memoTargetBlock() -> UUID? {
+        guard let lecture = selectedLecture else { return nil }
+        let now = Date.now
+        if let current = lecture.blocks
+            .filter({ $0.startTime <= now && now <= $0.endTime })
+            .max(by: { $0.startTime < $1.startTime }) {
+            return current.uuid
+        }
+        return addBlockToCurrent()?.uuid
+    }
+    #endif
+
+    private var legacySplit: some View {
         NavigationSplitView(preferredCompactColumn: $compactColumn) {
             sidebar
                 .appFontScale(fontScale)
@@ -170,6 +239,10 @@ struct ContentView: View {
             .toolbar { if !isCompact { mainToolbar } }
             #endif
         }
+    }
+
+    var body: some View {
+        rootLayout
         .appFontScale(fontScale)
         .sheet(isPresented: $showOnboarding) {
             LectureQOnboardingView(
@@ -387,48 +460,13 @@ struct ContentView: View {
                 .disabled(selectedLecture == nil)
                 .keyboardShortcut("1", modifiers: .command)
 
-            Button {
-                unlock(.graph) {
-                    showGraph = true
-                    FeatureTips.markReviewOpened()
-                }
-            } label: { gatedLabel("그래프", .graph) }
-                .disabled(selectedLecture == nil)
-                .keyboardShortcut("2", modifiers: .command)
-
-            Button {
-                unlock(.timeline) { showTimeline = true }
-            } label: { gatedLabel("타임블록", .timeline) }
-                .keyboardShortcut("3", modifiers: .command)
-
-            // 이미 적어 둔 학습 상태는 칸과 상관없이 언제나 열어 본다.
-            Button {
-                unlock(selectedLectureHasState ? nil : .learningState) { showState = true }
-            } label: { gatedLabel("학습 상태", selectedLectureHasState ? nil : .learningState) }
-                .disabled(selectedLecture == nil)
-                .keyboardShortcut("4", modifiers: .command)
+            graphButton
+            timelineButton
+            stateButton
 
             Divider()
 
-            Menu("글씨 크기 (\(Int(userFontScale * 100))%)") {
-                Button("크게") {
-                    fontScaleIndex = min(fontScales.count - 1, fontScaleIndex + 1)
-                }
-                .disabled(fontScaleIndex == fontScales.count - 1)
-                .keyboardShortcut("+", modifiers: .command)
-
-                Button("작게") {
-                    fontScaleIndex = max(0, fontScaleIndex - 1)
-                }
-                .disabled(fontScaleIndex == 0)
-                .keyboardShortcut("-", modifiers: .command)
-
-                Button("기본 크기") {
-                    fontScaleIndex = 1
-                }
-                .disabled(fontScaleIndex == 1)
-                .keyboardShortcut("0", modifiers: .command)
-            }
+            fontSizeMenu
 
             #if !os(macOS)
             // Mac 은 앱 메뉴 ▸ 설정… (⌘,)
@@ -439,6 +477,57 @@ struct ContentView: View {
         }
         .help("요약·그래프·타임블록·학습 상태·글씨 크기")
         .popoverTip(reviewTip, arrowEdge: .top)
+    }
+
+    // 보기 메뉴의 줄들. 새 디자인의 ⋯ 메뉴도 같은 줄을 쓴다.
+
+    private var graphButton: some View {
+        Button {
+            unlock(.graph) {
+                showGraph = true
+                FeatureTips.markReviewOpened()
+            }
+        } label: { gatedLabel("그래프", .graph) }
+            .disabled(selectedLecture == nil)
+            .keyboardShortcut("2", modifiers: .command)
+    }
+
+    private var timelineButton: some View {
+        Button {
+            unlock(.timeline) { showTimeline = true }
+        } label: { gatedLabel("타임블록", .timeline) }
+            .keyboardShortcut("3", modifiers: .command)
+    }
+
+    // 이미 적어 둔 학습 상태는 칸과 상관없이 언제나 열어 본다.
+    private var stateButton: some View {
+        Button {
+            unlock(selectedLectureHasState ? nil : .learningState) { showState = true }
+        } label: { gatedLabel("학습 상태", selectedLectureHasState ? nil : .learningState) }
+            .disabled(selectedLecture == nil)
+            .keyboardShortcut("4", modifiers: .command)
+    }
+
+    private var fontSizeMenu: some View {
+        Menu("글씨 크기 (\(Int(userFontScale * 100))%)") {
+            Button("크게") {
+                fontScaleIndex = min(fontScales.count - 1, fontScaleIndex + 1)
+            }
+            .disabled(fontScaleIndex == fontScales.count - 1)
+            .keyboardShortcut("+", modifiers: .command)
+
+            Button("작게") {
+                fontScaleIndex = max(0, fontScaleIndex - 1)
+            }
+            .disabled(fontScaleIndex == 0)
+            .keyboardShortcut("-", modifiers: .command)
+
+            Button("기본 크기") {
+                fontScaleIndex = 1
+            }
+            .disabled(fontScaleIndex == 1)
+            .keyboardShortcut("0", modifiers: .command)
+        }
     }
 
     // MARK: 잠긴 자리
@@ -566,6 +655,22 @@ struct ContentView: View {
     /// 툴바에 들어가는 강의 전환·추가·삭제 메뉴 (사이드바에서 숨긴 강의 선택 UI)
     private var lectureMenu: some View {
         Menu {
+            lectureMenuItems
+        } label: {
+            #if os(macOS)
+            Text(selectedLecture?.title ?? String(localized: "강의 선택"))
+            #else
+            // 칸 위 막대는 좁다 — 긴 강의 이름이 다른 버튼을 … 메뉴로 밀어내지 않게 폭을 정한다.
+            Text(selectedLecture?.title ?? String(localized: "강의 선택"))
+                .lineLimit(1)
+                .frame(maxWidth: 160)
+            #endif
+        }
+    }
+
+    /// 강의 메뉴의 줄들. 새 디자인의 강의 이름 메뉴도 같은 줄을 쓴다.
+    @ViewBuilder
+    private var lectureMenuItems: some View {
             // 선택 기준을 SwiftData 모델 객체가 아니라 안정적인 uuid 로 둔다.
             // (@Model 객체를 Picker 선택/태그로 쓰면 insert 직후 영구 ID 부여 시
             //  hash 가 바뀌어 SwiftUI Picker 내부 캐시가 깨지며 크래시가 남)
@@ -589,16 +694,6 @@ struct ContentView: View {
                 Button("강의 이름 바꾸기…") { askName(lecture, current: lecture.title) }
                 Button("현재 강의 삭제", role: .destructive, action: deleteCurrentLecture)
             }
-        } label: {
-            #if os(macOS)
-            Text(selectedLecture?.title ?? String(localized: "강의 선택"))
-            #else
-            // 칸 위 막대는 좁다 — 긴 강의 이름이 다른 버튼을 … 메뉴로 밀어내지 않게 폭을 정한다.
-            Text(selectedLecture?.title ?? String(localized: "강의 선택"))
-                .lineLimit(1)
-                .frame(maxWidth: 160)
-            #endif
-        }
     }
 
     // MARK: 질문 리스트 (사이드바)
@@ -698,6 +793,15 @@ struct ContentView: View {
             switch DemoMode.screen {
             case "list": break
             case "memo": compactColumn = .content
+            // 새 디자인의 복습 칸 · 아직 못 푼 꼬리질문 하나 (스위치가 꺼져 있으면 쓰이지 않는 장면)
+            case "review":
+                #if os(iOS)
+                cornellTab = .review
+                #endif
+            case "open":
+                selectedQuestion = lecture?.questions
+                    .sorted { $0.createdAt < $1.createdAt }
+                    .first { !$0.isResolved && !$0.linkedFrom.isEmpty }
             default: selectedQuestion = lecture?.questions.first { $0.text == DemoMode.focusQuestion }
             }
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) {
@@ -743,8 +847,9 @@ struct ContentView: View {
 
     /// 현재 강의에 새 블록을 지금 시각으로 추가한다.
     /// 직전(가장 최근 시작) 블록의 기간을 "지금까지"로 맞춰, 블록이 다음 블록 생성 전까지 이어지게 한다.
-    private func addBlockToCurrent() {
-        guard let lecture = selectedLecture else { return }
+    @discardableResult
+    private func addBlockToCurrent() -> Block? {
+        guard let lecture = selectedLecture else { return nil }
         let now = Date.now
         if let prev = lecture.blocks
             .filter({ $0.startTime <= now })
@@ -755,6 +860,7 @@ struct ContentView: View {
         let block = Block(startTime: now)
         block.lecture = lecture
         context.insert(block)
+        return block
     }
 
     /// 블록을 지운다. 역관계를 먼저 끊어 강의의 blocks 배열에서 즉시 사라지게 하고,
@@ -854,7 +960,7 @@ struct ContentView: View {
                     }
 
                     // 마지막 블록 아래, 새 블록이 생길 바로 그 자리에 점선 빈 카드로 둔다
-                    Button(action: addBlockToCurrent) {
+                    Button { addBlockToCurrent() } label: {
                         Label("블록 추가", systemImage: "plus")
                             .frame(maxWidth: .infinity, minHeight: 44)
                             .contentShape(RoundedRectangle(cornerRadius: 10))
