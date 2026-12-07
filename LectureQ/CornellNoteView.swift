@@ -128,6 +128,8 @@ struct CornellRootView<LectureItems: View, MoreItems: View>: View {
                     : Text("복습")
             }
         }
+        // 두 칸의 높이는 글자가 긴 쪽에 맞춘다 (세로로 늘어나 화면을 채우지 않게)
+        .fixedSize(horizontal: false, vertical: true)
         .overlay(alignment: .bottom) {
             Rectangle().fill(CornellPalette.ink).frame(height: 1.5)
         }
