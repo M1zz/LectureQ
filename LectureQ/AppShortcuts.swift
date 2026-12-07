@@ -1,7 +1,15 @@
 import AppIntents
 import Combine
 import CoreSpotlight
+import CoreTransferable
+import LeeoKit
 import SwiftData
+
+// Siri · 단축어 (단축어 · Siri 로 질문 추가는 Pro 칸이다 — Purchases.swift `.shortcuts`).
+//  - "질문노트에 질문 추가" → 무엇을 적을지 묻고, 앱을 열지 않고 지금 강의에 바로 적는다. 다른 앱이 넘긴 글도 받는다.
+//  - "질문노트 풀지 못한 질문 뭐야" → 아직 풀지 못한 질문을 말하고 질문 목록으로 돌려준다.
+//  - "질문노트에서 질문 적기" → 입력창을 연다(⌘⇧N 과 같다).
+//  화면 없이 도는 인텐트도 `QuestionIntentGate.requirePro()` 로 화면과 같은 선을 지킨다.
 
 /// 단축어·Spotlight·Siri 에서 들어온 요청을 화면(ContentView)에 넘기는 다리.
 /// 앱이 꺼져 있다가 단축어로 켜져도, ContentView 가 구독하는 순간 현재 값을 받아 처리한다.
@@ -18,7 +26,7 @@ final class CaptureRequest: ObservableObject {
 
 /// 질문 입력창을 바로 연다 — 앱에서 ⌘⇧N 을 누른 것과 같다.
 struct AddQuestionIntent: AppIntent {
-    static let title: LocalizedStringResource = "질문 추가"
+    static let title: LocalizedStringResource = "질문 입력창 열기"
     static let description = IntentDescription("질문 노트를 열고 지금 보고 있는 강의에 질문을 적는 창을 띄웁니다.")
     static let openAppWhenRun = true
 
@@ -53,6 +61,15 @@ struct QuestionEntity: AppEntity {
         answer = question.answer
         lectureTitle = question.lecture?.title ?? ""
     }
+}
+
+/// 단축어에서 글을 받는 다음 동작(메모 · 메시지 · AI)에 넘기면 질문과 내가 적은 답이 간다.
+extension QuestionEntity: Transferable {
+    static var transferRepresentation: some TransferRepresentation {
+        ProxyRepresentation(exporting: \.plainText)
+    }
+
+    var plainText: String { answer.isEmpty ? text : "\(text)\n\(answer)" }
 }
 
 @available(macOS 15.0, iOS 18.0, *)
@@ -123,19 +140,148 @@ enum QuestionLibrary {
     }
 }
 
+// MARK: - 말로 질문 적기 · 풀지 못한 질문
+
+enum QuestionIntentError: Error, CustomLocalizedStringResourceConvertible {
+    case needsPro
+    case empty
+    case cannotSave
+
+    var localizedStringResource: LocalizedStringResource {
+        switch self {
+        case .needsPro: "단축어와 Siri로 질문 추가는 질문노트 Pro에서 쓸 수 있어요. 앱에서 Pro를 열어 주세요."
+        case .empty: "적을 질문이 비어 있어요."
+        case .cannotSave: "질문을 저장하지 못했어요. 다시 시도해 주세요."
+        }
+    }
+}
+
+enum QuestionIntentGate {
+    /// 화면의 `purchases.allows(.shortcuts)` 와 같은 선. 상품을 아직 못 불러왔으면 먼저 영수증 · 상품을 읽는다.
+    @MainActor
+    static func requirePro() async throws {
+        let purchases = PurchaseManager.shared
+        if !purchases.isSelling { await purchases.refresh() }
+        guard purchases.allows(.shortcuts) else { throw QuestionIntentError.needsPro }
+    }
+
+    /// 질문을 적을 강의: 앱에서 마지막으로 본 강의, 없으면 가장 최근 강의(`lectures` 는 최신순).
+    static func lecture(lastUUID: String, in lectures: [Lecture]) -> Lecture? {
+        lectures.first { !lastUUID.isEmpty && $0.uuid.uuidString == lastUUID } ?? lectures.first
+    }
+}
+
+extension Lecture {
+    /// 이름 없는 새 강의와 지금 시각 블록 하나 — 강의 없이 질문을 적으려 할 때 (ContentView 와 같은 길).
+    static func insertQuick(into context: ModelContext) -> Lecture {
+        let lecture = Lecture(title: String(localized: "새 강의"))
+        context.insert(lecture)
+        let block = Block(startTime: .now)
+        block.lecture = lecture
+        context.insert(block)
+        return lecture
+    }
+}
+
+extension Question {
+    /// 질문 하나를 적는다 — 입력창과 Siri 가 같은 길로 간다.
+    @discardableResult
+    static func capture(_ text: String, timeMark: String, lecture: Lecture, in context: ModelContext) -> Question {
+        let question = Question(text: text, timeMark: timeMark, lecture: lecture)
+        context.insert(question)
+        FeatureTips.donateQuestionSaved()
+        // 강의 중 질문을 붙잡는 순간 — 허브 품질 탭의 '핵심 기능' 칸 (docs/usage-spec.json)
+        LeeoAnalyticsCenter.track(.custom(name: "question_captured", parameters: [:]))
+        return question
+    }
+}
+
+/// "질문노트에 질문 추가" — 무엇을 적을지 묻고, 앱을 열지 않고 지금 강의에 적는다.
+/// 앱이 화면에 쓰는 것과 같은 저장소(mainContext)에 적어 화면과 어긋나지 않는다.
+struct SaveQuestionIntent: AppIntent {
+    static let title: LocalizedStringResource = "질문 추가"
+    static let description = IntentDescription("말하거나 다른 앱이 넘긴 질문을 지금 보고 있는 강의에 바로 적습니다. 시점은 지금 시각입니다.")
+
+    @Parameter(title: "질문", requestValueDialog: IntentDialog("어떤 질문을 적을까요?"))
+    var text: String
+
+    @Dependency private var container: ModelContainer
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$text) 적기")
+    }
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<QuestionEntity> & ProvidesDialog {
+        try await QuestionIntentGate.requirePro()
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty else { throw QuestionIntentError.empty }
+
+        let context = container.mainContext
+        let lectures = (try? context.fetch(FetchDescriptor<Lecture>(sortBy: [SortDescriptor(\.createdAt, order: .reverse)]))) ?? []
+        let last = UserDefaults.standard.string(forKey: "lastLectureUUID") ?? ""
+        let lecture = QuestionIntentGate.lecture(lastUUID: last, in: lectures) ?? Lecture.insertQuick(into: context)
+        let question = Question.capture(trimmed, timeMark: timeMarkString(), lecture: lecture, in: context)
+        do {
+            try context.save()
+        } catch {
+            context.rollback()
+            throw QuestionIntentError.cannotSave
+        }
+        return .result(value: QuestionEntity(question), dialog: "‘\(lecture.title)’에 질문을 적었어요.")
+    }
+}
+
+/// "질문노트 풀지 못한 질문 뭐야" — 아직 풀지 못한 질문, 최근 것부터.
+struct UnresolvedQuestionsIntent: AppIntent {
+    static let title: LocalizedStringResource = "풀지 못한 질문"
+    static let description = IntentDescription("아직 답을 찾지 못한 질문을 최근 것부터 가져옵니다.")
+
+    @Dependency private var container: ModelContainer
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<[QuestionEntity]> & ProvidesDialog {
+        try await QuestionIntentGate.requirePro()
+        let open = QuestionLibrary.questions(in: container).filter { !$0.isResolved }
+        guard let latest = open.first else {
+            return .result(value: [], dialog: "풀지 못한 질문이 없어요.")
+        }
+        return .result(value: open.map(QuestionEntity.init),
+                       dialog: "풀지 못한 질문: \(open.count)개. 가장 최근 질문: ‘\(String(latest.text.prefix(80)))’")
+    }
+}
+
 // MARK: - Siri 문구
 
 struct LectureQShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
-            intent: AddQuestionIntent(),
+            intent: SaveQuestionIntent(),
             phrases: [
                 "\(.applicationName)에 질문 추가",
-                "\(.applicationName)에서 질문 적기",
-                "\(.applicationName) 질문 추가"
+                "\(.applicationName) 질문 추가",
+                "\(.applicationName)에 질문 저장해줘"
             ],
             shortTitle: "질문 추가",
             systemImageName: "questionmark.bubble"
+        )
+        AppShortcut(
+            intent: UnresolvedQuestionsIntent(),
+            phrases: [
+                "\(.applicationName) 풀지 못한 질문 뭐야",
+                "\(.applicationName)에서 안 풀린 질문 보여줘"
+            ],
+            shortTitle: "풀지 못한 질문",
+            systemImageName: "questionmark.circle"
+        )
+        AppShortcut(
+            intent: AddQuestionIntent(),
+            phrases: [
+                "\(.applicationName)에서 질문 적기",
+                "\(.applicationName) 입력창 열어줘"
+            ],
+            shortTitle: "질문 입력창",
+            systemImageName: "square.and.pencil"
         )
     }
 }

@@ -958,11 +958,7 @@ struct ContentView: View {
     /// 새 강의를 만들고(초기 블록 1개 포함) 바로 선택해 메인에 표시한다.
     @discardableResult
     private func addLectureQuick() -> Lecture {
-        let lecture = Lecture(title: String(localized: "새 강의"))
-        context.insert(lecture)
-        let block = Block(startTime: .now)
-        block.lecture = lecture
-        context.insert(block)
+        let lecture = Lecture.insertQuick(into: context)
         selectedLecture = lecture
         selectedQuestion = nil
         return lecture

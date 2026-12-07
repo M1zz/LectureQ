@@ -83,13 +83,8 @@ struct QuickCaptureView: View {
     private func save(keepOpen: Bool = false) {
         let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty, let lecture else { return }
-        let q = Question(text: trimmed,
-                         timeMark: timeMark.trimmingCharacters(in: .whitespaces),
-                         lecture: lecture)
-        context.insert(q)
-        FeatureTips.donateQuestionSaved()
-        // 강의 중 질문을 붙잡는 순간 — 허브 품질 탭의 '핵심 기능' 칸 (docs/usage-spec.json)
-        LeeoAnalyticsCenter.track(.custom(name: "question_captured", parameters: [:]))
+        Question.capture(trimmed, timeMark: timeMark.trimmingCharacters(in: .whitespaces),
+                         lecture: lecture, in: context)   // Siri 와 같은 길 (→ AppShortcuts.swift)
         text = ""
         timeMark = timeMarkString()   // 이어서 적을 다음 질문은 그때의 지금 시각으로
         if keepOpen {
