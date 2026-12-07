@@ -1107,7 +1107,10 @@ struct ContentView: View {
             .hidingWindowTitle()   // 강의명은 툴바 메뉴·열 제목에 이미 보이므로 창 제목은 숨긴다
             .navigationSplitViewColumnWidth(min: 340, ideal: 440)
         } else {
+            // 강의가 없을 때 창 제목에 앱 이름이 나오지 않게 한다 (메인 화면에는 앱 이름을 띄우지 않는다).
             EmptyHint("강의를 선택하세요")
+                .navigationTitle(Text("강의 선택"))
+                .hidingWindowTitle()
         }
     }
 
