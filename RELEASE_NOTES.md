@@ -3,6 +3,183 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+처음 열면 질문 적는 법을 직접 해 볼 수 있어요
+Siri와 단축어로 말로 질문을 적을 수 있어요
+시각을 잘못 넣어도 앱이 꺼지지 않아요
+설정에서 새 노트 디자인을 미리 써 보세요
+
+### App Store (English)
+
+A hands-on guide for your first question
+Add a question by voice with Siri
+Fixed a crash when typing in a time
+Try the new note design in Settings
+
+### App Store (en-GB)
+
+A hands-on guide for your first question
+Add a question by voice with Siri
+Fixed a crash when typing in a time
+Try the new note design in Settings
+
+### 앱스토어 (중국어 간체)
+
+首次打开时可亲手试着记下问题
+用 Siri 和快捷指令说出问题即可记录
+修复了输入时间时可能闪退的问题
+可在设置中抢先体验新版笔记设计
+
+### 앱스토어 (중국어 번체)
+
+首次開啟時可親手試著記下問題
+用 Siri 和捷徑說出問題即可記錄
+修正了輸入時間時可能閃退的問題
+可在設定中搶先體驗新版筆記設計
+
+### 앱스토어 (일본어)
+
+初回起動時に質問の書き方を体験できます
+Siriとショートカットで声で質問を残せます
+時刻の入力で落ちることがある問題を修正しました
+設定で新しいノートデザインを先に試せます
+
+### 앱스토어 (러시아어)
+
+Новое знакомство: запишите первый вопрос
+Диктуйте вопросы через Siri и Команды
+Исправлен сбой при вводе времени
+Новый дизайн заметок — в Настройках
+
+### 앱스토어 (스페인어)
+
+Guía inicial: anota tu primera pregunta
+Dicta tus preguntas con Siri y Atajos
+Corregido un cierre al escribir la hora
+Prueba el nuevo diseño desde Ajustes
+
+### 앱스토어 (독일어)
+
+Neu beim Start: erste Frage ausprobieren
+Fragen per Stimme mit Siri notieren
+Absturz bei der Zeiteingabe behoben
+Neues Design in Einstellungen testen
+
+### 앱스토어 (프랑스어)
+
+Premier lancement : notez une question
+Dictez vos questions avec Siri
+Plantage corrigé à la saisie de l’heure
+Testez le nouveau design dans Réglages
+
+### 앱스토어 (이탈리아어)
+
+Primo avvio: scrivi la prima domanda
+Detta le tue domande con Siri
+Risolto un arresto inserendo l’orario
+Prova il nuovo design dalle Impostazioni
+
+### 앱스토어 (포르투갈어(브라질))
+
+Guia inicial: anote uma pergunta
+Dite suas perguntas com a Siri e Atalhos
+Corrigida uma falha ao digitar o horário
+Teste o novo visual nos Ajustes
+
+### 앱스토어 (태국어)
+
+เปิดครั้งแรกได้ลองจดคำถามด้วยตัวเอง
+พูดเพื่อจดคำถามผ่าน Siri และคำสั่งลัด
+แก้ปัญหาแอปปิดเองเมื่อป้อนเวลา
+ลองดีไซน์ใหม่ก่อนใครได้ในการตั้งค่า
+
+### 앱스토어 (베트남어)
+
+Lần đầu mở: tự tay thử ghi một câu hỏi
+Đọc câu hỏi để ghi lại bằng Siri
+Sửa lỗi thoát ứng dụng khi nhập giờ
+Dùng thử thiết kế mới trong Cài đặt
+
+### 앱스토어 (체코어)
+
+První spuštění: zkuste si zapsat dotaz
+Diktujte otázky přes Siri a Zkratky
+Opraven pád při zadávání času
+Nový vzhled si vyzkoušejte v Nastavení
+
+### 앱스토어 (덴마크어)
+
+Første gang: prøv at notere et spørgsmål
+Dikter spørgsmål med Siri og Genveje
+Rettet et nedbrud ved indtastning af tid
+Prøv det nye design i Indstillinger
+
+### 앱스토어 (그리스어)
+
+Πρώτο άνοιγμα: γράψτε μια ερώτηση
+Υπαγορεύστε ερωτήσεις μέσω Siri
+Διορθώθηκε σφάλμα στην εισαγωγή ώρας
+Δοκιμάστε τη νέα σχεδίαση στις Ρυθμίσεις
+
+### 앱스토어 (핀란드어)
+
+Uusi aloitus: kokeile kirjata kysymys
+Sanele kysymykset Sirillä
+Korjattu kaatuminen aikaa syötettäessä
+Kokeile uutta ulkoasua Asetuksissa
+
+### 앱스토어 (인도네시아어)
+
+Panduan awal: coba catat satu pertanyaan
+Diktekan pertanyaan lewat Siri
+Aplikasi tak lagi tertutup saat isi jam
+Coba desain baru lewat Pengaturan
+
+### 앱스토어 (노르웨이어 보크말, nb)
+
+Første gang: prøv å notere et spørsmål
+Dikter spørsmål med Siri og Snarveier
+Rettet et krasj ved inntasting av tid
+Prøv det nye designet i Innstillinger
+
+### 앱스토어 (네덜란드어)
+
+Eerste keer: noteer zelf een vraag
+Dicteer vragen met Siri en Opdrachten
+Crash bij het invoeren van tijd opgelost
+Test het nieuwe ontwerp in Instellingen
+
+### 앱스토어 (폴란드어)
+
+Pierwsze uruchomienie: zapisz pytanie
+Dyktuj pytania przez Siri i Skróty
+Naprawiono błąd przy wpisywaniu godziny
+Wypróbuj nowy wygląd w Ustawieniach
+
+### 앱스토어 (스웨덴어)
+
+Ny start: prova att anteckna en fråga
+Diktera frågor med Siri och Genvägar
+Åtgärdat en krasch när tid anges
+Testa den nya designen i Inställningar
+
+### 앱스토어 (튀르키예어)
+
+İlk açılışta bir soru yazmayı deneyin
+Sorularınızı Siri ile sesli not edin
+Saat girerken kapanma sorunu giderildi
+Yeni tasarımı Ayarlar’dan deneyin
+
+### 앱스토어 (아랍어)
+
+عند أول فتح: جرّب تدوين سؤال بنفسك
+دوّن أسئلتك بصوتك عبر Siri
+إصلاح توقف التطبيق عند إدخال الوقت
+جرّب التصميم الجديد من الإعدادات
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)

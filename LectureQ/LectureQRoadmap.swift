@@ -54,7 +54,7 @@ extension LectureQSpec {
         .init(id: "lang.more", status: .planned,
               title: NSLocalizedString("더 많은 언어", comment: "Roadmap item: more languages"),
               detail: NSLocalizedString("더 많은 나라 말로 앱을 쓸 수 있게 해요.", comment: "Roadmap item detail: more languages")),
-        .init(id: "onboarding", status: .building,
+        .init(id: "onboarding", status: .shipped("2026.50.1"),
               title: NSLocalizedString("처음 쓰는 법을 직접 해 보기", comment: "Roadmap item: hands-on first-run guide"),
               detail: NSLocalizedString("처음 열면 강의 만들기, 질문 적기, 해결하기를 한 번씩 직접 해 보며 익혀요.", comment: "Roadmap item detail: hands-on first-run guide")),
         .init(id: "a11y.voiceover", status: .building,
