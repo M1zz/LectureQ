@@ -20,7 +20,7 @@ struct ScaledFont: ViewModifier {
     var weight: Font.Weight = .regular
     var design: Font.Design = .default
     func body(content: Content) -> some View {
-        content.font(.system(size: base * scale, weight: weight, design: design))
+        content.leeoFont(size: base * scale, weight: weight, design: design)
     }
 }
 
@@ -48,11 +48,10 @@ struct ScaledStyleFont: ViewModifier {
         }
     }
 
-    func body(content: Content) -> some View {
+    @ViewBuilder func body(content: Content) -> some View {
         let w = weight ?? (style == .headline ? .semibold : .regular)
-        var f = Font.system(size: Self.base(style) * scale, weight: w, design: design)
-        if mono { f = f.monospacedDigit() }
-        return content.font(f)
+        let scaled = content.leeoFont(size: Self.base(style) * scale, weight: w, design: design, relativeTo: style)
+        if mono { scaled.monospacedDigit() } else { scaled }
     }
 }
 
@@ -73,8 +72,17 @@ extension View {
     /// - fontScale: scaledFont(...)가 읽는 배율
     /// - 기본 폰트: 명시적 폰트가 없는 Text 도 배율에 맞게 커지도록 환경 기본 폰트를 배율만큼 키운다.
     func appFontScale(_ scale: CGFloat) -> some View {
-        self.environment(\.fontScale, scale)
-            .environment(\.font, .system(size: 13 * scale))
+        modifier(AppFontScale(scale: scale))
+    }
+}
+
+/// 앱 배율에 iOS 설정의 글자 크기(더 큰 텍스트)까지 곱한 기본 폰트. 맥에서는 배율만 적용된다.
+private struct AppFontScale: ViewModifier {
+    let scale: CGFloat
+    @ScaledMetric(relativeTo: .body) private var base: CGFloat = 13
+    func body(content: Content) -> some View {
+        content.environment(\.fontScale, scale)
+            .environment(\.font, .system(size: base * scale))
     }
 }
 
@@ -82,6 +90,8 @@ struct ContentView: View {
     @Environment(\.modelContext) private var context
     @Query(sort: \Lecture.createdAt, order: .reverse) private var lectures: [Lecture]
     @Query private var allQuestions: [Question]   // 그래프에서 uuid 로 질문을 찾기 위함
+    /// 블록 카드 왼쪽 시간 칸 너비 (BlockView 와 같은 값) — 글자를 키우면 함께 넓어진다.
+    @ScaledMetric(relativeTo: .caption) private var timeGutterWidth: CGFloat = 56
 
     @State private var selectedLecture: Lecture?
     @State private var selectedQuestion: Question?
@@ -1093,7 +1103,7 @@ struct ContentView: View {
                                 .strokeBorder(.tint.opacity(0.5), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4])))
                     }
                     .buttonStyle(.borderless)
-                    .padding(.leading, 66)   // 블록 카드와 같은 줄 (시간 칸 56 + 간격 10)
+                    .padding(.leading, timeGutterWidth + 10)   // 블록 카드와 같은 줄 (시간 칸 + 간격 10)
                 }
                 .padding(16)
             }

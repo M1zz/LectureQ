@@ -162,6 +162,8 @@ struct BlockView: View {
     @State private var confirmingDelete = false
     @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
     private let durationOptions = [15, 30, 45, 60, 75, 90, 120, 150, 180]
+    /// 시각 열 너비 — 글자를 키우면 '11:00' 이 쪼개지지 않게 함께 넓어진다.
+    @ScaledMetric(relativeTo: .caption) private var gutterWidth: CGFloat = 56
 
     private var blockHeight: CGFloat {
         max(260, min(460, CGFloat(block.durationMinutes) * 1.6))
@@ -300,7 +302,7 @@ struct BlockView: View {
                 .scaledFont(.caption2, monospacedDigit: true)
                 .foregroundStyle(.secondary)
         }
-        .frame(width: 56)
+        .frame(width: gutterWidth)
         .frame(height: fillsHeight ? nil : blockHeight)
         .frame(maxHeight: fillsHeight ? .infinity : nil)
     }

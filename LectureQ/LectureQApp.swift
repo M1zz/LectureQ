@@ -42,6 +42,8 @@ struct LectureQApp: App {
                 #if os(macOS)
                 .frame(minWidth: 960, minHeight: 600)
                 #endif
+                // 큰 글씨를 따라가되, 손쉬운 사용 크기(AX1~)에서는 시간 열 · 질문 화면이 넘쳐 xxxLarge 에서 멈춘다.
+                .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
                 .storeFallbackNotice()
                 .satisfactionCheckIfEnabled()
                 // 개발자가 보낸 의견에 답장하면, 앱이 앞으로 올 때 답장을 시트로 보여 준다 (LeeoKit).
