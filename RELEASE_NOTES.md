@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.2
+
+### 앱스토어 (한국어)
+
+큰 글씨 설정에 맞춰 글자가 커져요
+업데이트하면 새로 좋아진 점을 바로 보여 드려요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en, en)
+
+Text now follows your larger text setting
+See what's new right after each update
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Text now follows your larger text setting
+See what's new right after each update
+Smoother and more reliable overall
+
+### App Store (zh-Hans, zh-Hans)
+
+文字会跟随系统的大字体设置
+每次更新后，立即看到新的改进
+整体更稳定、更流畅
+
+### App Store (zh-Hant, zh-Hant)
+
+文字會跟隨系統的放大字體設定
+每次更新後，立刻看到新的改進
+整體更穩定、更流暢
+
+### App Store (ja, ja)
+
+文字サイズの設定に合わせて大きくなります
+アップデート後に新しくなった点をすぐ確認できます
+全体の安定性と動きを改善しました
+
+### App Store (Russian, ru)
+
+Текст увеличивается вместе с настройкой
+После обновления сразу видно, что нового
+Приложение стало стабильнее и плавнее
+
+### App Store (Spanish, es)
+
+El texto respeta el tamaño grande
+Descubre las novedades justo al actualizar
+Más estable y fluida en general
+
+### App Store (German, de)
+
+Text folgt jetzt deiner Schriftgröße
+Neuerungen siehst du direkt nach dem Update
+Insgesamt stabiler und flüssiger
+
+### App Store (French, fr)
+
+Le texte suit votre taille de police
+Découvrez les nouveautés dès la mise à jour
+Plus stable et plus fluide
+
+### App Store (Italian, it)
+
+Il testo segue la dimensione scelta
+Scopri le novità subito dopo l'aggiornamento
+Più stabile e fluida in generale
+
+### App Store (pt-BR, pt-BR)
+
+O texto acompanha o tamanho maior
+Veja as novidades logo depois de atualizar
+Mais estável e fluido no geral
+
+### App Store (Thai, th)
+
+ตัวอักษรขยายตามการตั้งค่าขนาดตัวอักษร
+ดูสิ่งใหม่ได้ทันทีหลังอัปเดต
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (Vietnamese, vi)
+
+Chữ phóng to theo cài đặt cỡ chữ
+Xem ngay điểm mới sau mỗi lần cập nhật
+Ổn định và mượt mà hơn
+
+### App Store (Czech, cs)
+
+Text se řídí nastavením velikosti písma
+Novinky uvidíte hned po aktualizaci
+Celkově stabilnější a plynulejší
+
+### App Store (Danish, da)
+
+Teksten følger din tekststørrelse
+Se nyhederne lige efter opdateringen
+Generelt mere stabil og smidig
+
+### App Store (Greek, el)
+
+Το κείμενο ακολουθεί το μέγεθος γραμμάτων
+Δείτε τι νέο υπάρχει μόλις ενημερώσετε
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (Finnish, fi)
+
+Teksti seuraa tekstikokoasetusta
+Näet uudistukset heti päivityksen jälkeen
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (Indonesian, id)
+
+Teks mengikuti pengaturan teks besar
+Lihat yang baru langsung setelah memperbarui
+Lebih stabil dan lancar
+
+### App Store (Norwegian, nb)
+
+Teksten følger tekststørrelsen din
+Se nyhetene rett etter oppdateringen
+Mer stabil og jevnere i bruk
+
+### App Store (Dutch, nl)
+
+Tekst volgt nu je tekstgrootte
+Zie direct na de update wat er nieuw is
+Stabieler en soepeler in gebruik
+
+### App Store (Polish, pl)
+
+Tekst dopasowuje się do rozmiaru czcionki
+Nowości zobaczysz zaraz po aktualizacji
+Stabilniejsze i płynniejsze działanie
+
+### App Store (Swedish, sv)
+
+Texten följer din textstorlek
+Se nyheterna direkt efter uppdateringen
+Stabilare och smidigare överlag
+
+### App Store (Turkish, tr)
+
+Metin, büyük yazı ayarınıza uyar
+Güncellemeden hemen sonra yenilikleri görün
+Daha kararlı ve akıcı çalışma
+
+### App Store (Arabic, ar)
+
+يكبر النص وفق إعداد حجم الخط
+اطّلع على الجديد فور التحديث
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)
