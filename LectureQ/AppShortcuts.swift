@@ -145,12 +145,16 @@ enum QuestionLibrary {
 enum QuestionIntentError: Error, CustomLocalizedStringResourceConvertible {
     case needsPro
     case empty
+    case emptyAnswer
+    case notFound
     case cannotSave
 
     var localizedStringResource: LocalizedStringResource {
         switch self {
         case .needsPro: "단축어와 Siri로 질문 추가는 질문노트 Pro에서 쓸 수 있어요. 앱에서 Pro를 열어 주세요."
         case .empty: "적을 질문이 비어 있어요."
+        case .emptyAnswer: "답이 비어 있어요."
+        case .notFound: "그 질문을 찾지 못했어요."
         case .cannotSave: "질문을 저장하지 못했어요. 다시 시도해 주세요."
         }
     }
@@ -193,6 +197,23 @@ extension Question {
         // 강의 중 질문을 붙잡는 순간 — 허브 품질 탭의 '핵심 기능' 칸 (docs/usage-spec.json)
         LeeoAnalyticsCenter.track(.custom(name: "question_captured", parameters: [:]))
         return question
+    }
+
+    /// 푼다: 해결됨 + 배운 점에 포함. 화면의 "답 적고 풀기"와 Siri 가 같은 길로 간다.
+    @MainActor
+    func solve() {
+        isResolved = true
+        isLearned = true
+        // 질문을 풀어낸 순간: 만족도 질문의 근거가 되는 긍정 행동
+        LeeoEngagement.shared.registerSignificantEvent()
+    }
+
+    /// 말로 적은 답을 붙이고 푼다. 이미 적어 둔 답은 지우지 않고 그 아래에 잇는다.
+    @MainActor
+    func solve(answer newAnswer: String) {
+        let current = answer.trimmingCharacters(in: .whitespacesAndNewlines)
+        answer = current.isEmpty ? newAnswer : current + "\n" + newAnswer
+        solve()
     }
 }
 
@@ -251,6 +272,46 @@ struct UnresolvedQuestionsIntent: AppIntent {
     }
 }
 
+/// "질문노트에 답 적기" — 고른 질문에 내 말로 정리한 답을 적고 푼다. 답은 배운 점에 들어간다.
+struct AnswerQuestionIntent: AppIntent {
+    static let title: LocalizedStringResource = "답 적고 풀기"
+    static let description = IntentDescription("고른 질문에 내 말로 정리한 답을 적고 풀린 질문으로 바꿉니다. 답은 배운 점에 들어갑니다.")
+
+    @Parameter(title: "질문", requestValueDialog: IntentDialog("어떤 질문에 답할까요?"))
+    var question: QuestionEntity
+
+    @Parameter(title: "답", requestValueDialog: IntentDialog("배운 점을 내 말로 말해 주세요."))
+    var answer: String
+
+    @Dependency private var container: ModelContainer
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$question)에 답 적기: \(\.$answer)")
+    }
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<QuestionEntity> & ProvidesDialog {
+        try await QuestionIntentGate.requirePro()
+        let trimmed = answer.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty else { throw QuestionIntentError.emptyAnswer }
+
+        let context = container.mainContext
+        let id = question.id
+        guard let saved = try? context.fetch(FetchDescriptor<Question>(predicate: #Predicate { $0.uuid == id })).first else {
+            throw QuestionIntentError.notFound
+        }
+        saved.solve(answer: trimmed)
+        do {
+            try context.save()
+        } catch {
+            context.rollback()
+            throw QuestionIntentError.cannotSave
+        }
+        return .result(value: QuestionEntity(saved),
+                       dialog: "‘\(String(saved.text.prefix(60)))’ 질문을 풀었어요. 답은 배운 점에 들어갔어요.")
+    }
+}
+
 // MARK: - Siri 문구
 
 struct LectureQShortcuts: AppShortcutsProvider {
@@ -273,6 +334,15 @@ struct LectureQShortcuts: AppShortcutsProvider {
             ],
             shortTitle: "풀지 못한 질문",
             systemImageName: "questionmark.circle"
+        )
+        AppShortcut(
+            intent: AnswerQuestionIntent(),
+            phrases: [
+                "\(.applicationName)에 답 적기",
+                "\(.applicationName)에서 질문 풀기"
+            ],
+            shortTitle: "답 적고 풀기",
+            systemImageName: "checkmark.circle"
         )
         AppShortcut(
             intent: AddQuestionIntent(),

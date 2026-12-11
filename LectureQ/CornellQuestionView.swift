@@ -219,11 +219,8 @@ struct CornellQuestionView: View {
             answerFocused = true
             return
         }
-        question.isResolved = true
-        question.isLearned = true
+        question.solve()
         answerFocused = false
-        // 질문을 풀어낸 순간: 만족도 질문의 근거가 되는 긍정 행동
-        LeeoEngagement.shared.registerSignificantEvent()
     }
 
     // MARK: 한 줄씩: AI 프롬프트 · 꼬리질문

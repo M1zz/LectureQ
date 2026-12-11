@@ -39,4 +39,22 @@ final class QuestionIntentTests: XCTestCase {
         XCTAssertTrue(question.lecture === lecture)
         XCTAssertEqual(QuestionEntity(question).plainText, "왜 하늘은 파랄까?")
     }
+
+    func testSolveWithAnswerKeepsEarlierAnswerAndMarksLearned() throws {
+        let context = try makeContext()
+        let lecture = Lecture.insertQuick(into: context)
+        let question = Question.capture("힙은 왜 느릴까?", timeMark: "10:10", lecture: lecture, in: context)
+        question.isLearned = false
+
+        question.solve(answer: "정렬을 지키려고 매번 자리를 바꾼다.")
+        XCTAssertTrue(question.isResolved)
+        XCTAssertTrue(question.isLearned)
+        XCTAssertEqual(question.answer, "정렬을 지키려고 매번 자리를 바꾼다.")
+
+        // 이미 적어 둔 답은 지우지 않고 아래에 잇는다
+        question.solve(answer: "그래도 꺼내기는 빠르다.")
+        XCTAssertEqual(question.answer, "정렬을 지키려고 매번 자리를 바꾼다.\n그래도 꺼내기는 빠르다.")
+        try context.save()
+        XCTAssertEqual(QuestionEntity(question).answer, question.answer)
+    }
 }
