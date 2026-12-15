@@ -46,6 +46,18 @@ enum LectureQSpec: LeeoAppSpec {
             gate: LeeoGatePolicy(
                 freeLimits: [ProFeature.unlimitedLectures.rawValue: freeLectureLimit],
                 proOnly: Set(ProFeature.allCases.filter { $0 != .unlimitedLectures }.map(\.rawValue))),
+            // 선물하기 — 칸(Plus · Pro) × 기간(1개월 · 1년) 구독 선물. 보내는 사람이 소모성 선물 상품을 사면
+            // 허브 공개 DB 의 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 여는 것은 App Store 다(지침 3.1.1).
+            moreGifts: [
+                (giftPlusMonthlyID, plusMonthlyID, "Plus", LeeoGiftTerm.month),
+                (giftPlusYearlyID, plusYearlyID, "Plus", .year),
+                (giftProMonthlyID, proMonthlyID, "Pro", .month),
+                (giftProYearlyID, proYearlyID, "Pro", .year),
+            ].map { gift, grants, tier, term in
+                LeeoGiftConfig(productID: gift, grantsProductID: grants,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, tierName: tier, term: term)
+            },
             tipJar: LeeoTipJarConfig(productIDs: tipProductIDs)
         )
     )
@@ -70,6 +82,12 @@ enum LectureQSpec: LeeoAppSpec {
     static let proUpgradeID = "com.lectureq.LectureQ.pro.upgrade"
     /// 구독 졸업: 구독 중인 사람에게만 보이는 Pro 평생.
     static let proGraduateID = "com.lectureq.LectureQ.pro.graduate"
+    /// 구독 선물(소모성). 사면 받는 사람에게 그 구독의 무료 기간(1개월 · 1년)이 App Store 오퍼 코드로 간다.
+    /// 값은 같은 구독보다 20% 싸다(2026-12-15 결정). ⚠️ `saleProductIDs` · `entitlementIDs` 에 넣지 않는다 — 넣으면 선물을 산 사람이 그 칸이 된다.
+    static let giftPlusMonthlyID = "com.lectureq.LectureQ.gift.plus.monthly"
+    static let giftPlusYearlyID = "com.lectureq.LectureQ.gift.plus.yearly"
+    static let giftProMonthlyID = "com.lectureq.LectureQ.gift.pro.monthly"
+    static let giftProYearlyID = "com.lectureq.LectureQ.gift.pro.yearly"
 
     static let tipProductIDs = ["com.lectureq.LectureQ.tip.small",
                                 "com.lectureq.LectureQ.tip.medium",
