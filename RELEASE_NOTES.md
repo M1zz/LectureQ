@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.51.1
+
+### 앱스토어 (한국어)
+
+Siri와 단축어로 질문에 답을 적고 풀 수 있어요
+Plus와 Pro 구독을 선물할 수 있어요
+선물은 구독보다 20% 싸게 보낼 수 있어요
+
+### App Store (en, en)
+
+Answer and solve a question with Siri and Shortcuts
+You can now gift Plus and Pro subscriptions
+Gifts cost 20% less than a regular subscription
+
+### App Store (en-GB)
+
+Answer and solve a question with Siri and Shortcuts
+You can now gift Plus and Pro subscriptions
+Gifts cost 20% less than a regular subscription
+
+### App Store (zh-Hans, zh-Hans)
+
+可通过 Siri 和快捷指令写下答案并解决问题
+现在可以赠送 Plus 和 Pro 订阅
+赠送比普通订阅便宜 20%
+
+### App Store (zh-Hant, zh-Hant)
+
+可透過 Siri 與捷徑寫下答案並解決問題
+現在可以贈送 Plus 與 Pro 訂閱
+贈送比一般訂閱便宜 20%
+
+### App Store (ja, ja)
+
+Siri とショートカットで質問に答えを書いて解決できます
+Plus と Pro のサブスクリプションを贈れるようになりました
+ギフトは通常より 20% お得です
+
+### App Store (Russian, ru)
+
+Записывайте ответ и закрывайте вопрос через Siri и Команды
+Теперь можно дарить подписки Plus и Pro
+Подарок стоит на 20% дешевле обычной подписки
+
+### App Store (Spanish, es)
+
+Responde y resuelve preguntas con Siri y Atajos
+Ahora puedes regalar suscripciones Plus y Pro
+Los regalos cuestan un 20% menos que la suscripción
+
+### App Store (German, de)
+
+Fragen mit Siri und Kurzbefehlen beantworten und lösen
+Plus und Pro Abos lassen sich jetzt verschenken
+Geschenke kosten 20% weniger als ein normales Abo
+
+### App Store (French, fr)
+
+Répondez et résolvez une question avec Siri et Raccourcis
+Vous pouvez désormais offrir un abonnement Plus ou Pro
+Les cadeaux coûtent 20% de moins qu’un abonnement
+
+### App Store (Italian, it)
+
+Rispondi e risolvi una domanda con Siri e Comandi rapidi
+Ora puoi regalare gli abbonamenti Plus e Pro
+I regali costano il 20% in meno dell’abbonamento
+
+### App Store (pt-BR, pt-BR)
+
+Responda e resolva perguntas com a Siri e Atalhos
+Agora você pode presentear assinaturas Plus e Pro
+Presentes custam 20% menos que a assinatura
+
+### App Store (Thai, th)
+
+เขียนคำตอบและปิดคำถามได้ด้วย Siri และคำสั่งลัด
+ตอนนี้ส่งสมาชิก Plus และ Pro เป็นของขวัญได้แล้ว
+ของขวัญถูกกว่าการสมัครปกติ 20%
+
+### App Store (Vietnamese, vi)
+
+Viết câu trả lời và giải quyết câu hỏi bằng Siri và Phím tắt
+Giờ bạn có thể tặng gói Plus và Pro
+Quà tặng rẻ hơn gói thường 20%
+
+### App Store (Czech, cs)
+
+Odpovězte a vyřešte otázku pomocí Siri a Zkratek
+Předplatné Plus a Pro teď můžete darovat
+Dárek stojí o 20 % méně než běžné předplatné
+
+### App Store (Danish, da)
+
+Svar på og løs et spørgsmål med Siri og Genveje
+Nu kan du give Plus og Pro i gave
+Gaver koster 20 % mindre end et almindeligt abonnement
+
+### App Store (Greek, el)
+
+Απαντήστε και λύστε μια ερώτηση με τη Siri και τις Συντομεύσεις
+Τώρα μπορείτε να χαρίσετε συνδρομή Plus και Pro
+Τα δώρα κοστίζουν 20% λιγότερο από τη συνδρομή
+
+### App Store (Finnish, fi)
+
+Vastaa ja ratkaise kysymys Sirin ja Pikakomentojen avulla
+Voit nyt antaa Plus- ja Pro-tilauksen lahjaksi
+Lahja maksaa 20 % vähemmän kuin tavallinen tilaus
+
+### App Store (Indonesian, id)
+
+Jawab dan selesaikan pertanyaan lewat Siri dan Pintasan
+Kini Anda bisa menghadiahkan langganan Plus dan Pro
+Hadiah 20% lebih murah dari langganan biasa
+
+### App Store (Norwegian, nb)
+
+Svar på og løs et spørsmål med Siri og Snarveier
+Nå kan du gi Plus og Pro i gave
+Gaver koster 20 % mindre enn vanlig abonnement
+
+### App Store (Dutch, nl)
+
+Beantwoord en los een vraag op met Siri en Opdrachten
+Je kunt nu Plus en Pro cadeau doen
+Cadeaus kosten 20% minder dan een gewoon abonnement
+
+### App Store (Polish, pl)
+
+Odpowiadaj i rozwiązuj pytania przez Siri i Skróty
+Teraz możesz podarować subskrypcję Plus i Pro
+Prezent kosztuje 20% mniej niż zwykła subskrypcja
+
+### App Store (Swedish, sv)
+
+Svara på och lös en fråga med Siri och Genvägar
+Nu kan du ge bort Plus och Pro i present
+Presenter kostar 20 % mindre än ett vanligt abonnemang
+
+### App Store (Turkish, tr)
+
+Siri ve Kestirmeler ile soruyu yanıtlayıp çözün
+Artık Plus ve Pro aboneliğini hediye edebilirsiniz
+Hediyeler normal abonelikten %20 daha ucuz
+
+### App Store (Arabic, ar)
+
+اكتب الإجابة وحُلّ السؤال عبر Siri والاختصارات
+يمكنك الآن إهداء اشتراك Plus أو Pro
+الهدية أرخص بنسبة 20% من الاشتراك العادي
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어)
