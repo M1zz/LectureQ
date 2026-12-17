@@ -28,10 +28,6 @@ struct SettingsView: View {
                 Section {
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     LeeoShareAppLink<LectureQSpec>()
-                    LeeoTipJarLink<LectureQSpec>(tipJar: PurchaseManager.shared.tipJar)
-                    if let first = PurchaseManager.shared.store.gifts.first, let last = PurchaseManager.shared.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: PurchaseManager.shared.store.gifts)
-                    }
                 }
             }
             .formStyle(.grouped)
@@ -58,7 +54,7 @@ struct SettingsView: View {
         }
     }
 
-    /// 지금 쓰는 칸 · 요금제 보기 · 구독 관리 · 평생으로 바꾸기 · 구매 복원.
+    /// 요금제와 응원: 지금 쓰는 칸 · 요금제 보기 · 구독 관리 · 평생으로 바꾸기, 응원 · 선물, 구매 복원.
     private var planSection: some View {
         Section {
             LabeledContent("지금 쓰는 칸", value: purchases.tier.title)
@@ -82,6 +78,10 @@ struct SettingsView: View {
                     }
                 }
             }
+            LeeoTipJarLink<LectureQSpec>(tipJar: PurchaseManager.shared.tipJar)
+            if let first = PurchaseManager.shared.store.gifts.first, let last = PurchaseManager.shared.store.gifts.last {
+                GiftLink(first: first, last: last, gifts: PurchaseManager.shared.store.gifts)
+            }
             Button("구매 복원") {
                 Task {
                     restoreMessage = nil
@@ -95,7 +95,7 @@ struct SettingsView: View {
                     .foregroundStyle(.secondary)
             }
         } header: {
-            Text("요금제")
+            Text(LeeoTipText.planSection)
         }
     }
 
