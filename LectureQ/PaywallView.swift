@@ -59,7 +59,7 @@ struct PaywallView: View {
                     if let message = purchases.failureMessage, purchases.isSelling {
                         Label(message, systemImage: "exclamationmark.triangle")
                             .scaledFont(.body)
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(Color("OrangeText"))
                     }
                     legal
                 }
