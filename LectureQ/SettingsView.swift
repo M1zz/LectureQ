@@ -21,6 +21,11 @@ struct SettingsView: View {
             Form {
                 planSection
 
+                // 정한 시간에 답을 못 찾은 질문 — 무료 (→ ComebackReminder.swift)
+                Section {
+                    ComebackReminderRows(title: "풀지 못한 질문 알림")
+                }
+
                 Section("지원") {
                     LeeoSupportSection<LectureQSpec>()
                 }

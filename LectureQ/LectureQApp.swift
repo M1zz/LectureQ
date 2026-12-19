@@ -3,10 +3,12 @@ import SwiftData
 import LeeoKit
 import TipKit
 import AppIntents
+import UserNotifications
 
 @main
 struct LectureQApp: App {
     let container: ModelContainer
+    @Environment(\.scenePhase) private var scenePhase
 
     init() {
         // 단위 테스트(LectureQTests)가 이 앱을 호스트로 띄울 때: 사용자의 실제 저장 파일을 열지 않고,
@@ -34,6 +36,9 @@ struct LectureQApp: App {
         // Siri · Spotlight 의 질문 찾기가 같은 저장소를 읽게 한다 (→ AppShortcuts.swift)
         let container = container
         AppDependencyManager.shared.add(dependency: container)
+        // 답을 못 찾은 질문 알림이 같은 저장소를 읽고, 누르면 그 질문을 연다 (→ ComebackReminder.swift).
+        ComebackReminder.container = container
+        UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
     }
 
     var body: some Scene {
@@ -55,6 +60,10 @@ struct LectureQApp: App {
                 // 영수증 · 상품 · 구독을 읽는다 (→ Purchases.swift). 팁 결제도 같은 리스너가 받는다.
                 .task { if !Self.isRunningUnitTests { await PurchaseManager.shared.refresh() } }
                 .appLocale()
+                // 답을 못 찾은 질문 알림을 지금 질문으로 다시 채운다.
+                .onChange(of: scenePhase) { _, phase in
+                    if phase == .background { ComebackReminder.refresh() }
+                }
         }
         .modelContainer(container)
         #if os(macOS)

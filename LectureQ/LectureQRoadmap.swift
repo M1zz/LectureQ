@@ -33,7 +33,7 @@ extension LectureQSpec {
         .init(id: "backup", status: .planned,
               title: NSLocalizedString("백업과 내보내기", comment: "Roadmap item: backup and export"),
               detail: NSLocalizedString("강의와 질문을 파일로 저장하고 다시 불러올 수 있어요.", comment: "Roadmap item detail: backup and export")),
-        .init(id: "notifications", status: .planned,
+        .init(id: "notifications", status: .building,
               title: NSLocalizedString("알림", comment: "Roadmap item: notifications"),
               detail: NSLocalizedString("아직 답을 못 찾은 질문을 잊지 않도록 알맞은 때에 알려 줘요.", comment: "Roadmap item detail: notifications")),
         .init(id: "widgets", status: .planned,
