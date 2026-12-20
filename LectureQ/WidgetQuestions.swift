@@ -28,7 +28,10 @@ struct WidgetQuestions: Codable, Equatable {
     /// 그날 보일 질문. 날마다 다음 질문으로 돌아간다.
     func item(on day: Date, calendar: Calendar = .current) -> Item? {
         guard !items.isEmpty else { return nil }
-        return items[(calendar.ordinality(of: .day, in: .era, for: day) ?? 0) % items.count]
+        // era 로 세면 옛 시간대 차이 때문에 자정 직후가 어제로 나온다 — 2001년 첫날부터 센다.
+        let number = calendar.dateComponents([.day], from: calendar.startOfDay(for: Date(timeIntervalSinceReferenceDate: 0)),
+                                             to: calendar.startOfDay(for: day)).day ?? 0
+        return items[number % items.count]
     }
 
     /// 위젯 주소가 가리키는 질문.

@@ -35,6 +35,8 @@ final class WidgetQuestionsTests: XCTestCase {
 
         let today = Date.now, tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: today)!
         XCTAssertNotEqual(widget.item(on: today), widget.item(on: tomorrow))
+        let midnight = Calendar.current.startOfDay(for: today)
+        XCTAssertEqual(widget.item(on: midnight), widget.item(on: midnight.addingTimeInterval(3600 * 20)))
         XCTAssertNil(WidgetQuestions.empty.item(on: today))
         XCTAssertEqual(WidgetQuestions.questionID(from: widget.items[0].url), questions[0].uuid)
     }
