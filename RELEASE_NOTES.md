@@ -41,31 +41,31 @@ Smoother and more reliable overall
 決めた時刻に答えのない質問をお知らせします
 全体の安定性と動きを改善しました
 
-### App Store (ru)
+### App Store (Russian)
 
 Один нерешённый вопрос в день в виджете
 Напоминание вернуться к открытым вопросам
 Приложение стало стабильнее и плавнее
 
-### App Store (es)
+### App Store (Spanish)
 
 Una pregunta sin resolver al día en el widget
 Un aviso para volver a las preguntas abiertas
 Más estable y fluida en general
 
-### App Store (de)
+### App Store (German)
 
 Jeden Tag eine ungelöste Frage im Widget
 Erinnerung an Fragen, die noch offen sind
 Insgesamt stabiler und flüssiger
 
-### App Store (fr)
+### App Store (French)
 
 Une question non résolue par jour en widget
 Un rappel pour revenir aux questions ouvertes
 Plus stable et plus fluide
 
-### App Store (it)
+### App Store (Italian)
 
 Una domanda irrisolta al giorno nel widget
 Un promemoria per le domande ancora aperte
@@ -77,79 +77,79 @@ Uma pergunta sem resposta por dia no widget
 Um lembrete para voltar às perguntas em aberto
 Mais estável e fluido no geral
 
-### App Store (th)
+### App Store (Thai)
 
 ดูคำถามที่ยังตอบไม่ได้วันละข้อในวิดเจ็ต
 เตือนให้กลับมาดูคำถามที่ยังค้างอยู่
 ทำงานเสถียรและลื่นไหลขึ้น
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Mỗi ngày một câu hỏi chưa giải trên tiện ích
 Nhắc bạn xem lại những câu còn bỏ ngỏ
 Ổn định và mượt mà hơn
 
-### App Store (cs)
+### App Store (Czech)
 
 Jedna nevyřešená otázka denně ve widgetu
 Připomínka otázek, které jsou stále otevřené
 Celkově stabilnější a plynulejší
 
-### App Store (da)
+### App Store (Danish)
 
 Et uløst spørgsmål om dagen i widgetten
 En påmindelse om spørgsmål der stadig er åbne
 Generelt mere stabil og smidig
 
-### App Store (el)
+### App Store (Greek)
 
 Μια άλυτη ερώτηση τη μέρα στο widget
 Υπενθύμιση για ερωτήσεις που μένουν ανοιχτές
 Πιο σταθερή και ομαλή λειτουργία
 
-### App Store (fi)
+### App Store (Finnish)
 
 Yksi ratkaisematon kysymys päivässä widgetissä
 Muistutus kysymyksistä, jotka ovat yhä auki
 Vakaampi ja sujuvampi kokonaisuus
 
-### App Store (id)
+### App Store (Indonesian)
 
 Satu pertanyaan belum terjawab per hari di widget
 Pengingat untuk membuka lagi pertanyaan itu
 Lebih stabil dan lancar
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Ett uløst spørsmål om dagen i widgeten
 En påminnelse om spørsmål som står åpne
 Mer stabil og jevnere i bruk
 
-### App Store (nl)
+### App Store (Dutch)
 
 Elke dag één onopgeloste vraag in een widget
 Een herinnering aan vragen die nog openstaan
 Stabieler en soepeler in gebruik
 
-### App Store (pl)
+### App Store (Polish)
 
 Jedno nierozwiązane pytanie dziennie w widżecie
 Przypomnienie o pytaniach wciąż bez odpowiedzi
 Stabilniejsze i płynniejsze działanie
 
-### App Store (sv)
+### App Store (Swedish)
 
 En olöst fråga om dagen i widgeten
 En påminnelse om frågor som är kvar
 Stabilare och smidigare överlag
 
-### App Store (tr)
+### App Store (Turkish)
 
 Widget'ta her gün çözülmemiş bir soru
 Cevapsız sorulara dönmeniz için hatırlatma
 Daha kararlı ve akıcı çalışma
 
-### App Store (ar)
+### App Store (Arabic)
 
 سؤال واحد دون حل كل يوم في الأداة
 تذكير بالعودة إلى الأسئلة المفتوحة
