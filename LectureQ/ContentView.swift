@@ -483,7 +483,10 @@ struct ContentView: View {
             restoreSelection()
             presentOnboardingIfNeeded()
         }
-        .onOpenURL { handleHandoff($0) }
+        .onOpenURL { url in
+            // 위젯을 누르면 그 질문을 연다 (→ WidgetQuestions.swift)
+            if let id = WidgetQuestions.questionID(from: url) { captureRequest.openQuestionID = id } else { handleHandoff(url) }
+        }
         .onReceive(captureRequest.$isPending) { pending in
             guard pending else { return }
             captureRequest.isPending = false

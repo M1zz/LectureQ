@@ -63,6 +63,11 @@ struct LectureQApp: App {
                 // 답을 못 찾은 질문 알림을 지금 질문으로 다시 채운다.
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .background { ComebackReminder.refresh() }
+                    QuestionLibrary.refreshWidget(container)
+                }
+                // 질문을 적거나 풀면 위젯도 바로 바뀐다 (→ WidgetQuestions.swift).
+                .onReceive(NotificationCenter.default.publisher(for: ModelContext.didSave).receive(on: RunLoop.main)) { _ in
+                    QuestionLibrary.refreshWidget(container)
                 }
         }
         .modelContainer(container)

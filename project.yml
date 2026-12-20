@@ -26,7 +26,7 @@ settings:
 packages:
   LeeoKit:
     url: https://github.com/M1zz/LeeoKit.git
-    majorVersion: 3.91.0
+    majorVersion: 3.92.3
 
 targets:
   # Mac · iPhone · iPad · Vision Pro 한 타깃 — 번들 ID 와 앱 레코드가 하나라 한 번 사면 모든 기기에서 쓴다(유니버설 구매).
@@ -44,6 +44,7 @@ targets:
         buildPhase: resources
     dependencies:
       - package: LeeoKit
+      - target: LectureQWidget
     scheme:
       testTargets:
         - LectureQTests
@@ -64,6 +65,9 @@ targets:
           - CloudKit
         # 다른 기기에서 고친 공책을 바로 받는 조용한 알림 (CloudKit 동기화)
         com.apple.developer.aps-environment: development
+        # 위젯에 못 푼 질문을 넘긴다 (→ WidgetQuestions.swift)
+        com.apple.security.application-groups:
+          - group.com.lectureq.LectureQ
     info:
       path: LectureQ/Info.plist
       properties:
@@ -107,6 +111,30 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         # 앱 강조색 = 아이콘의 남색 노트 (시스템 Indigo)
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+
+  # 위젯: 아직 못 푼 질문 하나. 앱이 앱 그룹에 적어 둔 것만 읽는다 (Mac · iPhone · iPad · Vision Pro).
+  LectureQWidget:
+    type: app-extension
+    platform: auto
+    supportedDestinations: [macOS, iOS, visionOS]
+    sources:
+      - path: LectureQWidget
+      - path: LectureQ/WidgetQuestions.swift
+      - path: LectureQ/AppLocale.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.lectureq.LectureQ.widget
+        PRODUCT_NAME: LectureQWidget
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: LectureQWidget/Info.plist
+        INFOPLIST_KEY_CFBundleDisplayName: LectureQ
+        TARGETED_DEVICE_FAMILY: "1,2,7"
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_ENTITLEMENTS: LectureQWidget/LectureQWidget.entitlements
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": LectureQWidget/LectureQWidget-mac.entitlements
+        "LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]": ["$(inherited)", "@executable_path/../Frameworks", "@executable_path/../../../../Frameworks"]
 
   # 핵심 순수 로직(마크다운 가져오기 해석 · 시점 계산 · 질문 블록 배치) 단위 테스트.
   # 앱을 호스트로 띄우되, 앱은 테스트 중엔 메모리 저장소만 쓴다(LectureQApp.isRunningUnitTests).

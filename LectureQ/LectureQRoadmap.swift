@@ -36,7 +36,7 @@ extension LectureQSpec {
         .init(id: "notifications", status: .building,
               title: NSLocalizedString("알림", comment: "Roadmap item: notifications"),
               detail: NSLocalizedString("아직 답을 못 찾은 질문을 잊지 않도록 알맞은 때에 알려 줘요.", comment: "Roadmap item detail: notifications")),
-        .init(id: "widgets", status: .planned,
+        .init(id: "widgets", status: .building,
               title: NSLocalizedString("데스크탑 위젯", comment: "Roadmap item: desktop widgets"),
               detail: NSLocalizedString("앱을 열지 않고 데스크탑에서 남은 질문을 바로 확인해요.", comment: "Roadmap item detail: desktop widgets")),
         .init(id: "lock.faceid", status: .planned,

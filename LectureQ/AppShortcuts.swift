@@ -131,6 +131,18 @@ enum QuestionLibrary {
         return ((try? ModelContext(container).fetch(descriptor)) ?? []).filter { !$0.text.isEmpty }
     }
 
+    /// 위젯에 보일 못 푼 질문을 지금 것에 맞춘다 (→ WidgetQuestions.swift).
+    static func refreshWidget(_ container: ModelContainer) {
+        widgetQuestions(questions(in: container)).save()
+    }
+
+    static func widgetQuestions(_ questions: [Question]) -> WidgetQuestions {
+        let open = questions.filter { !$0.isResolved }.sorted { $0.createdAt < $1.createdAt }
+        return WidgetQuestions(count: open.count, items: open.prefix(WidgetQuestions.limit).map {
+            .init(id: $0.uuid, text: $0.text, lecture: $0.lecture?.title ?? "")
+        })
+    }
+
     /// Spotlight 에 싣는 질문을 지금 것에 맞춘다. 앱을 열 때와 뒤로 보낼 때 부른다.
     static func reindex(_ container: ModelContainer) async {
         guard #available(macOS 15.0, iOS 18.0, *) else { return }
