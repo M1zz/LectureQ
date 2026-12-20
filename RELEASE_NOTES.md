@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+아직 못 푼 질문을 날마다 하나씩 위젯으로 봐요
+정한 시각에 답을 못 찾은 질문을 꺼내 드려요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en)
+
+One unsolved question a day in a widget
+A reminder to revisit questions still open
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+One unsolved question a day in a widget
+A reminder to revisit questions still open
+Smoother and more reliable overall
+
+### App Store (zh-Hans)
+
+小组件每天显示一个还没解决的问题
+在设定的时间提醒你回看没有答案的问题
+整体更稳定、更流畅
+
+### App Store (zh-Hant)
+
+小工具每天顯示一個還沒解決的問題
+在設定的時間提醒你回看沒有答案的問題
+整體更穩定、更流暢
+
+### App Store (ja)
+
+まだ解けていない質問を毎日ひとつウィジェットに
+決めた時刻に答えのない質問をお知らせします
+全体の安定性と動きを改善しました
+
+### App Store (ru)
+
+Один нерешённый вопрос в день в виджете
+Напоминание вернуться к открытым вопросам
+Приложение стало стабильнее и плавнее
+
+### App Store (es)
+
+Una pregunta sin resolver al día en el widget
+Un aviso para volver a las preguntas abiertas
+Más estable y fluida en general
+
+### App Store (de)
+
+Jeden Tag eine ungelöste Frage im Widget
+Erinnerung an Fragen, die noch offen sind
+Insgesamt stabiler und flüssiger
+
+### App Store (fr)
+
+Une question non résolue par jour en widget
+Un rappel pour revenir aux questions ouvertes
+Plus stable et plus fluide
+
+### App Store (it)
+
+Una domanda irrisolta al giorno nel widget
+Un promemoria per le domande ancora aperte
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+Uma pergunta sem resposta por dia no widget
+Um lembrete para voltar às perguntas em aberto
+Mais estável e fluido no geral
+
+### App Store (th)
+
+ดูคำถามที่ยังตอบไม่ได้วันละข้อในวิดเจ็ต
+เตือนให้กลับมาดูคำถามที่ยังค้างอยู่
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (vi)
+
+Mỗi ngày một câu hỏi chưa giải trên tiện ích
+Nhắc bạn xem lại những câu còn bỏ ngỏ
+Ổn định và mượt mà hơn
+
+### App Store (cs)
+
+Jedna nevyřešená otázka denně ve widgetu
+Připomínka otázek, které jsou stále otevřené
+Celkově stabilnější a plynulejší
+
+### App Store (da)
+
+Et uløst spørgsmål om dagen i widgetten
+En påmindelse om spørgsmål der stadig er åbne
+Generelt mere stabil og smidig
+
+### App Store (el)
+
+Μια άλυτη ερώτηση τη μέρα στο widget
+Υπενθύμιση για ερωτήσεις που μένουν ανοιχτές
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (fi)
+
+Yksi ratkaisematon kysymys päivässä widgetissä
+Muistutus kysymyksistä, jotka ovat yhä auki
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (id)
+
+Satu pertanyaan belum terjawab per hari di widget
+Pengingat untuk membuka lagi pertanyaan itu
+Lebih stabil dan lancar
+
+### App Store (nb)
+
+Ett uløst spørsmål om dagen i widgeten
+En påminnelse om spørsmål som står åpne
+Mer stabil og jevnere i bruk
+
+### App Store (nl)
+
+Elke dag één onopgeloste vraag in een widget
+Een herinnering aan vragen die nog openstaan
+Stabieler en soepeler in gebruik
+
+### App Store (pl)
+
+Jedno nierozwiązane pytanie dziennie w widżecie
+Przypomnienie o pytaniach wciąż bez odpowiedzi
+Stabilniejsze i płynniejsze działanie
+
+### App Store (sv)
+
+En olöst fråga om dagen i widgeten
+En påminnelse om frågor som är kvar
+Stabilare och smidigare överlag
+
+### App Store (tr)
+
+Widget'ta her gün çözülmemiş bir soru
+Cevapsız sorulara dönmeniz için hatırlatma
+Daha kararlı ve akıcı çalışma
+
+### App Store (ar)
+
+سؤال واحد دون حل كل يوم في الأداة
+تذكير بالعودة إلى الأسئلة المفتوحة
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.51.1
 
 ### 앱스토어 (한국어)
