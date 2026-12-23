@@ -62,7 +62,10 @@ struct SettingsView: View {
     /// 요금제와 응원: 지금 쓰는 칸 · 요금제 보기 · 구독 관리 · 평생으로 바꾸기, 내 회원 카드 · 응원 · 선물, 구매 복원.
     private var planSection: some View {
         Section {
-            LabeledContent("지금 쓰는 칸", value: purchases.tier.title)
+            // 산 사람은 눌러서 내 회원 카드로 들어간다
+            LeeoPlanLink<LectureQSpec> {
+                LabeledContent("지금 쓰는 칸", value: purchases.tier.title)
+            }
             if purchases.isEarlyUser {
                 Text("처음부터 함께해 주셔서 Pro를 그대로 드려요.")
                     .foregroundStyle(.secondary)
@@ -83,8 +86,6 @@ struct SettingsView: View {
                     }
                 }
             }
-            // 내 회원 카드 - 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
-            LeeoMemberCardRow<LectureQSpec>()
             LeeoTipJarLink<LectureQSpec>(tipJar: PurchaseManager.shared.tipJar)
             if let first = PurchaseManager.shared.store.gifts.first, let last = PurchaseManager.shared.store.gifts.last {
                 GiftLink(first: first, last: last, gifts: PurchaseManager.shared.store.gifts)
