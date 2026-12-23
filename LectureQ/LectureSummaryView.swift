@@ -8,6 +8,7 @@ struct LectureSummaryView: View {
     @Environment(\.dismiss) private var dismiss
     /// 응원 부탁 카드가 세는 것 — 모든 강의에 남긴 질문.
     @Query private var allQuestions: [Question]
+    @State private var paywall: ProFeature?
 
     private var questions: [Question] {
         lecture.questions.sorted { $0.createdAt < $1.createdAt }
@@ -33,7 +34,7 @@ struct LectureSummaryView: View {
                         LeeoTipAskSlot<LectureQSpec>(tipJar: PurchaseManager.shared.tipJar,
                                                      reached: LectureQTipMoments.reached(questionCount: allQuestions.count))
                     }
-                    if !combinedNotes.isEmpty {
+                    if !lecture.combinedNotes.isEmpty {
                         notesSection
                     }
                     toAskSection
@@ -48,6 +49,7 @@ struct LectureSummaryView: View {
             }
         }
         .macFrame(minWidth: 640, minHeight: 560)
+        .sheet(item: $paywall) { PaywallView(highlight: $0).appLocale() }
     }
 
     // MARK: Header
@@ -63,29 +65,30 @@ struct LectureSummaryView: View {
                     .foregroundStyle(.secondary)
             }
             Spacer()
+            exportButton
             Button("닫기") { dismiss() }
                 .keyboardShortcut(.escape, modifiers: [])
         }
         .padding(16)
     }
 
-    // MARK: Notes
-
-    /// 블록들의 메모(+레거시 강의 메모)를 시간순으로 합친다.
-    private var combinedNotes: String {
-        var parts = lecture.blocks
-            .sorted { $0.startTime < $1.startTime }
-            .map { $0.notes.trimmingCharacters(in: .whitespacesAndNewlines) }
-            .filter { !$0.isEmpty }
-        let legacy = lecture.notes.trimmingCharacters(in: .whitespacesAndNewlines)
-        if !legacy.isEmpty && !parts.contains(legacy) { parts.insert(legacy, at: 0) }
-        return parts.joined(separator: "\n\n")
+    /// 강의를 글 파일로 꺼낸다 (Pro). 잠겨 있으면 자물쇠를 보이고 Pro 칸을 연다.
+    @ViewBuilder private var exportButton: some View {
+        if PurchaseManager.shared.allows(.noteExport) {
+            ShareLink(item: NoteExport(lecture), preview: SharePreview(lecture.title)) {
+                Label("내보내기", systemImage: "square.and.arrow.up")
+            }
+        } else {
+            Button { paywall = .noteExport } label: { Label("내보내기", systemImage: "lock") }
+        }
     }
+
+    // MARK: Notes
 
     private var notesSection: some View {
         VStack(alignment: .leading, spacing: 8) {
             sectionTitle("메모")
-            Text(combinedNotes)
+            Text(lecture.combinedNotes)
                 .scaledFont(.body)
                 .textSelection(.enabled)
                 .frame(maxWidth: .infinity, alignment: .leading)

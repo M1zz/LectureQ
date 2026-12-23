@@ -48,6 +48,8 @@ enum ProFeature: String, Identifiable, CaseIterable {
     case timeline
     /// 대화 마크다운 가져오기.
     case markdownImport
+    /// 강의 하나를 글 파일로 꺼내기.
+    case noteExport
     /// 단축어 · Siri 로 질문 추가.
     case shortcuts
 
@@ -56,7 +58,7 @@ enum ProFeature: String, Identifiable, CaseIterable {
     var tier: LectureQTier {
         switch self {
         case .unlimitedLectures, .allPrompts, .learningState: .plus
-        case .graph, .timeline, .markdownImport, .shortcuts:  .pro
+        case .graph, .timeline, .markdownImport, .noteExport, .shortcuts:  .pro
         }
     }
 }

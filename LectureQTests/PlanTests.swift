@@ -49,6 +49,7 @@ final class PlanTests: XCTestCase {
         XCTAssertEqual(ProFeature.timeline.tier, .pro)
         XCTAssertEqual(ProFeature.markdownImport.tier, .pro)
         XCTAssertEqual(ProFeature.shortcuts.tier, .pro)
+        XCTAssertEqual(ProFeature.noteExport.tier, .pro)
     }
 
     /// 1.0.3 까지 받은 사람은 Pro 를 그대로 쓴다 (macOS 의 originalAppVersion 은 CFBundleShortVersionString).

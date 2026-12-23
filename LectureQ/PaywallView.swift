@@ -411,6 +411,7 @@ private struct ComparisonTable: View {
             Row(title: ProFeature.graph.reasonTitle, cells: [.excluded, .excluded, .included], feature: .graph),
             Row(title: ProFeature.timeline.reasonTitle, cells: [.excluded, .excluded, .included], feature: .timeline),
             Row(title: ProFeature.markdownImport.reasonTitle, cells: [.excluded, .excluded, .included], feature: .markdownImport),
+            Row(title: ProFeature.noteExport.reasonTitle, cells: [.excluded, .excluded, .included], feature: .noteExport),
             Row(title: ProFeature.shortcuts.reasonTitle, cells: [.excluded, .excluded, .included], feature: .shortcuts),
         ]
     }
@@ -483,6 +484,8 @@ extension ProFeature {
             String(localized: "타임블록 모아보기", comment: "Feature: every lecture's time blocks in one timeline")
         case .markdownImport:
             String(localized: "마크다운 가져오기", comment: "Feature: import a conversation from Markdown")
+        case .noteExport:
+            String(localized: "노트 내보내기", comment: "Feature: export a lecture's notes and answers as a text file")
         case .shortcuts:
             String(localized: "단축어 · Siri 질문 추가", comment: "Feature: add a question with Shortcuts or Siri")
         }
