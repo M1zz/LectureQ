@@ -3,6 +3,158 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+Pro에서 강의 요약을 글 파일로 내보내요
+설정에서 내 회원 카드를 볼 수 있어요
+구매한 기능을 설정에서 한눈에 확인해요
+
+### App Store (English)
+
+Export lecture summaries as text with Pro
+See your member card in Settings
+See what your plan unlocks in Settings
+
+### App Store (en-GB)
+
+Export lecture summaries as text with Pro
+See your member card in Settings
+See what your plan unlocks in Settings
+
+### App Store (zh-Hans)
+
+Pro 可将课程摘要导出为文本文件
+在设置中查看我的会员卡
+在设置中查看方案已解锁的功能
+
+### App Store (zh-Hant)
+
+Pro 可將課程摘要匯出為文字檔
+在設定中查看我的會員卡
+在設定中查看方案已解鎖的功能
+
+### App Store (Japanese)
+
+Proで講義の要約をテキストで書き出せます
+設定で自分の会員カードを見られます
+プランで使える機能を設定で確認できます
+
+### App Store (Russian)
+
+В Pro можно выгрузить конспект в текст
+Ваша карта участника теперь в настройках
+Возможности вашего тарифа видны в настройках
+
+### App Store (Spanish)
+
+Con Pro, exporta resúmenes como texto
+Consulta tu tarjeta de miembro en Ajustes
+Consulta en Ajustes lo que incluye tu plan
+
+### App Store (German)
+
+Mit Pro Zusammenfassungen als Text sichern
+Deine Mitgliedskarte in den Einstellungen
+Sieh in Einstellungen, was dein Plan kann
+
+### App Store (French)
+
+Avec Pro, exportez vos résumés en texte
+Votre carte de membre dans Réglages
+Voyez dans Réglages ce qu'inclut votre offre
+
+### App Store (Italian)
+
+Con Pro esporti i riassunti come testo
+La tua tessera socio in Impostazioni
+Scopri in Impostazioni cosa include il piano
+
+### App Store (pt-BR)
+
+Com o Pro, exporte resumos como texto
+Veja seu cartão de membro em Ajustes
+Veja em Ajustes o que seu plano libera
+
+### App Store (Thai)
+
+Pro ส่งออกสรุปบทเรียนเป็นไฟล์ข้อความได้
+ดูบัตรสมาชิกของคุณได้ในการตั้งค่า
+ดูฟีเจอร์ที่แพ็กเกจปลดล็อกได้ในการตั้งค่า
+
+### App Store (Vietnamese)
+
+Pro xuất tóm tắt bài giảng ra tệp văn bản
+Xem thẻ thành viên của bạn trong Cài đặt
+Xem tính năng gói của bạn trong Cài đặt
+
+### App Store (Czech)
+
+S Pro vyexportujete shrnutí jako text
+Členská karta je nově v Nastavení
+V Nastavení uvidíte, co váš tarif odemyká
+
+### App Store (Danish)
+
+Med Pro kan du eksportere resuméer som tekst
+Se dit medlemskort i Indstillinger
+Se i Indstillinger, hvad din plan låser op
+
+### App Store (Greek)
+
+Με το Pro εξάγετε περιλήψεις ως κείμενο
+Δείτε την κάρτα μέλους σας στις Ρυθμίσεις
+Δείτε στις Ρυθμίσεις τι ξεκλειδώνει το πλάνο
+
+### App Store (Finnish)
+
+Prolla viet tiivistelmät tekstitiedostoksi
+Näe jäsenkorttisi Asetuksissa
+Näe Asetuksista, mitä pakettisi avaa
+
+### App Store (Indonesian)
+
+Dengan Pro, ekspor ringkasan sebagai teks
+Lihat kartu anggota Anda di Pengaturan
+Lihat fitur paket Anda di Pengaturan
+
+### App Store (Norwegian Bokmål)
+
+Med Pro eksporterer du sammendrag som tekst
+Se medlemskortet ditt i Innstillinger
+Se i Innstillinger hva planen din låser opp
+
+### App Store (Dutch)
+
+Met Pro exporteer je samenvattingen als tekst
+Bekijk je ledenkaart in Instellingen
+Bekijk in Instellingen wat je plan ontgrendelt
+
+### App Store (Polish)
+
+Z Pro wyeksportujesz streszczenia jako tekst
+Zobacz swoją kartę członka w Ustawieniach
+Sprawdź w Ustawieniach, co daje Twój plan
+
+### App Store (Swedish)
+
+Med Pro exporterar du sammanfattningar som text
+Se ditt medlemskort i Inställningar
+Se i Inställningar vad din plan låser upp
+
+### App Store (Turkish)
+
+Pro ile özetleri metin olarak dışa aktarın
+Üye kartınızı Ayarlar'da görün
+Planınızın açtıklarını Ayarlar'da görün
+
+### App Store (Arabic)
+
+مع Pro صدّر ملخصات المحاضرات كنص
+شاهد بطاقة عضويتك في الإعدادات
+شاهد في الإعدادات ما تفتحه خطتك
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
