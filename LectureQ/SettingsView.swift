@@ -63,8 +63,10 @@ struct SettingsView: View {
     private var planSection: some View {
         Section {
             // 산 사람은 눌러서 내 회원 카드로 들어간다
-            LeeoPlanLink<LectureQSpec> {
+            LeeoPlanLink<LectureQSpec>(purchases.tier.plan) {
                 LabeledContent("지금 쓰는 칸", value: purchases.tier.title)
+            } plans: {
+                PaywallView().appLocale()
             }
             if purchases.isEarlyUser {
                 Text("처음부터 함께해 주셔서 Pro를 그대로 드려요.")

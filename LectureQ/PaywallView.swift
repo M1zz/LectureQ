@@ -491,3 +491,48 @@ extension ProFeature {
         }
     }
 }
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension ProFeature {
+    /// 회원 카드 화면의 이름. 한도에 막힌 이유(`reasonTitle`)가 아니라 열린 것을 말한다.
+    var planTitle: String {
+        switch self {
+        case .unlimitedLectures: String(localized: "강의")
+        case .allPrompts: String(localized: "AI 프롬프트")
+        default: reasonTitle
+        }
+    }
+
+    var planDetail: String? {
+        switch self {
+        case .unlimitedLectures: String(localized: "무제한", comment: "Comparison table: no limit")
+        case .allPrompts: reasonTitle
+        default: nil
+        }
+    }
+
+    var systemImage: String {
+        switch self {
+        case .unlimitedLectures: "books.vertical.fill"
+        case .allPrompts: "sparkles"
+        case .learningState: "checklist"
+        case .graph: "point.3.connected.trianglepath.dotted"
+        case .timeline: "calendar.day.timeline.left"
+        case .markdownImport: "square.and.arrow.down"
+        case .noteExport: "square.and.arrow.up"
+        case .shortcuts: "mic.badge.plus"
+        }
+    }
+}
+
+extension LectureQTier {
+    /// 무료면 nil. 새로 열린 것부터, 아래 칸에서 열린 것까지 적는다.
+    var plan: LeeoPlan? {
+        guard self > .free else { return nil }
+        return LeeoPlan(id: self == .pro ? "pro" : "plus", name: self == .pro ? "Pro" : "Plus",
+                        features: ProFeature.allCases.filter { $0.tier <= self }
+                            .sorted { $0.tier > $1.tier }
+                            .map { .init(icon: $0.systemImage, title: $0.planTitle, detail: $0.planDetail) })
+    }
+}
