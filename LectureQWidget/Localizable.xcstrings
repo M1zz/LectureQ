@@ -55,7 +55,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vielä avoinna"
+            "value": "Vielä ratkaisematta"
           }
         },
         "fr": {
@@ -73,13 +73,13 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ancora irrisolte"
+            "value": "Domande ancora irrisolte"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "まだ解けていない質問"
+            "value": "未解決の質問"
           }
         },
         "ko": {
@@ -97,7 +97,7 @@
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nog open"
+            "value": "Nog onopgelost"
           }
         },
         "pl": {
@@ -109,13 +109,13 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ainda em aberto"
+            "value": "Ainda não resolvidas"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пока без ответа"
+            "value": "Нерешённые вопросы"
           }
         },
         "sv": {
@@ -340,7 +340,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld άλυτες"
+            "value": "Άλυτες: %lld"
           }
         },
         "en": {
@@ -364,13 +364,13 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld avoinna"
+            "value": "%lld ratkaisematta"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld non résolues"
+            "value": "Non résolues : %lld"
           }
         },
         "id": {
@@ -382,7 +382,7 @@
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld irrisolte"
+            "value": "Irrisolte: %lld"
           }
         },
         "ja": {
@@ -400,13 +400,13 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld uløste"
+            "value": "Uløste: %lld"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld open"
+            "value": "%lld onopgelost"
           }
         },
         "pl": {
@@ -418,31 +418,31 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld em aberto"
+            "value": "Não resolvidas: %lld"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "нерешённых: %lld"
+            "value": "Нерешённых: %lld"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld olösta"
+            "value": "Olösta: %lld"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ยังค้าง %lld"
+            "value": "ยังไม่ได้คำตอบ %lld ข้อ"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld çözülmedi"
+            "value": "Çözülmemiş: %lld"
           }
         },
         "vi": {
@@ -477,7 +477,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Každý den ukáže jednu otázku, na kterou ještě nemáš odpověď."
+            "value": "Každý den ukáže jednu otázku, na kterou ještě nemáte odpověď."
           }
         },
         "da": {
@@ -513,7 +513,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Muestra cada día una pregunta que aún no has respondido."
+            "value": "Muestra cada día una pregunta que aún tienes sin resolver."
           }
         },
         "fi": {
@@ -585,19 +585,19 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "แสดงคำถามที่ยังไม่มีคำตอบ วันละหนึ่งข้อ"
+            "value": "แสดงคำถามที่ยังไม่ได้คำตอบ วันละหนึ่งข้อ"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Her gün henüz yanıtlamadığın bir soruyu gösterir."
+            "value": "Henüz cevap bulamadığınız soruları her gün birer birer gösterir."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mỗi ngày hiện một câu hỏi bạn chưa trả lời."
+            "value": "Mỗi ngày hiện một câu hỏi bạn chưa tìm được câu trả lời."
           }
         },
         "zh-Hans": {
