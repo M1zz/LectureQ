@@ -331,6 +331,7 @@ struct LectureQShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: SaveQuestionIntent(),
             phrases: [
+                "\(.applicationName)에 질문 하나 추가해 줘",
                 "\(.applicationName)에 질문 추가",
                 "\(.applicationName) 질문 추가",
                 "\(.applicationName)에 질문 저장해줘"
@@ -341,6 +342,7 @@ struct LectureQShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: UnresolvedQuestionsIntent(),
             phrases: [
+                "\(.applicationName)에서 아직 못 푼 질문 알려 줘",
                 "\(.applicationName) 풀지 못한 질문 뭐야",
                 "\(.applicationName)에서 안 풀린 질문 보여줘"
             ],
@@ -350,6 +352,7 @@ struct LectureQShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: AnswerQuestionIntent(),
             phrases: [
+                "\(.applicationName)에서 질문에 답 적을래",
                 "\(.applicationName)에 답 적기",
                 "\(.applicationName)에서 질문 풀기"
             ],
@@ -359,6 +362,7 @@ struct LectureQShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: AddQuestionIntent(),
             phrases: [
+                "\(.applicationName)에서 질문 입력창 열어 줘",
                 "\(.applicationName)에서 질문 적기",
                 "\(.applicationName) 입력창 열어줘"
             ],
