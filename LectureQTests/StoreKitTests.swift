@@ -17,6 +17,7 @@ final class StoreKitTests: XCTestCase {
     }
 
     override func tearDown() async throws {
+        session.timeRate = .realTime
         session.clearTransactions()
     }
 
@@ -53,12 +54,44 @@ final class StoreKitTests: XCTestCase {
         XCTAssertEqual(LectureQSpec.tier(owned: store.purchasedProductIDs), .pro)
     }
 
+    /// 환불받은 평생 이용권과 끝난 구독은 다시 닫힌다.
+    func testRefundAndExpiryCloseTiers() async throws {
+        let store = LeeoStore(config: try XCTUnwrap(LectureQSpec.paywall))
+
+        try await session.buyProduct(identifier: LectureQSpec.plusLifetimeID)
+        await refresh(store, until: LectureQSpec.plusLifetimeID)
+        XCTAssertEqual(LectureQSpec.tier(owned: store.purchasedProductIDs), .plus)
+        let bought = try XCTUnwrap(session.allTransactions().first { $0.productIdentifier == LectureQSpec.plusLifetimeID })
+        try session.refundTransaction(identifier: bought.identifier)
+        await refresh(store, untilGone: LectureQSpec.plusLifetimeID)
+        XCTAssertEqual(LectureQSpec.tier(owned: store.purchasedProductIDs), .free)
+
+        // 1년을 몇 초로 줄이고 자동 갱신을 꺼서 실제로 끝나게 둔다.
+        // (`expireSubscription` 은 가짜 스토어 안의 기록만 바꾸고 앱에는 '구독 중' 으로 남는다. Xcode 27.2)
+        session.clearTransactions()
+        session.timeRate = .oneRenewalEveryTwoSeconds
+        let yearly = try await session.buyProduct(identifier: LectureQSpec.proYearlyID)
+        try session.disableAutoRenewForTransaction(identifier: UInt(yearly.id))
+        await refresh(store, until: LectureQSpec.proYearlyID)
+        XCTAssertEqual(LectureQSpec.tier(owned: store.purchasedProductIDs), .pro)
+        await refresh(store, untilGone: LectureQSpec.proYearlyID)
+        XCTAssertEqual(LectureQSpec.tier(owned: store.purchasedProductIDs), .free)
+    }
+
     /// 가짜 스토어는 산 직후 그 거래가 보유 목록(currentEntitlements)에 오르기까지 잠깐 걸릴 때가 있다.
     /// 바로 읽으면 테스트가 시점에 따라 갈리므로, 산 상품이 보일 때까지(최대 2초) 다시 읽는다.
     private func refresh(_ store: LeeoStore, until productID: String) async {
         for _ in 0..<20 {
             await store.refreshEntitlements()
             if store.purchasedProductIDs.contains(productID) { return }
+            try? await Task.sleep(for: .milliseconds(100))
+        }
+    }
+
+    private func refresh(_ store: LeeoStore, untilGone productID: String) async {
+        for _ in 0..<100 {
+            await store.refreshEntitlements()
+            if !store.purchasedProductIDs.contains(productID) { return }
             try? await Task.sleep(for: .milliseconds(100))
         }
     }
