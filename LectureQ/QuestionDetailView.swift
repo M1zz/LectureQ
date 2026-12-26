@@ -256,15 +256,23 @@ struct QuestionDetailView: View {
     }
 
     private var linkMenu: some View {
-        Menu("기존 질문을 꼬리질문으로 연결") {
+        Menu {
             ForEach(linkCandidates, id: \.uuid) { candidate in
                 Button(candidate.text) {
                     question.related.append(candidate)
                 }
             }
+        } label: {
+            Text("기존 질문을 꼬리질문으로 연결")
+                .multilineTextAlignment(.leading)
         }
         .menuStyle(.borderlessButton)
+        // 긴 언어(포르투갈어 · 노르웨이어)에서 한 줄로 고정하면 화면 전체가 넓어져 양옆이 잘린다. 폰에서는 두 줄로 넘긴다.
+        #if os(macOS)
         .fixedSize()
+        #else
+        .fixedSize(horizontal: false, vertical: true)
+        #endif
         .disabled(linkCandidates.isEmpty)
     }
 
