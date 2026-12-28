@@ -40267,6 +40267,161 @@
           }
         }
       }
+    },
+    "쓰지 않는 강의 하나를 지우면 무료로 새 강의를 만들 수 있어요." : {
+      "comment" : "Paywall, shown when the free lecture limit is reached: deleting a lecture frees a slot",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "احذف محاضرة لم تعد تحتاجها لتضيف محاضرة جديدة مجانًا."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smažte přednášku, kterou už nepotřebujete, a novou vytvoříte zdarma."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slet en forelæsning, du ikke længere har brug for, så kan du oprette en ny gratis."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lösche eine Vorlesung, die du nicht mehr brauchst, und du kannst kostenlos eine neue anlegen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Διάγραψε ένα μάθημα που δεν χρειάζεσαι πια και φτιάξε ένα νέο δωρεάν."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete a lecture you no longer need and you can add a new one for free."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete a lecture you no longer need and you can add a new one for free."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina una clase que ya no necesites y podrás crear otra gratis."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista luento, jota et enää tarvitse, niin voit luoda uuden maksutta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimez un cours dont vous n’avez plus besoin pour en créer un nouveau gratuitement."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus satu kuliah yang tidak lagi Anda perlukan, lalu buat yang baru secara gratis."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina una lezione che non ti serve più e potrai crearne una nuova gratis."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使わない講義を1つ削除すれば、無料のまま新しい講義を作れます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "쓰지 않는 강의 하나를 지우면 무료로 새 강의를 만들 수 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slett en forelesning du ikke trenger lenger, så kan du opprette en ny gratis."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwijder een college dat je niet meer nodig hebt en je kunt gratis een nieuw toevoegen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń wykład, którego już nie potrzebujesz, a nowy dodasz za darmo."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apague uma aula de que você não precisa mais e crie uma nova de graça."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалите ненужную лекцию, и новую можно будет создать бесплатно."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radera en föreläsning du inte längre behöver, så kan du skapa en ny utan kostnad."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบบทเรียนที่ไม่ใช้แล้วหนึ่งรายการ ก็สร้างบทเรียนใหม่ได้ฟรี"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artık gerekmeyen bir dersi silerseniz yenisini ücretsiz ekleyebilirsiniz."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xóa một bài giảng bạn không còn cần để tạo bài mới miễn phí."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除一个不再需要的课程，就能继续免费新建课程。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪除一個不再需要的課程，就能繼續免費新增課程。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

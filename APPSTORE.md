@@ -59,6 +59,7 @@ Mac, iPhone, iPad에서 함께 쓸 수 있고, 기록은 iCloud로 동기화됩�
 macOS 14 이상, iOS 18 및 iPadOS 18 이상에서 사용할 수 있습니다.
 
 구독 안내
+무료로 강의 10개와 AI 프롬프트 처음 두 단계(질문 다듬기, 답 찾기)를 씁니다. Plus는 강의 수 제한을 없애고 나머지 프롬프트 세 단계와 학습 상태를 엽니다. Pro는 Plus의 모든 것에 질문 그래프, 타임블록 모아보기, 마크다운 가져오기, 노트 내보내기, 단축어와 Siri를 더합니다.
 질문노트 Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 개인정보처리방침: https://m1zz.github.io/LectureQ/privacy.html
@@ -131,6 +132,7 @@ Use it on Mac, iPhone and iPad, with your records synced through iCloud.
 Requires macOS 14, iOS 18 or iPadOS 18, or later.
 
 Subscriptions
+Free includes 10 lectures and the first two AI prompt steps (refining a question and finding an answer). Plus removes the lecture limit and opens the other three prompt steps and Learning Status. Pro adds the Question Graph, All Time Blocks, Markdown Import, Note Export, and Shortcuts and Siri on top of everything in Plus.
 LectureQ Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless canceled at least 24 hours before the current period ends. Manage or cancel anytime in Settings.
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://m1zz.github.io/LectureQ/en/privacy.html
@@ -203,6 +205,7 @@ Use it on Mac, iPhone and iPad, with your records synced through iCloud.
 Requires macOS 14, iOS 18 or iPadOS 18, or later.
 
 Subscriptions
+Free includes 10 lectures and the first two AI prompt steps (refining a question and finding an answer). Plus removes the lecture limit and opens the other three prompt steps and Learning Status. Pro adds the Question Graph, All Time Blocks, Markdown Import, Note Export, and Shortcuts and Siri on top of everything in Plus.
 LectureQ Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless cancelled at least 24 hours before the current period ends. Manage or cancel any time in Settings.
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://m1zz.github.io/LectureQ/en-GB/privacy.html
@@ -275,6 +278,7 @@ LectureQ：听课提问笔记
 需要 macOS 14、iOS 18 或 iPadOS 18 及更高版本。
 
 订阅说明
+免费版可使用 10 个课程和 AI 提示词的前两步（润色问题、寻找答案）。Plus 取消课程数量限制，并开放其余三步提示词和学习状态。Pro 在 Plus 的基础上增加问题关系图、时间块总览、Markdown 导入、笔记导出，以及快捷指令和 Siri。
 LectureQ Plus 和 Pro 均为自动续期订阅。 费用从你的 Apple 账户扣除，除非在当期结束前至少 24 小时取消，否则将自动续期。可随时在“设置”中管理或取消。
 使用条款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 隐私政策: https://m1zz.github.io/LectureQ/zh-Hans/privacy.html
@@ -347,6 +351,7 @@ LectureQ：上課提問筆記
 需要 macOS 14、iOS 18 或 iPadOS 18 以上版本。
 
 訂閱說明
+免費版可使用 10 個課程和 AI 提示詞的前兩步（潤飾問題、尋找答案）。Plus 取消課程數量限制，並開放其餘三步提示詞和學習狀態。Pro 在 Plus 的基礎上增加問題關係圖、時間區塊總覽、Markdown 匯入、筆記匯出，以及捷徑和 Siri。
 LectureQ Plus 與 Pro 皆為自動續訂訂閱。 費用會從你的 Apple 帳號扣款，除非在當期結束前至少 24 小時取消，否則將自動續訂。可隨時在「設定」中管理或取消。
 使用條款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 隱私權政策: https://m1zz.github.io/LectureQ/zh-Hant/privacy.html
@@ -419,6 +424,7 @@ Mac、iPhone、iPadで使え、記録はiCloudで同期されます。
 macOS 14、iOS 18、iPadOS 18以降で使えます。
 
 サブスクリプションについて
+無料では講義10個と、AIプロンプトの最初の2ステップ（質問を整える、答えを探す）を使えます。Plus では講義数の制限がなくなり、残り3ステップのプロンプトと学習状況が使えます。Pro では Plus のすべてに加えて、質問グラフ、タイムブロック一覧、Markdownの読み込み、ノートの書き出し、ショートカットと Siri が使えます。
 LectureQ の Plus と Pro は自動更新のサブスクリプションです。 期間終了の24時間前までに解約しない限り、Apple Account に自動で請求され更新されます。設定のサブスクリプション管理からいつでも解約できます。
 利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 プライバシーポリシー: https://m1zz.github.io/LectureQ/ja/privacy.html
@@ -491,6 +497,7 @@ LectureQ: вопросы к лекциям
 Требуется macOS 14, iOS 18, iPadOS 18 или новее.
 
 Подписки
+Бесплатно доступны 10 лекций и первые два шага ИИ-промптов (уточнить вопрос и найти ответ). Plus снимает ограничение на число лекций и открывает остальные три шага промптов и состояние обучения. Pro добавляет ко всему, что есть в Plus, граф вопросов, все блоки времени, импорт из Markdown, экспорт заметок, а также Быстрые команды и Siri.
 LectureQ Plus и Pro — подписки с автопродлением. Оплата списывается с вашего Аккаунта Apple, и подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
 Условия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Политика конфиденциальности: https://m1zz.github.io/LectureQ/ru/privacy.html
@@ -563,6 +570,7 @@ No hay cuentas. Tus registros se guardan en tu dispositivo y, si has iniciado se
 Requiere macOS 14, iOS 18 o iPadOS 18, o posterior.
 
 Suscripciones
+Gratis puedes usar 10 clases y los dos primeros pasos de los prompts de IA (pulir la pregunta y buscar la respuesta). Plus elimina el límite de clases y abre los otros tres pasos y el estado de aprendizaje. Pro añade a todo lo de Plus el grafo de preguntas, todos los bloques de tiempo, la importación desde Markdown, la exportación de apuntes, y Atajos y Siri.
 Las suscripciones a LectureQ Plus y Pro son de renovación automática. El cargo se realiza en tu cuenta de Apple y la suscripción se renueva salvo que la canceles al menos 24 horas antes de que termine el periodo. Puedes gestionarla o cancelarla cuando quieras en Ajustes.
 Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Política de privacidad: https://m1zz.github.io/LectureQ/es/privacy.html
@@ -635,6 +643,7 @@ Es läuft auf Mac, iPhone und iPad, und deine Einträge werden über iCloud sync
 Erfordert macOS 14, iOS 18 bzw. iPadOS 18 oder neuer.
 
 Abonnements
+Kostenlos nutzt du 10 Vorlesungen und die ersten beiden KI-Prompt-Schritte (Frage schärfen und Antwort finden). Plus hebt das Vorlesungslimit auf und öffnet die übrigen drei Prompt-Schritte sowie den Lernstand. Pro ergänzt alles aus Plus um den Fragen-Graph, alle Zeitblöcke, den Markdown-Import, den Notizen-Export sowie Kurzbefehle und Siri.
 LectureQ Plus und Pro sind sich automatisch verlängernde Abos. Die Zahlung erfolgt über deinen Apple Account. Das Abo verlängert sich, sofern du nicht mindestens 24 Stunden vor Ablauf des Zeitraums kündigst. Verwalten oder kündigen kannst du jederzeit in den Einstellungen.
 Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Datenschutzerklärung: https://m1zz.github.io/LectureQ/de/privacy.html
@@ -707,6 +716,7 @@ Il fonctionne sur Mac, iPhone et iPad, et vos enregistrements se synchronisent v
 Nécessite macOS 14, iOS 18 ou iPadOS 18, ou version ultérieure.
 
 Abonnements
+La version gratuite comprend 10 cours et les deux premières étapes des prompts IA (affiner la question et trouver la réponse). Plus supprime la limite de cours et ouvre les trois autres étapes ainsi que l’état d’apprentissage. Pro ajoute à tout le contenu de Plus le graphe des questions, tous les blocs horaires, l’import Markdown, l’export des notes, ainsi que Raccourcis et Siri.
 Les abonnements LectureQ Plus et Pro sont à renouvellement automatique. Le paiement est débité sur votre compte Apple, et l’abonnement est reconduit sauf résiliation au moins 24 heures avant la fin de la période en cours. Gérez-le ou résiliez-le à tout moment dans Réglages.
 Conditions d’utilisation (EULA) : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Politique de confidentialité : https://m1zz.github.io/LectureQ/fr/privacy.html
@@ -779,6 +789,7 @@ Funziona su Mac, iPhone e iPad, e le tue registrazioni si sincronizzano con iClo
 Richiede macOS 14, iOS 18 o iPadOS 18, o versioni successive.
 
 Abbonamenti
+Gratis puoi usare 10 lezioni e i primi due passaggi dei prompt IA (affinare la domanda e trovare la risposta). Plus elimina il limite di lezioni e apre gli altri tre passaggi e lo stato di apprendimento. Pro aggiunge a tutto ciò che offre Plus il grafo delle domande, tutti i blocchi orari, l’importazione da Markdown, l’esportazione degli appunti, oltre a Comandi Rapidi e Siri.
 Gli abbonamenti LectureQ Plus e Pro si rinnovano automaticamente. Il pagamento viene addebitato sul tuo Account Apple e l’abbonamento si rinnova se non lo disdici almeno 24 ore prima della fine del periodo. Puoi gestirlo o disdirlo in qualsiasi momento in Impostazioni.
 Condizioni d’uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Informativa sulla privacy: https://m1zz.github.io/LectureQ/it/privacy.html
@@ -851,6 +862,7 @@ Funciona no Mac, no iPhone e no iPad, com seus registros sincronizados pelo iClo
 Requer macOS 14, iOS 18 ou iPadOS 18, ou posterior.
 
 Assinaturas
+De graça, você usa 10 aulas e os dois primeiros passos dos prompts de IA (refinar a pergunta e buscar a resposta). O Plus remove o limite de aulas e libera os outros três passos e o estado de aprendizado. O Pro acrescenta a tudo do Plus o grafo de perguntas, todos os blocos de tempo, a importação de Markdown, a exportação de anotações, além de Atalhos e Siri.
 As assinaturas LectureQ Plus e Pro são renovadas automaticamente. A cobrança é feita na sua Conta Apple, e a assinatura é renovada a menos que você cancele pelo menos 24 horas antes do fim do período. Gerencie ou cancele quando quiser em Ajustes.
 Termos de Uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Política de Privacidade: https://m1zz.github.io/LectureQ/pt-BR/privacy.html
@@ -923,6 +935,7 @@ LectureQ: จดคำถามในคลาส
 ใช้ได้กับ macOS 14, iOS 18 และ iPadOS 18 ขึ้นไป
 
 การสมัครสมาชิก
+ใช้ฟรีได้ 10 บทเรียนและพรอมต์ AI สองขั้นแรก (ขัดเกลาคำถามและหาคำตอบ) Plus ยกเลิกขีดจำกัดจำนวนบทเรียน และเปิดพรอมต์อีกสามขั้นกับสถานะการเรียนรู้ Pro เพิ่มกราฟคำถาม ช่วงเวลาทั้งหมด นำเข้า Markdown ส่งออกโน้ต รวมถึงคำสั่งลัดและ Siri จากทุกอย่างใน Plus
 LectureQ Plus และ Pro เป็นการสมัครสมาชิกที่ต่ออายุอัตโนมัติ ระบบจะเรียกเก็บเงินจากบัญชี Apple ของคุณและต่ออายุให้ เว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบ จัดการหรือยกเลิกได้ทุกเมื่อในการตั้งค่า
 ข้อกำหนดการใช้งาน (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 นโยบายความเป็นส่วนตัว: https://m1zz.github.io/LectureQ/th/privacy.html
@@ -995,6 +1008,7 @@ Dùng được trên Mac, iPhone và iPad, ghi chép được đồng bộ qua i
 Cần macOS 14, iOS 18 hoặc iPadOS 18 trở lên.
 
 Gói đăng ký
+Bản miễn phí gồm 10 bài giảng và hai bước đầu của prompt AI (trau chuốt câu hỏi và tìm câu trả lời). Plus bỏ giới hạn số bài giảng, mở ba bước prompt còn lại và trạng thái học tập. Pro bổ sung vào mọi thứ của Plus biểu đồ câu hỏi, tất cả khối thời gian, nhập Markdown, xuất ghi chú, cùng Phím tắt và Siri.
 LectureQ Plus và Pro là các gói đăng ký tự động gia hạn. Phí được tính vào Tài khoản Apple của bạn và gói sẽ tự gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc. Bạn có thể quản lý hoặc hủy bất cứ lúc nào trong Cài đặt.
 Điều khoản sử dụng (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Chính sách quyền riêng tư: https://m1zz.github.io/LectureQ/vi/privacy.html
@@ -1067,6 +1081,7 @@ Funguje na Macu, iPhonu i iPadu a záznamy se synchronizují přes iCloud.
 Vyžaduje macOS 14, iOS 18 nebo iPadOS 18 či novější.
 
 Předplatné
+Zdarma máte 10 přednášek a první dva kroky AI promptů (zpřesnění otázky a hledání odpovědi). Plus ruší limit přednášek a otevírá zbylé tři kroky promptů a stav učení. Pro přidává ke všemu z Plus graf otázek, všechny časové bloky, import z Markdownu, export poznámek a také Zkratky a Siri.
 LectureQ Plus a Pro jsou automaticky obnovovaná předplatná. Platba se strhává z vašeho Apple účtu a předplatné se obnoví, pokud ho nezrušíte alespoň 24 hodin před koncem období. Spravovat nebo zrušit ho můžete kdykoli v Nastavení.
 Podmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Zásady ochrany osobních údajů: https://m1zz.github.io/LectureQ/cs/privacy.html
@@ -1139,6 +1154,7 @@ Den virker på Mac, iPhone og iPad, og dine optegnelser synkroniseres via iCloud
 Kræver macOS 14, iOS 18 eller iPadOS 18 eller nyere.
 
 Abonnementer
+Gratis får du 10 forelæsninger og de to første trin i AI-prompterne (skærp spørgsmålet og find svaret). Plus fjerner grænsen for forelæsninger og åbner de tre øvrige prompttrin og læringsstatus. Pro lægger spørgsmålsgraf, alle tidsblokke, Markdown-import, eksport af noter samt Genveje og Siri oven i alt fra Plus.
 LectureQ Plus og Pro er abonnementer, der fornyes automatisk. Betalingen trækkes på din Apple-konto, og abonnementet fornyes, medmindre du opsiger det mindst 24 timer før perioden slutter. Administrer eller opsig når som helst i Indstillinger.
 Brugsvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privatlivspolitik: https://m1zz.github.io/LectureQ/da/privacy.html
@@ -1211,6 +1227,7 @@ LectureQ: Ερωτήσεις μαθημάτων
 Απαιτεί macOS 14, iOS 18 ή iPadOS 18 ή νεότερη έκδοση.
 
 Συνδρομές
+Δωρεάν έχεις 10 μαθήματα και τα δύο πρώτα βήματα των προτροπών ΤΝ (βελτίωση της ερώτησης και εύρεση απάντησης). Το Plus καταργεί το όριο μαθημάτων και ανοίγει τα άλλα τρία βήματα και την κατάσταση μάθησης. Το Pro προσθέτει σε όλα όσα έχει το Plus το γράφημα ερωτήσεων, όλα τα χρονικά μπλοκ, την εισαγωγή Markdown, την εξαγωγή σημειώσεων, καθώς και τις Συντομεύσεις και το Siri.
 Τα LectureQ Plus και Pro είναι συνδρομές με αυτόματη ανανέωση. Η χρέωση γίνεται στον λογαριασμό Apple σου και η συνδρομή ανανεώνεται, εκτός αν την ακυρώσεις τουλάχιστον 24 ώρες πριν λήξει η περίοδος. Διαχειρίσου ή ακύρωσε τη συνδρομή οποτεδήποτε από τις Ρυθμίσεις.
 Όροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Πολιτική απορρήτου: https://m1zz.github.io/LectureQ/el/privacy.html
@@ -1283,6 +1300,7 @@ Se toimii Macilla, iPhonella ja iPadilla, ja tallenteet synkronoituvat iCloudin 
 Vaatii macOS 14:n, iOS 18:n tai iPadOS 18:n tai uudemman.
 
 Tilaukset
+Ilmaiseksi käytössäsi on 10 luentoa ja tekoälykehotteiden kaksi ensimmäistä vaihetta (kysymyksen hiominen ja vastauksen etsiminen). Plus poistaa luentorajan ja avaa kolme muuta kehotevaihetta sekä oppimistilanteen. Pro lisää kaiken Plus-sisällön päälle kysymyskaavion, kaikki aikalohkot, Markdown-tuonnin, muistiinpanojen viennin sekä Pikakomennot ja Sirin.
 LectureQ Plus ja Pro ovat automaattisesti uusiutuvia tilauksia. Maksu veloitetaan Apple-tililtäsi, ja tilaus uusiutuu, ellei sitä peruta vähintään 24 tuntia ennen jakson päättymistä. Hallitse tai peru tilaus milloin tahansa Asetuksissa.
 Käyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Tietosuojakäytäntö: https://m1zz.github.io/LectureQ/fi/privacy.html
@@ -1355,6 +1373,7 @@ Bisa dipakai di Mac, iPhone, dan iPad, dengan catatan yang disinkronkan lewat iC
 Membutuhkan macOS 14, iOS 18, atau iPadOS 18 atau lebih baru.
 
 Langganan
+Versi gratis mencakup 10 kuliah dan dua langkah pertama prompt AI (mempertajam pertanyaan dan mencari jawaban). Plus menghapus batas jumlah kuliah serta membuka tiga langkah prompt lainnya dan Status Belajar. Pro menambahkan Grafik Pertanyaan, Semua Blok Waktu, Impor Markdown, ekspor catatan, serta Pintasan dan Siri di atas semua isi Plus.
 LectureQ Plus dan Pro adalah langganan yang diperpanjang otomatis. Pembayaran ditagihkan ke Akun Apple Anda dan langganan diperpanjang kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir. Kelola atau batalkan kapan saja di Pengaturan.
 Ketentuan Penggunaan (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Kebijakan Privasi: https://m1zz.github.io/LectureQ/id/privacy.html
@@ -1427,6 +1446,7 @@ Den fungerer på Mac, iPhone og iPad, og notatene dine synkroniseres via iCloud.
 Krever macOS 14, iOS 18 eller iPadOS 18 eller nyere.
 
 Abonnementer
+Gratis får du 10 forelesninger og de to første trinnene i KI-promptene (spiss spørsmålet og finn svaret). Plus fjerner grensen for forelesninger og åpner de tre andre prompttrinnene og læringsstatus. Pro legger spørsmålsgraf, alle tidsblokker, Markdown-import, eksport av notater samt Snarveier og Siri på toppen av alt i Plus.
 LectureQ Plus og Pro er abonnementer som fornyes automatisk. Betalingen belastes Apple-kontoen din, og abonnementet fornyes med mindre du sier det opp minst 24 timer før perioden er over. Administrer eller si opp når som helst i Innstillinger.
 Bruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Personvernerklæring: https://m1zz.github.io/LectureQ/nb/privacy.html
@@ -1499,6 +1519,7 @@ Het werkt op Mac, iPhone en iPad, en je notities worden via iCloud gesynchronise
 Vereist macOS 14, iOS 18 of iPadOS 18 of nieuwer.
 
 Abonnementen
+Gratis gebruik je 10 colleges en de eerste twee stappen van de AI-prompts (je vraag aanscherpen en het antwoord zoeken). Plus haalt de limiet op colleges weg en opent de andere drie promptstappen en de leerstatus. Pro voegt aan alles van Plus de vragengrafiek, alle tijdblokken, Markdown-import, het exporteren van notities en Opdrachten en Siri toe.
 LectureQ Plus en Pro zijn automatisch verlengende abonnementen. De betaling loopt via je Apple Account en het abonnement wordt verlengd, tenzij je minstens 24 uur voor het einde van de periode opzegt. Beheer of zeg op wanneer je wilt in Instellingen.
 Gebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacybeleid: https://m1zz.github.io/LectureQ/nl/privacy.html
@@ -1571,6 +1592,7 @@ Działa na Macu, iPhonie i iPadzie, a zapisy synchronizują się przez iCloud.
 Wymaga macOS 14, iOS 18 lub iPadOS 18 albo nowszego.
 
 Subskrypcje
+Za darmo masz 10 wykładów i dwa pierwsze kroki promptów AI (doprecyzowanie pytania i szukanie odpowiedzi). Plus znosi limit wykładów i otwiera pozostałe trzy kroki promptów oraz postępy w nauce. Pro dodaje do wszystkiego z Plus graf pytań, wszystkie bloki czasu, import z Markdown, eksport notatek oraz Skróty i Siri.
 LectureQ Plus i Pro to subskrypcje odnawiane automatycznie. Opłata jest pobierana z Twojego konta Apple, a subskrypcja odnawia się, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem okresu. Zarządzaj subskrypcją lub anuluj ją w dowolnej chwili w Ustawieniach.
 Warunki korzystania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Polityka prywatności: https://m1zz.github.io/LectureQ/pl/privacy.html
@@ -1643,6 +1665,7 @@ Den fungerar på Mac, iPhone och iPad, och dina anteckningar synkroniseras via i
 Kräver macOS 14, iOS 18 eller iPadOS 18 eller senare.
 
 Prenumerationer
+Gratis får du 10 föreläsningar och de två första stegen i AI-prompterna (vässa frågan och hitta svaret). Plus tar bort gränsen för föreläsningar och öppnar de tre övriga promptstegen och inlärningsstatus. Pro lägger till frågegraf, alla tidsblock, Markdown-import, export av anteckningar samt Genvägar och Siri utöver allt i Plus.
 LectureQ Plus och Pro är prenumerationer som förnyas automatiskt. Betalningen dras från ditt Apple-konto och prenumerationen förnyas om du inte avslutar den minst 24 timmar innan perioden slutar. Hantera eller avsluta när som helst i Inställningar.
 Användarvillkor (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Integritetspolicy: https://m1zz.github.io/LectureQ/sv/privacy.html
@@ -1715,6 +1738,7 @@ Mac, iPhone ve iPad’de çalışır, kayıtlarınız iCloud üzerinden eşzaman
 macOS 14, iOS 18 veya iPadOS 18 ya da üstünü gerektirir.
 
 Abonelikler
+Ücretsiz sürümde 10 ders ve yapay zekâ istemlerinin ilk iki adımı (soruyu netleştirme ve yanıt bulma) var. Plus, ders sınırını kaldırır ve kalan üç istem adımıyla Öğrenme Durumu’nu açar. Pro, Plus’taki her şeye Soru Grafiği, Tüm Zaman Blokları, Markdown içe aktarma, notları dışa aktarma ile Kestirmeler ve Siri’yi ekler.
 LectureQ Plus ve Pro otomatik yenilenen aboneliklerdir. Ödeme Apple Hesabınızdan alınır ve dönem bitmeden en az 24 saat önce iptal edilmezse abonelik yenilenir. Ayarlar'dan istediğiniz zaman yönetebilir veya iptal edebilirsiniz.
 Kullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Gizlilik Politikası: https://m1zz.github.io/LectureQ/tr/privacy.html
@@ -1787,6 +1811,7 @@ LectureQ: دفتر أسئلة المحاضرات
 يتطلب macOS 14 أو iOS 18 أو iPadOS 18 أو أحدث.
 
 الاشتراكات
+النسخة المجانية تتضمن 10 محاضرات وأول خطوتين من موجّهات الذكاء الاصطناعي (صقل السؤال والبحث عن الإجابة). Plus يزيل حد المحاضرات ويفتح الخطوات الثلاث الباقية وحالة التعلّم. Pro يضيف إلى كل ما في Plus مخطط الأسئلة وكل الفترات الزمنية واستيراد Markdown وتصدير الملاحظات والاختصارات وSiri.
 اشتراكا LectureQ Plus وPro يتجددان تلقائيًا. يُخصم المبلغ من حساب Apple، ويتجدد الاشتراك ما لم تُلغه قبل انتهاء المدة الحالية بـ 24 ساعة على الأقل. يمكنك إدارة الاشتراك أو إلغاؤه في أي وقت من الإعدادات.
 شروط الاستخدام (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 سياسة الخصوصية: https://m1zz.github.io/LectureQ/ar/privacy.html

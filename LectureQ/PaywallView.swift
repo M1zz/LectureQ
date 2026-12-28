@@ -48,6 +48,14 @@ struct PaywallView: View {
                 VStack(alignment: .leading, spacing: 18) {
                     header
                     if let highlight { reasonBanner(highlight) }
+                    // 한도에 막힌 사람이 돈을 내지 않고 계속 쓰는 길. 강의를 지우면 수가 줄어 새 강의가 열린다
+                    // (→ PurchaseManager.allowsNewLecture).
+                    if highlight == .unlimitedLectures, !purchases.allows(.unlimitedLectures) {
+                        Text("쓰지 않는 강의 하나를 지우면 무료로 새 강의를 만들 수 있어요.")
+                            .scaledFont(.body)
+                            .foregroundStyle(.secondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                     plansStatus
                     HStack(alignment: .top, spacing: 12) {
                         freeCard
