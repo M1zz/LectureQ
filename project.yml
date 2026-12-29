@@ -1,8 +1,7 @@
 name: LectureQ
 options:
   bundleIdPrefix: com.lectureq
-  # 앱 화면은 한국어 하나다. 개발 언어를 ko 로 두어야 날짜·시각도 한국어 형식으로 나온다
-  # (en 이면 lproj 가 없는 이 앱은 영어로 떨어져 "October 9, 2026" · "10:00 AM" 으로 보인다).
+  # 개발 언어는 영어 — 지원하지 않는 언어의 기기에서 영어로 뜬다 (번역이 25개 언어로 들어온 뒤 ko 에서 바꿈).
   developmentLanguage: en
   deploymentTarget:
     macOS: "14.0"
