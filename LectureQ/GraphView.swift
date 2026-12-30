@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 // MARK: - Graph container (fetches data, hosts the simulation)
 
@@ -73,7 +74,7 @@ struct GraphContainerView: View {
                 magnifyBase = model.scale
             } label: {
                 Text("\(Int((model.scale * 100).rounded()))%")
-                    .monospacedDigit()
+                    .leeoRolling(Int((model.scale * 100).rounded()))
                     .frame(width: 42)
             }
             .help("화면에 맞추기")

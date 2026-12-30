@@ -537,6 +537,7 @@ struct CornellReviewPage: View {
         (title + Text(verbatim: " · \(count)"))
             .scaledFont(10.5, weight: .bold, design: .monospaced)
             .foregroundStyle(color)
+            .leeoRolling(count)
             .padding(.bottom, 8)
             .accessibilityAddTraits(.isHeader)
     }
