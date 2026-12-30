@@ -74,7 +74,7 @@ struct GraphContainerView: View {
                 magnifyBase = model.scale
             } label: {
                 Text("\(Int((model.scale * 100).rounded()))%")
-                    .leeoRolling(Int((model.scale * 100).rounded()))
+                    .monospacedDigit()
                     .frame(width: 42)
             }
             .help("화면에 맞추기")
