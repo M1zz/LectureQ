@@ -22,13 +22,16 @@ struct LectureSummaryView: View {
 
     var body: some View {
         VStack(spacing: 0) {
+            // 컷의 호흡: 제목 → 숫자 한 줄 → 메모 · 질문 · 배운 점 순서로 드러난다.
             header
+                .leeoStagger(0)
             Divider()
             ScrollView {
                 VStack(alignment: .leading, spacing: 28) {
                     Text("질문 \(questions.count) · 던질 질문 \(toAsk.count) · 배운 점 \(learned.count) · 꼬리질문 \(followUps)")
                         .scaledFont(.body)
                         .foregroundStyle(.secondary)
+                        .leeoStagger(1)
                     // 응원 부탁 — 질문을 꽤 쌓아 온 Pro 사용자에게만, 드물게(강의를 마치고 돌아보는 자리)
                     if PurchaseManager.shared.tier == .pro {
                         LeeoTipAskSlot<LectureQSpec>(tipJar: PurchaseManager.shared.tipJar,
@@ -36,11 +39,15 @@ struct LectureSummaryView: View {
                     }
                     if !lecture.combinedNotes.isEmpty {
                         notesSection
+                            .leeoStagger(2)
                     }
                     toAskSection
+                        .leeoStagger(3)
                     learnedSection
+                        .leeoStagger(4)
                     if !excluded.isEmpty {
                         excludedSection
+                            .leeoStagger(5)
                     }
                 }
                 .padding(24)

@@ -36,6 +36,8 @@ struct SettingsView: View {
                 }
             }
             .formStyle(.grouped)
+            // 피사계 심도: 요금제 · 졸업 제안이 뜬 동안 설정이 뒤로 물러난다.
+            .leeoDepth(showingPaywall || showingGraduation)
             #if !os(macOS)
             .navigationTitle("설정")
             .navigationBarTitleDisplayMode(.inline)

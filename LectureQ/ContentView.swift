@@ -372,6 +372,8 @@ struct ContentView: View {
 
     var body: some View {
         rootLayout
+        // 피사계 심도: 입력창 · 요약 같은 시트가 뜬 동안 뒤의 공책이 물러난다 (지금 디자인 · 새 디자인 둘 다).
+        .leeoDepth(showQuickCapture || showSummary || showGraph || showTimeline || showState || showSettings)
         .appFontScale(fontScale)
         .sheet(isPresented: $showOnboarding) {
             LectureQOnboardingView(
