@@ -13,7 +13,7 @@ struct LectureStateView: View {
                     .scaledFont(.headline)
                     .accessibilityAddTraits(.isHeader)
                 Text(lecture.title)
-                    .scaledFont(.subheadline)
+                    .scaledFont(.body)
                     .foregroundStyle(.secondary)
                     .lineLimit(1)
                 Spacer()
@@ -48,7 +48,7 @@ struct LectureStateView: View {
     private func editor(_ title: LocalizedStringKey, text: Binding<String>, placeholder: LocalizedStringKey) -> some View {
         VStack(alignment: .leading, spacing: 8) {
             Text(title)
-                .scaledFont(.subheadline, weight: .semibold)
+                .scaledFont(.body, weight: .semibold)
                 .foregroundStyle(.secondary)
                 .accessibilityAddTraits(.isHeader)
 

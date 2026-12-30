@@ -885,7 +885,7 @@ struct ContentView: View {
                             .buttonStyle(.borderedProminent)
                             .controlSize(.large)
                             Text(verbatim: "⌘⇧N")
-                                .scaledFont(.caption, monospacedDigit: true)
+                                .scaledFont(.body, monospacedDigit: true)
                                 .foregroundStyle(.secondary)
                         }
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -1167,7 +1167,7 @@ struct QuestionRow: View {
                     .foregroundStyle(question.isResolved ? .green : .orange)
             }
             .buttonStyle(.plain)
-            .help(question.isResolved ? String(localized: "해결됨 — 눌러서 미해결로") : String(localized: "미해결 — 눌러서 해결됨으로"))
+            .help(question.isResolved ? String(localized: "해결됨: 눌러서 미해결로") : String(localized: "미해결: 눌러서 해결됨으로"))
             .accessibilityLabel("해결 여부")
             .accessibilityValue(question.isResolved ? String(localized: "해결됨") : String(localized: "미해결"))
             .accessibilityHint(question.isResolved ? String(localized: "누르면 미해결로 바꿉니다") : String(localized: "누르면 해결됨으로 바꿉니다"))
@@ -1185,7 +1185,7 @@ struct QuestionRow: View {
 
             if !question.timeMark.isEmpty {
                 Text(question.timeMark)
-                    .scaledFont(.caption, monospacedDigit: true)
+                    .scaledFont(.body, monospacedDigit: true)
                     .foregroundStyle(.secondary)
             }
         }

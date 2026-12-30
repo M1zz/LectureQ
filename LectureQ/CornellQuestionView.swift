@@ -83,7 +83,7 @@ struct CornellQuestionView: View {
                         .buttonStyle(.plain)
                         unlinkButton(parent)
                     }
-                    .scaledFont(11)
+                    .scaledFont(13)
                     .foregroundStyle(CornellPalette.sub)
                     .padding(.top, 6)
                 }
@@ -109,7 +109,7 @@ struct CornellQuestionView: View {
                 .padding(.top, 14)
 
                 Text("작성 \(question.createdAt.formatted(AppLocale.dateStyle(date: .abbreviated, time: .shortened)))")
-                    .scaledFont(10)
+                    .scaledFont(13)
                     .foregroundStyle(CornellPalette.sub)
                     .padding(.top, 14)
             }
@@ -155,7 +155,7 @@ struct CornellQuestionView: View {
                 Text("시점")
             } else {
                 Text(verbatim: question.timeMark)
-                    .font(.system(.subheadline, design: .monospaced))
+                    .font(.system(.body, design: .monospaced))
             }
         }
         .foregroundStyle(CornellPalette.sub)
@@ -168,7 +168,7 @@ struct CornellQuestionView: View {
     private var answerBox: some View {
         VStack(alignment: .leading, spacing: 6) {
             Text("내 말로 적은 답")
-                .scaledFont(9.5, design: .monospaced)
+                .scaledFont(13, design: .monospaced)
                 .foregroundStyle(CornellPalette.sub)
             ZStack(alignment: .topLeading) {
                 if question.answer.isEmpty {
@@ -238,7 +238,7 @@ struct CornellQuestionView: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
             if let trailing {
                 trailing
-                    .scaledFont(12)
+                    .scaledFont(13)
                     .foregroundStyle(CornellPalette.sub)
                     .lineLimit(1)
             }
@@ -308,7 +308,7 @@ struct CornellQuestionView: View {
                         HStack(alignment: .firstTextBaseline, spacing: 6) {
                             CornellMark(resolved: child.isResolved, size: 12)
                             Text(child.text)
-                                .scaledFont(12)
+                                .scaledFont(13)
                                 .foregroundStyle(CornellPalette.ink)
                                 .multilineTextAlignment(.leading)
                                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -323,7 +323,7 @@ struct CornellQuestionView: View {
 
             TextField("꼬리질문", text: $newFollowUp)
                 .textFieldStyle(.plain)
-                .scaledFont(12)
+                .scaledFont(13)
                 .foregroundStyle(CornellPalette.ink)
                 .submitLabel(.done)
                 .onSubmit(addFollowUp)
@@ -337,7 +337,7 @@ struct CornellQuestionView: View {
                     Button(candidate.text) { question.related.append(candidate) }
                 }
             }
-            .scaledFont(12)
+            .scaledFont(13)
             .disabled(linkCandidates.isEmpty)
         }
         .padding(.leading, 4)
@@ -369,7 +369,7 @@ struct CornellQuestionView: View {
             question.linkedFrom.removeAll { $0.uuid == other.uuid }
         }
         .buttonStyle(.plain)
-        .scaledFont(11)
+        .scaledFont(13)
         .foregroundStyle(CornellPalette.sub)
         .frame(minHeight: 28)
         .contentShape(Rectangle())

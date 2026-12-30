@@ -19,15 +19,24 @@ struct GraphContainerView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            HStack {
-                Text("그래프")
-                    .scaledFont(.headline)
-                    .accessibilityAddTraits(.isHeader)
-                Spacer()
-                legend
-                zoomControls
-                Button("닫기") { dismiss() }
-                    .keyboardShortcut(.escape, modifiers: [])
+            // 아이폰처럼 좁으면 한 줄에 다 들어가지 않는다. 그때는 범례를 아랫줄로 내린다.
+            ViewThatFits(in: .horizontal) {
+                HStack {
+                    title
+                    Spacer()
+                    legend
+                    zoomControls
+                    closeButton
+                }
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack {
+                        title
+                        Spacer()
+                        zoomControls
+                        closeButton
+                    }
+                    legend
+                }
             }
             .padding(12)
 
@@ -63,6 +72,18 @@ struct GraphContainerView: View {
         }
     }
 
+    private var title: some View {
+        Text("그래프")
+            .scaledFont(.headline)
+            .lineLimit(1)
+            .accessibilityAddTraits(.isHeader)
+    }
+
+    private var closeButton: some View {
+        Button("닫기") { dismiss() }
+            .keyboardShortcut(.escape, modifiers: [])
+    }
+
     private var zoomControls: some View {
         HStack(spacing: 6) {
             Button("−") { model.zoom(by: 1 / 1.2) }
@@ -87,7 +108,7 @@ struct GraphContainerView: View {
         }
         .buttonStyle(.bordered)
         .controlSize(.small)
-        .scaledFont(.caption)
+        .scaledFont(.body)
         .padding(.trailing, 8)
     }
 
@@ -109,7 +130,8 @@ struct GraphContainerView: View {
                 Text("답 없음").foregroundStyle(.secondary)
             }
         }
-        .scaledFont(.caption)
+        .scaledFont(.body)
+        .lineLimit(1)
         .padding(.trailing, 8)
     }
 
@@ -447,7 +469,7 @@ struct GraphCanvas: View {
     private func nodeActionPopover(_ node: GraphNode) -> some View {
         VStack(alignment: .leading, spacing: 12) {
             Text(node.label)
-                .scaledFont(.callout, weight: .semibold)
+                .scaledFont(.body, weight: .semibold)
                 .lineLimit(4)
                 .frame(maxWidth: 260, alignment: .leading)
 

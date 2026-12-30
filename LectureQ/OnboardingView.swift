@@ -97,7 +97,7 @@ struct LectureQOnboardingView: View {
                             .background(.quaternary, in: RoundedRectangle(cornerRadius: 8))
                     }
                     Text("지금 눌러 보세요")
-                        .scaledFont(.callout)
+                        .scaledFont(.body)
                         .foregroundStyle(.secondary)
                         .padding(.leading, 6)
                 }
@@ -141,7 +141,7 @@ struct LectureQOnboardingView: View {
                 .background(.quaternary.opacity(0.5), in: RoundedRectangle(cornerRadius: 10))
                 if question.isResolved {
                     Label("해결했어요", systemImage: "checkmark")
-                        .scaledFont(.callout)
+                        .scaledFont(.body)
                         .foregroundStyle(.green)
                 }
             }

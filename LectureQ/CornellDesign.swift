@@ -84,7 +84,7 @@ struct CornellAnswer: View {
 
     var body: some View {
         Text(text)
-            .scaledFont(12)
+            .scaledFont(13)
             .foregroundStyle(CornellPalette.ink)
             .multilineTextAlignment(.leading)
             .lineLimit(lineLimit)

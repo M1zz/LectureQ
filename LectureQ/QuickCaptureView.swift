@@ -51,7 +51,7 @@ struct QuickCaptureView: View {
                     .buttonStyle(.borderedProminent)
                     .disabled(text.trimmingCharacters(in: .whitespaces).isEmpty)
             }
-            .scaledFont(.callout)
+            .scaledFont(.body)
         }
         .padding(20)
         .macFrame(width: 480)

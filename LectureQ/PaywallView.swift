@@ -480,7 +480,7 @@ private struct ComparisonTable: View {
                 .foregroundStyle(.tint)
                 .accessibilityLabel(String(localized: "포함", comment: "Comparison table: included"))
         case .excluded:
-            Text(verbatim: "–")
+            Text(verbatim: "-")
                 .foregroundStyle(.tertiary)
                 .accessibilityLabel(String(localized: "없음", comment: "Comparison table: not included"))
         }

@@ -52,19 +52,18 @@ struct QuestionWidgetView: View {
             VStack(alignment: .leading, spacing: 6) {
                 if !isAccessory {
                     Text("못 푼 질문 \(entry.questions.count)")
-                        .font(.caption.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundStyle(unsolved)
                         .lineLimit(1)
                         .widgetAccentable()
                 }
                 Text(item.text)
                     .font(.headline)
-                    .minimumScaleFactor(0.75)
                     .privacySensitive()
                 if !isAccessory, !item.lecture.isEmpty {
                     Spacer(minLength: 0)
                     Text(item.lecture)
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .lineLimit(1)
                 }
@@ -72,7 +71,7 @@ struct QuestionWidgetView: View {
             .accessibilityElement(children: .combine)
         } else {
             Text("미해결 질문이 없어요")
-                .font(isAccessory ? .caption : .subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
     }

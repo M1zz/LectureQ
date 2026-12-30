@@ -1,310 +1,310 @@
 {
   "sourceLanguage" : "ko",
   "strings" : {
-    "\n\n\n—\n앱 버전: %@ (%@)\niOS: %@" : {
+    "\n\n\n-\n앱 버전: %@ (%@)\niOS: %@" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nإصدار التطبيق: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nإصدار التطبيق: %@ (%@)\niOS: %@"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVerze aplikace: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nVerze aplikace: %@ (%@)\niOS: %@"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nAppversion: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nAppversion: %@ (%@)\niOS: %@"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nApp-Version: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nApp-Version: %@ (%@)\niOS: %@"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nΈκδοση εφαρμογής: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nΈκδοση εφαρμογής: %@ (%@)\niOS: %@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nApp version: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nApp version: %@ (%@)\niOS: %@"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nApp version: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nApp version: %@ (%@)\niOS: %@"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVersión de la app: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nVersión de la app: %@ (%@)\niOS: %@"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nSovelluksen versio: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nSovelluksen versio: %@ (%@)\niOS: %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVersion de l’app : %@ (%@)\niOS : %@"
+            "value" : "\n\n\n-\nVersion de l’app : %@ (%@)\niOS : %@"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVersi aplikasi: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nVersi aplikasi: %@ (%@)\niOS: %@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVersione dell’app: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nVersione dell’app: %@ (%@)\niOS: %@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nアプリのバージョン: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nアプリのバージョン: %@ (%@)\niOS: %@"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\n앱 버전: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\n앱 버전: %@ (%@)\niOS: %@"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nAppversjon: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nAppversjon: %@ (%@)\niOS: %@"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nAppversie: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nAppversie: %@ (%@)\niOS: %@"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nWersja aplikacji: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nWersja aplikacji: %@ (%@)\niOS: %@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVersão do app: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nVersão do app: %@ (%@)\niOS: %@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nВерсия приложения: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nВерсия приложения: %@ (%@)\niOS: %@"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nAppversion: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nAppversion: %@ (%@)\niOS: %@"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nเวอร์ชันแอป: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nเวอร์ชันแอป: %@ (%@)\niOS: %@"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nUygulama sürümü: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nUygulama sürümü: %@ (%@)\niOS: %@"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nPhiên bản ứng dụng: %@ (%@)\niOS: %@"
+            "value" : "\n\n\n-\nPhiên bản ứng dụng: %@ (%@)\niOS: %@"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\n应用版本：%@ (%@)\niOS：%@"
+            "value" : "\n\n\n-\n应用版本：%@ (%@)\niOS：%@"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nApp 版本：%@ (%@)\niOS：%@"
+            "value" : "\n\n\n-\nApp 版本：%@ (%@)\niOS：%@"
           }
         }
       }
     },
-    "\n\n\n—\n앱 버전: %@ (%@)\nmacOS: %@" : {
+    "\n\n\n-\n앱 버전: %@ (%@)\nmacOS: %@" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nإصدار التطبيق: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nإصدار التطبيق: %@ (%@)\nmacOS: %@"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVerze aplikace: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nVerze aplikace: %@ (%@)\nmacOS: %@"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nAppversion: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nAppversion: %@ (%@)\nmacOS: %@"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nApp-Version: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nApp-Version: %@ (%@)\nmacOS: %@"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nΈκδοση εφαρμογής: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nΈκδοση εφαρμογής: %@ (%@)\nmacOS: %@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nApp version: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nApp version: %@ (%@)\nmacOS: %@"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nApp version: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nApp version: %@ (%@)\nmacOS: %@"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVersión de la app: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nVersión de la app: %@ (%@)\nmacOS: %@"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nSovelluksen versio: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nSovelluksen versio: %@ (%@)\nmacOS: %@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVersion de l’app : %@ (%@)\nmacOS : %@"
+            "value" : "\n\n\n-\nVersion de l’app : %@ (%@)\nmacOS : %@"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVersi aplikasi: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nVersi aplikasi: %@ (%@)\nmacOS: %@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVersione dell’app: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nVersione dell’app: %@ (%@)\nmacOS: %@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nアプリのバージョン: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nアプリのバージョン: %@ (%@)\nmacOS: %@"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\n앱 버전: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\n앱 버전: %@ (%@)\nmacOS: %@"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nAppversjon: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nAppversjon: %@ (%@)\nmacOS: %@"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nAppversie: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nAppversie: %@ (%@)\nmacOS: %@"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nWersja aplikacji: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nWersja aplikacji: %@ (%@)\nmacOS: %@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nVersão do app: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nVersão do app: %@ (%@)\nmacOS: %@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nВерсия приложения: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nВерсия приложения: %@ (%@)\nmacOS: %@"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nAppversion: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nAppversion: %@ (%@)\nmacOS: %@"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nเวอร์ชันแอป: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nเวอร์ชันแอป: %@ (%@)\nmacOS: %@"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nUygulama sürümü: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nUygulama sürümü: %@ (%@)\nmacOS: %@"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nPhiên bản ứng dụng: %@ (%@)\nmacOS: %@"
+            "value" : "\n\n\n-\nPhiên bản ứng dụng: %@ (%@)\nmacOS: %@"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\n应用版本：%@ (%@)\nmacOS：%@"
+            "value" : "\n\n\n-\n应用版本：%@ (%@)\nmacOS：%@"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\n\n\n—\nApp 版本：%@ (%@)\nmacOS：%@"
+            "value" : "\n\n\n-\nApp 版本：%@ (%@)\nmacOS：%@"
           }
         }
       }
@@ -2357,7 +2357,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "У вас уже есть Plus навсегда — доплатите только разницу за переход."
+            "value" : "У вас уже есть Plus навсегда, доплатите только разницу за переход."
           }
         },
         "sv" : {
@@ -7555,7 +7555,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schreib auf, was du dich fragst – in möglichst einfachen Worten …"
+            "value" : "Schreib auf, was du dich fragst, in möglichst einfachen Worten …"
           }
         },
         "el" : {
@@ -13106,7 +13106,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles bleibt lesbar – auch mit höherem Kontrast oder wenn Farben schwer zu unterscheiden sind."
+            "value" : "Alles bleibt lesbar, auch mit höherem Kontrast oder wenn Farben schwer zu unterscheiden sind."
           }
         },
         "el" : {
@@ -15418,7 +15418,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Når du skriver til os, så oplys din iOS-version og hvad du lavede, da problemet opstod – så kan vi hurtigere undersøge det."
+            "value" : "Når du skriver til os, så oplys din iOS-version og hvad du lavede, da problemet opstod, så kan vi hurtigere undersøge det."
           }
         },
         "de" : {
@@ -15502,7 +15502,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pisząc do nas, podaj wersję iOS i czynność, przy której wystąpił problem — dzięki temu szybciej to sprawdzimy."
+            "value" : "Pisząc do nas, podaj wersję iOS i czynność, przy której wystąpił problem, dzięki temu szybciej to sprawdzimy."
           }
         },
         "pt-BR" : {
@@ -15514,7 +15514,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Когда будете писать нам, укажите версию iOS и что вы делали, когда возникла проблема — так мы разберёмся быстрее."
+            "value" : "Когда будете писать нам, укажите версию iOS и что вы делали, когда возникла проблема: так мы разберёмся быстрее."
           }
         },
         "sv" : {
@@ -15572,7 +15572,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Når du skriver til os, så oplys din macOS-version og hvad du lavede, da problemet opstod – så kan vi hurtigere undersøge det."
+            "value" : "Når du skriver til os, så oplys din macOS-version og hvad du lavede, da problemet opstod, så kan vi hurtigere undersøge det."
           }
         },
         "de" : {
@@ -15656,7 +15656,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pisząc do nas, podaj wersję macOS i czynność, przy której wystąpił problem — dzięki temu szybciej to sprawdzimy."
+            "value" : "Pisząc do nas, podaj wersję macOS i czynność, przy której wystąpił problem, dzięki temu szybciej to sprawdzimy."
           }
         },
         "pt-BR" : {
@@ -15668,7 +15668,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Когда будете писать нам, укажите версию macOS и что вы делали, когда возникла проблема — так мы разберёмся быстрее."
+            "value" : "Когда будете писать нам, укажите версию macOS и что вы делали, когда возникла проблема: так мы разберёмся быстрее."
           }
         },
         "sv" : {
@@ -15863,7 +15863,7 @@
         }
       }
     },
-    "미해결 — 눌러서 해결됨으로" : {
+    "미해결: 눌러서 해결됨으로" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -15874,145 +15874,145 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nevyřešeno — kliknutím změníte na vyřešeno"
+            "value" : "Nevyřešeno: kliknutím změníte na vyřešeno"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uløst – klik for at markere som løst"
+            "value" : "Uløst: klik for at markere som løst"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Offen – klicken, um sie als geklärt zu markieren"
+            "value" : "Offen: klicken, um sie als geklärt zu markieren"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Άλυτη — κάνε κλικ για να τη σημειώσεις ως λυμένη"
+            "value" : "Άλυτη: κάνε κλικ για να τη σημειώσεις ως λυμένη"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Unresolved — click to mark resolved"
+            "value" : "Unresolved: click to mark resolved"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Unresolved — click to mark resolved"
+            "value" : "Unresolved: click to mark resolved"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sin resolver — haz clic para marcarla como resuelta"
+            "value" : "Sin resolver: haz clic para marcarla como resuelta"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ratkaisematon – napsauta merkitäksesi ratkaistuksi"
+            "value" : "Ratkaisematon: napsauta merkitäksesi ratkaistuksi"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Non résolue — cliquez pour la marquer comme résolue"
+            "value" : "Non résolue : cliquez pour la marquer comme résolue"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Belum terjawab — klik untuk ubah jadi terjawab"
+            "value" : "Belum terjawab: klik untuk ubah jadi terjawab"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Irrisolta — clicca per segnarla come risolta"
+            "value" : "Irrisolta: clicca per segnarla come risolta"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "未解決 — クリックで解決済みにする"
+            "value" : "未解決：クリックで解決済みにする"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "미해결 — 눌러서 해결됨으로"
+            "value" : "미해결: 눌러서 해결됨으로"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uløst – klikk for å markere som løst"
+            "value" : "Uløst: klikk for å markere som løst"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Onopgelost — klik om als opgelost te markeren"
+            "value" : "Onopgelost: klik om als opgelost te markeren"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nierozwiązane — kliknij, aby oznaczyć jako rozwiązane"
+            "value" : "Nierozwiązane: kliknij, aby oznaczyć jako rozwiązane"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Não resolvida — clique para marcar como resolvida"
+            "value" : "Não resolvida: clique para marcar como resolvida"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не решён — нажмите, чтобы отметить решённым"
+            "value" : "Не решён: нажмите, чтобы отметить решённым"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Olöst – klicka för att markera som löst"
+            "value" : "Olöst: klicka för att markera som löst"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ยังไม่ได้คำตอบ — คลิกเพื่อเปลี่ยนเป็นได้คำตอบแล้ว"
+            "value" : "ยังไม่ได้คำตอบ: คลิกเพื่อเปลี่ยนเป็นได้คำตอบแล้ว"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Çözülmedi — çözüldü olarak işaretlemek için tıklayın"
+            "value" : "Çözülmedi: çözüldü olarak işaretlemek için tıklayın"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chưa giải quyết — nhấp để đổi thành đã giải quyết"
+            "value" : "Chưa giải quyết: nhấp để đổi thành đã giải quyết"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "未解决 — 点按改为已解决"
+            "value" : "未解决：点按改为已解决"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "未解決 — 點一下改為已解決"
+            "value" : "未解決：點一下改為已解決"
           }
         }
       }
@@ -17505,7 +17505,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "W menu Widok Podsumowanie (⌘1) pokazuje, o co zapytać i jakie masz wnioski, a Graf (⌘2) — jak łączą się Twoje pytania."
+            "value" : "W menu Widok Podsumowanie (⌘1) pokazuje, o co zapytać i jakie masz wnioski, a Graf (⌘2) pokazuje, jak łączą się Twoje pytania."
           }
         },
         "pt-BR" : {
@@ -17517,7 +17517,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В меню «Вид» пункт «Сводка» (⌘1) покажет, что спросить и что усвоено, а «Граф» (⌘2) — как связаны ваши вопросы."
+            "value" : "В меню «Вид» пункт «Сводка» (⌘1) покажет, что спросить и что усвоено, а «Граф» (⌘2) покажет, как связаны ваши вопросы."
           }
         },
         "sv" : {
@@ -19409,7 +19409,7 @@
         }
       }
     },
-    "새 꼬리질문 — Return으로 추가" : {
+    "새 꼬리질문: Return으로 추가" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -19420,145 +19420,145 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nová doplňující otázka — přidáte stisknutím Return"
+            "value" : "Nová doplňující otázka: přidáte stisknutím Return"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nyt opfølgende spørgsmål – tryk på Retur for at tilføje"
+            "value" : "Nyt opfølgende spørgsmål: tryk på Retur for at tilføje"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Neue Folgefrage – mit der Eingabetaste hinzufügen"
+            "value" : "Neue Folgefrage: mit der Eingabetaste hinzufügen"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Νέα συμπληρωματική ερώτηση — πάτα Return για προσθήκη"
+            "value" : "Νέα συμπληρωματική ερώτηση: πάτα Return για προσθήκη"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "New follow-up question — press Return to add"
+            "value" : "New follow-up question: press Return to add"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "New follow-up question — press Return to add"
+            "value" : "New follow-up question: press Return to add"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nueva pregunta de seguimiento — pulsa Intro para añadirla"
+            "value" : "Nueva pregunta de seguimiento: pulsa Intro para añadirla"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uusi jatkokysymys – lisää painamalla rivinvaihtoa"
+            "value" : "Uusi jatkokysymys: lisää painamalla rivinvaihtoa"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nouvelle question de suivi — appuyez sur Retour pour l’ajouter"
+            "value" : "Nouvelle question de suivi : appuyez sur Retour pour l’ajouter"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pertanyaan lanjutan baru — tekan Return untuk menambah"
+            "value" : "Pertanyaan lanjutan baru: tekan Return untuk menambah"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nuova domanda di approfondimento — premi Invio per aggiungerla"
+            "value" : "Nuova domanda di approfondimento: premi Invio per aggiungerla"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新しい追加の質問 — Returnキーで追加"
+            "value" : "新しい追加の質問：Returnキーで追加"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "새 꼬리질문 — Return으로 추가"
+            "value" : "새 꼬리질문: Return으로 추가"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nytt oppfølgingsspørsmål – trykk Retur for å legge til"
+            "value" : "Nytt oppfølgingsspørsmål: trykk Retur for å legge til"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nieuwe vervolgvraag — druk op Return om toe te voegen"
+            "value" : "Nieuwe vervolgvraag: druk op Return om toe te voegen"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nowe pytanie uzupełniające — naciśnij Return, aby dodać"
+            "value" : "Nowe pytanie uzupełniające: naciśnij Return, aby dodać"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nova pergunta de acompanhamento — pressione Return para adicionar"
+            "value" : "Nova pergunta de acompanhamento: pressione Return para adicionar"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Новый уточняющий вопрос — нажмите Return, чтобы добавить"
+            "value" : "Новый уточняющий вопрос: нажмите Return, чтобы добавить"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ny följdfråga – tryck på Retur för att lägga till"
+            "value" : "Ny följdfråga: tryck på Retur för att lägga till"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "คำถามต่อยอดใหม่ — กด Return เพื่อเพิ่ม"
+            "value" : "คำถามต่อยอดใหม่: กด Return เพื่อเพิ่ม"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yeni devam sorusu — eklemek için Return’e basın"
+            "value" : "Yeni devam sorusu: eklemek için Return’e basın"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Câu hỏi nối tiếp mới — nhấn Return để thêm"
+            "value" : "Câu hỏi nối tiếp mới: nhấn Return để thêm"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新的追问 — 按 Return 添加"
+            "value" : "新的追问：按 Return 添加"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新增追問 — 按 Return 加入"
+            "value" : "新增追問：按 Return 加入"
           }
         }
       }
@@ -30573,7 +30573,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kysymyksiä on kertynyt – palaa niiden pariin"
+            "value" : "Kysymyksiä on kertynyt, palaa niiden pariin"
           }
         },
         "fr" : {
@@ -30615,13 +30615,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Er staan al flink wat vragen — blik eens terug"
+            "value" : "Er staan al flink wat vragen, blik eens terug"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pytań się uzbierało — wróć do nich"
+            "value" : "Pytań się uzbierało, wróć do nich"
           }
         },
         "pt-BR" : {
@@ -30639,7 +30639,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Frågorna har hopat sig – titta tillbaka"
+            "value" : "Frågorna har hopat sig, titta tillbaka"
           }
         },
         "th" : {
@@ -30686,37 +30686,37 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Díky, že jste s námi od začátku – plán Pro vám zůstává."
+            "value" : "Díky, že jste s námi od začátku. Plán Pro vám zůstává."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tak, fordi du har været med fra starten – Pro er dit."
+            "value" : "Tak, fordi du har været med fra starten. Pro er dit."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Danke, dass du von Anfang an dabei bist – Pro bleibt dir erhalten."
+            "value" : "Danke, dass du von Anfang an dabei bist. Pro bleibt dir erhalten."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ευχαριστούμε που είσαι μαζί μας από την αρχή — το Pro παραμένει δικό σου."
+            "value" : "Ευχαριστούμε που είσαι μαζί μας από την αρχή. Το Pro παραμένει δικό σου."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thanks for being here from the start — Pro is yours to keep."
+            "value" : "Thanks for being here from the start. Pro is yours to keep."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thanks for being here from the start — Pro is yours to keep."
+            "value" : "Thanks for being here from the start. Pro is yours to keep."
           }
         },
         "es" : {
@@ -30728,7 +30728,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kiitos, että olet ollut mukana alusta asti – Pro pysyy sinulla."
+            "value" : "Kiitos, että olet ollut mukana alusta asti. Pro pysyy sinulla."
           }
         },
         "fr" : {
@@ -30764,7 +30764,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Takk for at du har vært med fra starten – Pro er ditt."
+            "value" : "Takk for at du har vært med fra starten. Pro er ditt."
           }
         },
         "nl" : {
@@ -30776,7 +30776,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dziękujemy, że jesteś z nami od początku – Pro zostaje z Tobą."
+            "value" : "Dziękujemy, że jesteś z nami od początku. Pro zostaje z Tobą."
           }
         },
         "pt-BR" : {
@@ -30788,13 +30788,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Спасибо, что вы с нами с самого начала, — Pro остаётся у вас."
+            "value" : "Спасибо, что вы с нами с самого начала. Pro остаётся у вас."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tack för att du har varit med från början – Pro är ditt."
+            "value" : "Tack för att du har varit med från början. Pro är ditt."
           }
         },
         "th" : {
@@ -32990,7 +32990,7 @@
         }
       }
     },
-    "해결됨 — 눌러서 미해결로" : {
+    "해결됨: 눌러서 미해결로" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -33001,145 +33001,145 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vyřešeno — kliknutím změníte na nevyřešeno"
+            "value" : "Vyřešeno: kliknutím změníte na nevyřešeno"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Løst – klik for at markere som uløst"
+            "value" : "Løst: klik for at markere som uløst"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geklärt – klicken, um sie wieder als offen zu markieren"
+            "value" : "Geklärt: klicken, um sie wieder als offen zu markieren"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Λυμένη — κάνε κλικ για να τη σημειώσεις ως άλυτη"
+            "value" : "Λυμένη: κάνε κλικ για να τη σημειώσεις ως άλυτη"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Resolved — click to mark unresolved"
+            "value" : "Resolved: click to mark unresolved"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Resolved — click to mark unresolved"
+            "value" : "Resolved: click to mark unresolved"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Resuelta — haz clic para marcarla como sin resolver"
+            "value" : "Resuelta: haz clic para marcarla como sin resolver"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ratkaistu – napsauta merkitäksesi ratkaisemattomaksi"
+            "value" : "Ratkaistu: napsauta merkitäksesi ratkaisemattomaksi"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Résolue — cliquez pour la marquer comme non résolue"
+            "value" : "Résolue : cliquez pour la marquer comme non résolue"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Terjawab — klik untuk ubah jadi belum terjawab"
+            "value" : "Terjawab: klik untuk ubah jadi belum terjawab"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Risolta — clicca per segnarla come irrisolta"
+            "value" : "Risolta: clicca per segnarla come irrisolta"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "解決済み — クリックで未解決に戻す"
+            "value" : "解決済み：クリックで未解決に戻す"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "해결됨 — 눌러서 미해결로"
+            "value" : "해결됨: 눌러서 미해결로"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Løst – klikk for å markere som uløst"
+            "value" : "Løst: klikk for å markere som uløst"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opgelost — klik om als onopgelost te markeren"
+            "value" : "Opgelost: klik om als onopgelost te markeren"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rozwiązane — kliknij, aby oznaczyć jako nierozwiązane"
+            "value" : "Rozwiązane: kliknij, aby oznaczyć jako nierozwiązane"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Resolvida — clique para marcar como não resolvida"
+            "value" : "Resolvida: clique para marcar como não resolvida"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Решён — нажмите, чтобы вернуть в нерешённые"
+            "value" : "Решён: нажмите, чтобы вернуть в нерешённые"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Löst – klicka för att markera som olöst"
+            "value" : "Löst: klicka för att markera som olöst"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ได้คำตอบแล้ว — คลิกเพื่อเปลี่ยนเป็นยังไม่ได้คำตอบ"
+            "value" : "ได้คำตอบแล้ว: คลิกเพื่อเปลี่ยนเป็นยังไม่ได้คำตอบ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Çözüldü — çözülmedi olarak işaretlemek için tıklayın"
+            "value" : "Çözüldü: çözülmedi olarak işaretlemek için tıklayın"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã giải quyết — nhấp để đổi thành chưa giải quyết"
+            "value" : "Đã giải quyết: nhấp để đổi thành chưa giải quyết"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已解决 — 点按改为未解决"
+            "value" : "已解决：点按改为未解决"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已解決 — 點一下改為未解決"
+            "value" : "已解決：點一下改為未解決"
           }
         }
       }
@@ -35783,7 +35783,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Første gang du åbner appen, opretter du en forelæsning, skriver et spørgsmål og markerer det som løst – én gang hver."
+            "value" : "Første gang du åbner appen, opretter du en forelæsning, skriver et spørgsmål og markerer det som løst, én gang hver."
           }
         },
         "de" : {
@@ -35855,7 +35855,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Første gang du åpner appen, oppretter du en forelesning, skriver et spørsmål og markerer det som løst – én gang hver."
+            "value" : "Første gang du åpner appen, oppretter du en forelesning, skriver et spørsmål og markerer det som løst, én gang hver."
           }
         },
         "nl" : {
@@ -35885,7 +35885,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Första gången du öppnar appen skapar du en föreläsning, skriver en fråga och markerar den som löst – en gång var."
+            "value" : "Första gången du öppnar appen skapar du en föreläsning, skriver en fråga och markerar den som löst, en gång var."
           }
         },
         "th" : {

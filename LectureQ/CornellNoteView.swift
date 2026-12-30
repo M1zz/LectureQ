@@ -145,7 +145,7 @@ struct CornellRootView<LectureItems: View, MoreItems: View>: View {
             tab = value
         } label: {
             label()
-                .scaledFont(12, weight: .bold)
+                .scaledFont(13, weight: .bold)
                 .lineLimit(2)
                 .multilineTextAlignment(.center)
                 .foregroundStyle(selected ? CornellPalette.paper : CornellPalette.ink)
@@ -305,7 +305,7 @@ private struct CornellMemoRow: View {
         HStack(alignment: .top, spacing: 0) {
             Button(action: onSettings) {
                 Text(verbatim: timeMarkString(block.startTime))
-                    .scaledFont(9.5, design: .monospaced)
+                    .scaledFont(13, design: .monospaced)
                     .foregroundStyle(CornellPalette.sub)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
@@ -355,7 +355,7 @@ private struct CornellQuestionRow: View {
                     CornellMark(resolved: question.isResolved)
                     if !question.timeMark.isEmpty {
                         Text(verbatim: question.timeMark)
-                            .scaledFont(9.5, design: .monospaced)
+                            .scaledFont(13, design: .monospaced)
                             .foregroundStyle(CornellPalette.sub)
                             .lineLimit(1)
                             .minimumScaleFactor(0.6)
@@ -535,7 +535,7 @@ struct CornellReviewPage: View {
 
     private func sectionTitle(_ title: Text, count: Int, color: Color) -> some View {
         (title + Text(verbatim: " · \(count)"))
-            .scaledFont(10.5, weight: .bold, design: .monospaced)
+            .scaledFont(13, weight: .bold, design: .monospaced)
             .foregroundStyle(color)
             .leeoRolling(count)
             .padding(.bottom, 8)
@@ -544,7 +544,7 @@ struct CornellReviewPage: View {
 
     private func emptyLine(_ text: LocalizedStringKey) -> some View {
         Text(text)
-            .scaledFont(12)
+            .scaledFont(13)
             .foregroundStyle(CornellPalette.sub)
             .padding(.vertical, 10)
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -562,7 +562,7 @@ struct CornellReviewPage: View {
             HStack(alignment: .firstTextBaseline, spacing: 10) {
                 if !question.timeMark.isEmpty {
                     Text(verbatim: question.timeMark)
-                        .scaledFont(9.5, design: .monospaced)
+                        .scaledFont(13, design: .monospaced)
                         .foregroundStyle(CornellPalette.sub)
                 }
                 Text(question.text)
@@ -602,14 +602,14 @@ struct CornellReviewPage: View {
                     withAnimation { question.isLearned = false }
                 }
                 .buttonStyle(.plain)
-                .scaledFont(11)
+                .scaledFont(13)
                 .foregroundStyle(CornellPalette.sub)
                 .frame(minHeight: 28)
                 .contentShape(Rectangle())
             }
             if answer.isEmpty {
                 Text("답 메모가 비어 있어요")
-                    .scaledFont(12)
+                    .scaledFont(13)
                     .foregroundStyle(CornellPalette.sub)
             } else {
                 CornellAnswer(text: answer)
@@ -625,7 +625,7 @@ struct CornellReviewPage: View {
                 onOpen(question)
             } label: {
                 Text(question.text)
-                    .scaledFont(12)
+                    .scaledFont(13)
                     .foregroundStyle(CornellPalette.sub)
                     .multilineTextAlignment(.leading)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -636,7 +636,7 @@ struct CornellReviewPage: View {
                 withAnimation { question.isLearned = true }
             }
             .buttonStyle(.plain)
-            .scaledFont(11, weight: .semibold)
+            .scaledFont(13, weight: .semibold)
             .foregroundStyle(CornellPalette.ink)
             .frame(minHeight: 28)
             .contentShape(Rectangle())

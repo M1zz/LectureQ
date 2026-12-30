@@ -110,7 +110,7 @@ struct TimelineView: View {
                             VStack(alignment: .leading, spacing: 4) {
                                 if let title = block.lecture?.title, !title.isEmpty {
                                     Text(title)
-                                        .scaledFont(.caption, weight: .semibold)
+                                        .scaledFont(.body, weight: .semibold)
                                         .foregroundStyle(.secondary)
                                         .padding(.leading, 66)
                                 }
@@ -238,7 +238,7 @@ struct BlockView: View {
                 if confirmingDelete {
                     HStack {
                         Text("이 블록을 지울까요? 메모도 함께 사라져요.")
-                            .scaledFont(.caption)
+                            .scaledFont(.body)
                             .foregroundStyle(.secondary)
                         Spacer()
                         Button("취소") { confirmingDelete = false }
@@ -267,7 +267,7 @@ struct BlockView: View {
     private var timeGutter: some View {
         VStack(spacing: 2) {
             Text(block.startTime.formatted(AppLocale.dateStyle(date: .omitted, time: .shortened)))
-                .scaledFont(.caption, weight: .semibold, monospacedDigit: true)
+                .scaledFont(.body, weight: .semibold, monospacedDigit: true)
 
             GeometryReader { geo in
                 ZStack {
@@ -299,7 +299,7 @@ struct BlockView: View {
             .frame(maxHeight: .infinity)
 
             Text(block.endTime.formatted(AppLocale.dateStyle(date: .omitted, time: .shortened)))
-                .scaledFont(.caption2, monospacedDigit: true)
+                .scaledFont(.body, monospacedDigit: true)
                 .foregroundStyle(.secondary)
         }
         .frame(width: gutterWidth)
@@ -366,7 +366,7 @@ struct BlockView: View {
                 Spacer()
                 Button("설정") { showSettings = true }
                     .buttonStyle(.borderless)
-                    .scaledFont(.caption)
+                    .scaledFont(.body)
                     .foregroundStyle(.secondary)
                     .help("이 블록의 색상·시작 시각·기간을 바꾸거나 블록을 지웁니다")
                     .popover(isPresented: $showSettings, arrowEdge: .top) {
