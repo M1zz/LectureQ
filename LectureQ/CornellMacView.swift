@@ -11,6 +11,7 @@
 #if os(macOS)
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 struct CornellMacRootView: View {
     let lectures: [Lecture]
@@ -223,6 +224,7 @@ struct CornellMacNotePage: View {
             (Text("배운 점") + Text(verbatim: " · \(learned.count)"))
                 .scaledFont(10.5, weight: .bold, design: .monospaced)
                 .foregroundStyle(CornellPalette.learned)
+                .leeoRolling(learned.count)
                 .padding(.bottom, 8)
                 .accessibilityAddTraits(.isHeader)
             ForEach(learned, id: \.uuid) { question in

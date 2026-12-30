@@ -250,10 +250,9 @@ struct PaywallView: View {
                     guard let chosen else { return }
                     Task { await purchases.purchase(chosen, using: purchaseAction) }
                 } label: {
-                    Group {
-                        if purchases.isWorking {
-                            ProgressView().controlSize(.small)
-                        } else {
+                    ZStack {
+                        LeeoPhaseIcon(purchases.isWorking ? .loading : .idle).controlSize(.small)
+                        if !purchases.isWorking {
                             Text(buyTitle(chosen))
                         }
                     }

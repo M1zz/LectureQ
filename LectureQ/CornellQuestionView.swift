@@ -292,6 +292,7 @@ struct CornellQuestionView: View {
             row(title: Text("꼬리질문 적기"),
                 trailing: question.related.isEmpty ? nil : Text(verbatim: "\(question.related.count)"),
                 symbol: showFollowUps ? "chevron.down" : "chevron.forward")
+                .leeoRolling(question.related.count)
         }
         .buttonStyle(.plain)
         .accessibilityValue(showFollowUps ? Text(verbatim: "") : Text(verbatim: "\(question.related.count)"))
