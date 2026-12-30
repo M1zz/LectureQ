@@ -96,7 +96,7 @@ struct GraphContainerView: View {
             } label: {
                 Text("\(Int((model.scale * 100).rounded()))%")
                     .monospacedDigit()
-                    .frame(width: 42)
+                    .frame(minWidth: 42)
             }
             .help("화면에 맞추기")
             .accessibilityLabel("화면에 맞추기")
@@ -109,6 +109,8 @@ struct GraphContainerView: View {
         .buttonStyle(.bordered)
         .controlSize(.small)
         .scaledFont(.body)
+        // 줄을 나눠 가질 때 한 글자짜리 단추가 0 폭으로 눌려 빈 칸이 되지 않게 제 폭을 지킨다.
+        .fixedSize()
         .padding(.trailing, 8)
     }
 
