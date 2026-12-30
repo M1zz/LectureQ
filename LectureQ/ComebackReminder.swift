@@ -107,7 +107,7 @@ struct ComebackReminderRows: View {
                 #endif
                 if let url = URL(string: settings) { openURL(url) }
             }
-            .font(.footnote)
+            .font(.body)
         }
     }
 

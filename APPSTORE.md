@@ -449,7 +449,7 @@ LectureQ: вопросы к лекциям
 
 ### 부제
 
-Сомнения — в знания
+От сомнений к знаниям
 
 ### 키워드
 
@@ -457,12 +457,12 @@ LectureQ: вопросы к лекциям
 
 ### 프로모션 텍스트
 
-Сомнение, мелькнувшее на лекции, — одним сочетанием клавиш. Оно ляжет рядом с заметкой, а уточняющие вопросы и промпты для ИИ помогут найти ответ и стать знанием.
+Сомнение на лекции записывается одним сочетанием клавиш. Оно ляжет рядом с заметкой, а уточняющие вопросы и промпты для ИИ помогут найти ответ и стать знанием.
 
 ### 설명
 
 Учебный блокнот, который не даёт вопросам, возникшим на лекции, ускользнуть.
-Запишите вопрос простыми словами, сохраните его рядом с заметкой этого момента, потом найдите ответ и сформулируйте его по-своему — так вопрос станет знанием.
+Запишите вопрос простыми словами, сохраните его рядом с заметкой этого момента, потом найдите ответ и сформулируйте его по-своему: так вопрос станет знанием.
 
 Быстрый вопрос
 Окно ввода открывается кнопкой «Добавить вопрос» на панели инструментов или сочетанием Command Shift N. Время подставляется автоматически. Return сохраняет вопрос, а Command Return сохраняет и сразу открывает поле для следующего.
@@ -474,19 +474,19 @@ LectureQ: вопросы к лекциям
 Разбейте одну лекцию на несколько блоков времени и ведите заметки в каждом. Вопросы показываются рядом с блоком, к которому относятся, а по нажатию вы сразу переходите к нужному. Если оставить вопрос в момент вне блоков, блок добавится сам.
 
 Подробности вопроса
-Решён ли вопрос, попадёт ли он в «Чему я научился», время, ваш ответ, исходный и уточняющие вопросы — всё в одном месте.
+Решён ли вопрос, попадёт ли он в «Чему я научился», время, ваш ответ, исходный и уточняющие вопросы: всё в одном месте.
 
 Поиск ответа с помощью ИИ
-Пять шагов — уточнить вопрос, найти ответ, переспросить ответ, выделить уточняющие вопросы и оценить свой ответ — готовые промпты с названием лекции и заметкой этого момента копируются в буфер обмена. Остаётся вставить их в привычный ИИ-сервис. Приложение само ничего никуда не отправляет.
+Пять шагов (уточнить вопрос, найти ответ, переспросить ответ, выделить уточняющие вопросы и оценить свой ответ): готовые промпты с названием лекции и заметкой этого момента копируются в буфер обмена. Остаётся вставить их в привычный ИИ-сервис. Приложение само ничего никуда не отправляет.
 
 Всё как на ладони
-В сводке лекции собраны только вопросы, которые ещё нужно задать, то, чему вы научились, и заметки — читайте как конспект для повторения. На графе видно, как мысль шла от исходного вопроса к уточняющим, а в обзоре блоков времени можно просмотреть по порядку, что и когда вы узнали.
+В сводке лекции собраны только вопросы, которые ещё нужно задать, то, чему вы научились, и заметки: читайте как конспект для повторения. На графе видно, как мысль шла от исходного вопроса к уточняющим, а в обзоре блоков времени можно просмотреть по порядку, что и когда вы узнали.
 
 Состояние обучения
 Опишите, каким вы были до лекции, каким хотите стать после неё и что хотите узнать, и сравнивайте.
 
 Импорт диалога из Markdown
-Импортируйте Markdown с заголовком, разделами и репликами по говорящим — приложение само разложит его на лекцию, вопросы и ответы.
+Импортируйте Markdown с заголовком, разделами и репликами по говорящим, и приложение само разложит его на лекцию, вопросы и ответы.
 
 Размер текста меняется сочетаниями Command плюс и Command минус.
 
@@ -498,7 +498,7 @@ LectureQ: вопросы к лекциям
 
 Подписки
 Бесплатно доступны 10 лекций и первые два шага ИИ-промптов (уточнить вопрос и найти ответ). Plus снимает ограничение на число лекций и открывает остальные три шага промптов и состояние обучения. Pro добавляет ко всему, что есть в Plus, граф вопросов, все блоки времени, импорт из Markdown, экспорт заметок, а также Быстрые команды и Siri.
-LectureQ Plus и Pro — подписки с автопродлением. Оплата списывается с вашего Аккаунта Apple, и подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
+LectureQ Plus и Pro оформляются как подписки с автопродлением. Оплата списывается с вашего Аккаунта Apple, и подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
 Условия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Политика конфиденциальности: https://m1zz.github.io/LectureQ/ru/privacy.html
 
@@ -608,7 +608,7 @@ Halte den Zweifel aus der Vorlesung per Tastenkürzel fest. Er landet neben dein
 ### 설명
 
 Ein Lernnotizbuch, das Fragen aus der Vorlesung nicht verloren gehen lässt.
-Schreib die Frage in einfachen Worten auf, bewahre sie neben deiner Notiz von diesem Moment auf, such später die Antwort und fasse sie in eigenen Worten zusammen – so wird daraus Gelerntes.
+Schreib die Frage in einfachen Worten auf, bewahre sie neben deiner Notiz von diesem Moment auf, such später die Antwort und fasse sie in eigenen Worten zusammen, so wird daraus Gelerntes.
 
 Schnelle Frage
 Das Eingabefenster öffnest du mit der Taste „Frage hinzufügen“ in der Symbolleiste oder mit Command Shift N. Der Zeitpunkt wird automatisch mit der aktuellen Uhrzeit ausgefüllt. Mit der Eingabetaste sicherst du die Frage, mit Command Eingabetaste sicherst du sie und schreibst gleich die nächste.
@@ -620,10 +620,10 @@ Notizen in Zeitblöcken
 Teile eine Vorlesung in mehrere Zeitblöcke und notiere in jedem einzeln. Fragen erscheinen passend zum Zeitpunkt neben dem Block, und ein Klick führt direkt zur Frage. Stellst du eine Frage außerhalb aller Blöcke, wird automatisch ein Block ergänzt.
 
 Fragendetails
-Ob geklärt, ob sie zu Gelerntem zählt, der Zeitpunkt, deine eigene Antwort sowie Ursprungs- und Folgefragen – alles an einem Ort.
+Ob geklärt, ob sie zu Gelerntem zählt, der Zeitpunkt, deine eigene Antwort sowie Ursprungs- und Folgefragen: alles an einem Ort.
 
 Antworten mit KI finden
-Fünf Prompt-Schritte – Frage schärfen, Antwort finden, Antwort hinterfragen, Folgefragen herausarbeiten und die eigene Antwort bewerten lassen – werden mit Vorlesungsname und Notiz des Moments gefüllt in die Zwischenablage kopiert. Du fügst sie nur noch in deinen gewohnten KI-Dienst ein. Die App sendet von sich aus nichts nach außen.
+Fünf Prompt-Schritte (Frage schärfen, Antwort finden, Antwort hinterfragen, Folgefragen herausarbeiten und die eigene Antwort bewerten lassen) werden mit Vorlesungsname und Notiz des Moments gefüllt in die Zwischenablage kopiert. Du fügst sie nur noch in deinen gewohnten KI-Dienst ein. Die App sendet von sich aus nichts nach außen.
 
 Alles auf einen Blick
 Die Vorlesungsübersicht sammelt nur die noch zu stellenden Fragen, das Gelernte und deine Notizen, sodass du sie wie ein Repetitorium lesen kannst. Im Graph siehst du, wie sich dein Denken von der Ursprungsfrage zu den Folgefragen verzweigt hat, und in der Zeitblock-Ansicht überfliegst du chronologisch, was du wann gelernt hast.
@@ -1046,7 +1046,7 @@ Pochybnost z přednášky zapíšete jednou zkratkou. Uloží se k poznámce z t
 ### 설명
 
 Studijní zápisník, který nenechá otázky z přednášky zapadnout.
-Napište otázku jednoduše, uložte ji vedle poznámky z té chvíle, později najděte odpověď a shrňte ji vlastními slovy – stane se z ní něco, co jste se naučili.
+Napište otázku jednoduše, uložte ji vedle poznámky z té chvíle, později najděte odpověď a shrňte ji vlastními slovy. Stane se z ní něco, co jste se naučili.
 
 Rychlá otázka
 Okno pro zadání otevřete tlačítkem Přidat otázku na panelu nástrojů nebo zkratkou Command Shift N. Čas se doplní sám podle aktuální doby. Return otázku uloží, Command Return ji uloží a rovnou můžete psát další.
@@ -1061,7 +1061,7 @@ Detail otázky
 Na jednom místě spravujete, zda je otázka vyřešená, zda patří mezi to, co jste se naučili, čas, vlastní odpověď i původní a doplňující otázky.
 
 Hledání odpovědí s AI
-Pět kroků promptů – vylepšení otázky, nalezení odpovědi, zpochybnění odpovědi, vytěžení doplňujících otázek a ohodnocení vaší odpovědi – se zkopíruje do schránky s předvyplněným názvem přednášky a poznámkou z dané chvíle. Stačí je vložit do AI služby, kterou už používáte. Aplikace sama nic neodesílá ven.
+Pět kroků promptů (vylepšení otázky, nalezení odpovědi, zpochybnění odpovědi, vytěžení doplňujících otázek a ohodnocení vaší odpovědi) se zkopíruje do schránky s předvyplněným názvem přednášky a poznámkou z dané chvíle. Stačí je vložit do AI služby, kterou už používáte. Aplikace sama nic neodesílá ven.
 
 Vše na první pohled
 Souhrn přednášky shromažďuje jen otázky k položení, to, co jste se naučili, a vaše poznámky, takže si ho přečtete jako opakovací list. Graf ukazuje, jak se vaše myšlenky větvily od původních otázek k doplňujícím, a přehled časových bloků umožňuje projít v pořadí, co jste se kdy naučili.
@@ -1119,7 +1119,7 @@ Fang tvivlen midt i forelæsningen med én genvej. Den lander ved siden af dine 
 ### 설명
 
 En studienotesbog, der sørger for, at de spørgsmål, du får under en forelæsning, ikke forsvinder.
-Skriv spørgsmålet med simple ord, gem det ved siden af dine noter fra øjeblikket, og find senere svaret og formulér det med dine egne ord – så bliver det til noget, du har lært.
+Skriv spørgsmålet med simple ord, gem det ved siden af dine noter fra øjeblikket, og find senere svaret og formulér det med dine egne ord, så bliver det til noget, du har lært.
 
 Hurtigt spørgsmål
 Åbn indtastningsvinduet med knappen Tilføj spørgsmål i værktøjslinjen eller med Command Shift N. Tidspunktet udfyldes automatisk med klokkeslættet nu. Retur gemmer spørgsmålet, og Command Retur gemmer det og lader dig straks skrive det næste.
@@ -1131,10 +1131,10 @@ Noter i tidsblokke
 Del en forelæsning op i flere tidsblokke, og skriv noter til hver enkelt. Spørgsmål vises ved siden af den blok, de hører til, og et klik fører dig direkte til dem. Stiller du et spørgsmål på et tidspunkt uden for blokkene, tilføjes en blok automatisk.
 
 Spørgsmålsdetaljer
-Hold styr på, om det er løst, om det tæller med i det, du har lært, tidspunktet, dit eget svar samt det oprindelige og de opfølgende spørgsmål – alt samlet ét sted.
+Hold styr på, om det er løst, om det tæller med i det, du har lært, tidspunktet, dit eget svar samt det oprindelige og de opfølgende spørgsmål: alt samlet ét sted.
 
 Find svar med AI
-Fem prompttrin – finpuds spørgsmålet, find svaret, udfordr svaret, udled opfølgende spørgsmål og få dit eget svar bedømt – kopieres til udklipsholderen med forelæsningens navn og noten fra øjeblikket udfyldt. Du skal bare sætte dem ind i den AI-tjeneste, du allerede bruger. Appen sender ikke selv noget ud.
+Fem prompttrin (finpuds spørgsmålet, find svaret, udfordr svaret, udled opfølgende spørgsmål og få dit eget svar bedømt) kopieres til udklipsholderen med forelæsningens navn og noten fra øjeblikket udfyldt. Du skal bare sætte dem ind i den AI-tjeneste, du allerede bruger. Appen sender ikke selv noget ud.
 
 Overblik med ét blik
 Forelæsningens oversigt samler kun de spørgsmål, der mangler at blive stillet, det du har lært og dine noter, så du kan læse den som et repetitionsark. Grafen viser, hvordan dine tanker har forgrenet sig fra de oprindelige spørgsmål til de opfølgende, og tidsblok-oversigten lader dig gennemgå i rækkefølge, hvad du lærte hvornår.
@@ -1265,7 +1265,7 @@ Tallenna luennolla herännyt epäilys yhdellä pikanäppäimellä. Se jää sen 
 ### 설명
 
 Opiskeluvihko, joka ei anna luennolla heränneiden kysymysten livahtaa pois.
-Kirjoita kysymys yksinkertaisin sanoin, säilytä se sen hetken muistiinpanojen vieressä ja etsi myöhemmin vastaus ja muotoile se omin sanoin – niin siitä tulee opittua.
+Kirjoita kysymys yksinkertaisin sanoin, säilytä se sen hetken muistiinpanojen vieressä ja etsi myöhemmin vastaus ja muotoile se omin sanoin, niin siitä tulee opittua.
 
 Pikakysymys
 Avaa syöttöikkuna työkalupalkin Lisää kysymys -painikkeella tai painamalla Command Shift N. Ajankohta täyttyy automaattisesti nykyisellä kellonajalla. Rivinvaihto tallentaa kysymyksen, ja Command rivinvaihto tallentaa sen ja avaa heti paikan seuraavalle.
@@ -1280,7 +1280,7 @@ Kysymyksen tiedot
 Hallitse yhdessä paikassa, onko kysymys ratkaistu, lasketaanko se opituksi, ajankohta, oma vastauksesi sekä alkuperäinen kysymys ja jatkokysymykset.
 
 Vastauksia tekoälyllä
-Viisi kehoteaskelta – kysymyksen tarkentaminen, vastauksen etsiminen, vastauksen haastaminen, jatkokysymysten poimiminen ja oman vastauksen arvioiminen – kopioidaan leikepöydälle luennon nimi ja sen hetken muistiinpano valmiiksi täytettyinä. Liitä ne vain käyttämääsi tekoälypalveluun. Sovellus ei lähetä itse mitään ulos.
+Viisi kehoteaskelta (kysymyksen tarkentaminen, vastauksen etsiminen, vastauksen haastaminen, jatkokysymysten poimiminen ja oman vastauksen arvioiminen) kopioidaan leikepöydälle luennon nimi ja sen hetken muistiinpano valmiiksi täytettyinä. Liitä ne vain käyttämääsi tekoälypalveluun. Sovellus ei lähetä itse mitään ulos.
 
 Kaikki yhdellä silmäyksellä
 Luennon yhteenveto kokoaa vain kysyttävät kysymykset, opitun ja muistiinpanosi, joten sitä voi lukea kuin kertauslehteä. Kaaviosta näet, miten ajatuksesi haarautuivat alkuperäisistä kysymyksistä jatkokysymyksiin, ja aikalohkojen yleiskuvasta voit käydä järjestyksessä läpi, mitä opit milloinkin.
@@ -1411,7 +1411,7 @@ Fang tvilen midt i forelesningen med én snarvei. Den havner ved siden av notate
 ### 설명
 
 En studienotatbok som sørger for at spørsmålene du får under en forelesning, ikke forsvinner.
-Skriv spørsmålet med enkle ord, ta vare på det ved siden av notatene fra øyeblikket, og finn senere svaret og formuler det med dine egne ord – da blir det til noe du har lært.
+Skriv spørsmålet med enkle ord, ta vare på det ved siden av notatene fra øyeblikket, og finn senere svaret og formuler det med dine egne ord, da blir det til noe du har lært.
 
 Raskt spørsmål
 Åpne inndatavinduet med knappen Legg til spørsmål i verktøylinjen eller med Command Shift N. Tidspunktet fylles ut automatisk med klokkeslettet nå. Retur lagrer spørsmålet, og Command Retur lagrer det og lar deg skrive neste med en gang.
@@ -1426,7 +1426,7 @@ Spørsmålsdetaljer
 Hold orden på ett sted: om det er løst, om det regnes med i det du har lært, tidspunktet, ditt eget svar og det opprinnelige spørsmålet med oppfølgingene.
 
 Finn svar med KI
-Fem promptsteg – pusse spørsmålet, finne svaret, utfordre svaret, hente ut oppfølgingsspørsmål og få ditt eget svar vurdert – kopieres til utklippstavlen med forelesningens navn og notatet fra øyeblikket ferdig utfylt. Du limer dem bare inn i KI-tjenesten du allerede bruker. Appen sender ikke noe ut av seg selv.
+Fem promptsteg (pusse spørsmålet, finne svaret, utfordre svaret, hente ut oppfølgingsspørsmål og få ditt eget svar vurdert) kopieres til utklippstavlen med forelesningens navn og notatet fra øyeblikket ferdig utfylt. Du limer dem bare inn i KI-tjenesten du allerede bruker. Appen sender ikke noe ut av seg selv.
 
 Alt på et øyeblikk
 Oppsummeringen av forelesningen samler bare spørsmålene som gjenstår, det du har lært og notatene dine, så du kan lese den som et repetisjonsark. Grafen viser hvordan tankene dine har grenet seg fra de opprinnelige spørsmålene til oppfølgingene, og tidsblokkoversikten lar deg gå gjennom i rekkefølge hva du lærte når.
@@ -1499,7 +1499,7 @@ Vraagdetails
 Beheer op één plek of de vraag is opgelost, of hij meetelt bij wat je hebt geleerd, het tijdstip, je eigen antwoord en de oorspronkelijke en vervolgvragen.
 
 Antwoorden vinden met AI
-Vijf promptstappen – de vraag aanscherpen, het antwoord zoeken, het antwoord ter discussie stellen, vervolgvragen ophalen en je eigen antwoord laten beoordelen – worden naar het klembord gekopieerd met de collegenaam en de notitie van dat moment al ingevuld. Plak ze gewoon in de AI-dienst die je al gebruikt. De app verstuurt zelf niets naar buiten.
+Vijf promptstappen (de vraag aanscherpen, het antwoord zoeken, het antwoord ter discussie stellen, vervolgvragen ophalen en je eigen antwoord laten beoordelen) worden naar het klembord gekopieerd met de collegenaam en de notitie van dat moment al ingevuld. Plak ze gewoon in de AI-dienst die je al gebruikt. De app verstuurt zelf niets naar buiten.
 
 Alles in één oogopslag
 De collegesamenvatting verzamelt alleen de nog te stellen vragen, wat je hebt geleerd en je notities, zodat je hem kunt lezen als een herhalingsblad. De grafiek laat zien hoe je gedachten zich van de oorspronkelijke vragen naar de vervolgvragen hebben vertakt, en met het tijdblokoverzicht loop je op volgorde na wat je wanneer hebt geleerd.
@@ -1557,7 +1557,7 @@ Zapisz skrótem wątpliwość, która pojawia się w trakcie wykładu. Trafi obo
 ### 설명
 
 Notatnik do nauki, który nie pozwala umknąć pytaniom rodzącym się podczas wykładu.
-Zapisz pytanie prostymi słowami, zachowaj je obok notatki z tej chwili, a później znajdź odpowiedź i ujmij ją własnymi słowami – wtedy stanie się czymś, czego się nauczyłeś(-aś).
+Zapisz pytanie prostymi słowami, zachowaj je obok notatki z tej chwili, a później znajdź odpowiedź i ujmij ją własnymi słowami, wtedy stanie się czymś, czego się nauczyłeś(-aś).
 
 Szybkie pytanie
 Okno wprowadzania otworzysz przyciskiem Dodaj pytanie na pasku narzędzi lub skrótem Command Shift N. Moment wypełnia się sam bieżącą godziną. Return zapisuje pytanie, a Command Return zapisuje je i od razu pozwala wpisać następne.
@@ -1572,7 +1572,7 @@ Szczegóły pytania
 W jednym miejscu zarządzasz tym, czy pytanie jest rozwiązane, czy liczy się do tego, czego się nauczyłeś(-aś), momentem, własną odpowiedzią oraz pytaniem wyjściowym i uzupełniającymi.
 
 Szukanie odpowiedzi z AI
-Pięć kroków promptów – doprecyzowanie pytania, znalezienie odpowiedzi, zakwestionowanie jej, wyłuskanie pytań uzupełniających i ocena Twojej odpowiedzi – kopiuje się do schowka z gotową nazwą wykładu i notatką z danej chwili. Wystarczy wkleić je do używanej już usługi AI. Aplikacja sama niczego nie wysyła na zewnątrz.
+Pięć kroków promptów (doprecyzowanie pytania, znalezienie odpowiedzi, zakwestionowanie jej, wyłuskanie pytań uzupełniających i ocena Twojej odpowiedzi) kopiuje się do schowka z gotową nazwą wykładu i notatką z danej chwili. Wystarczy wkleić je do używanej już usługi AI. Aplikacja sama niczego nie wysyła na zewnątrz.
 
 Wszystko na jednym rzucie oka
 Podsumowanie wykładu zbiera tylko pytania do zadania, to, czego się nauczyłeś(-aś), i Twoje notatki, więc czyta się je jak kartkę do powtórki. Wykres pokazuje, jak Twoje myśli rozgałęziły się od pytań wyjściowych do uzupełniających, a przegląd bloków czasu pozwala po kolei zobaczyć, czego i kiedy się nauczyłeś(-aś).
@@ -1630,7 +1630,7 @@ Fånga tvivlet mitt i föreläsningen med en genväg. Det hamnar bredvid anteckn
 ### 설명
 
 En studieanteckningsbok som ser till att frågorna som dyker upp under en föreläsning inte försvinner.
-Skriv frågan med enkla ord, spara den bredvid anteckningen från ögonblicket, hitta senare svaret och formulera det med egna ord – då blir det något du har lärt dig.
+Skriv frågan med enkla ord, spara den bredvid anteckningen från ögonblicket, hitta senare svaret och formulera det med egna ord, då blir det något du har lärt dig.
 
 Snabb fråga
 Öppna inmatningsfönstret med knappen Lägg till fråga i verktygsfältet eller med Command Shift N. Tidpunkten fylls i automatiskt med klockslaget just nu. Retur sparar frågan, och Command Retur sparar den och låter dig genast skriva nästa.
@@ -1645,7 +1645,7 @@ Frågedetaljer
 Hantera på ett ställe om frågan är löst, om den räknas bland det du har lärt dig, tidpunkten, ditt eget svar samt den ursprungliga frågan och följdfrågorna.
 
 Hitta svar med AI
-Fem promptsteg – finslipa frågan, hitta svaret, ifrågasätta svaret, plocka fram följdfrågor och låta bedöma ditt eget svar – kopieras till urklipp med föreläsningens namn och anteckningen från ögonblicket redan ifyllda. Klistra bara in dem i den AI-tjänst du redan använder. Appen skickar inget utåt av sig själv.
+Fem promptsteg (finslipa frågan, hitta svaret, ifrågasätta svaret, plocka fram följdfrågor och låta bedöma ditt eget svar) kopieras till urklipp med föreläsningens namn och anteckningen från ögonblicket redan ifyllda. Klistra bara in dem i den AI-tjänst du redan använder. Appen skickar inget utåt av sig själv.
 
 Allt med en blick
 Föreläsningens sammanfattning samlar bara frågorna att ställa, det du har lärt dig och dina anteckningar, så att du kan läsa den som ett repetitionsblad. Grafen visar hur dina tankar grenat sig från de ursprungliga frågorna till följdfrågorna, och tidsblocksöversikten låter dig gå igenom i ordning vad du lärde dig när.

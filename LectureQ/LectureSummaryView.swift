@@ -27,7 +27,7 @@ struct LectureSummaryView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 28) {
                     Text("질문 \(questions.count) · 던질 질문 \(toAsk.count) · 배운 점 \(learned.count) · 꼬리질문 \(followUps)")
-                        .scaledFont(.callout)
+                        .scaledFont(.body)
                         .foregroundStyle(.secondary)
                     // 응원 부탁 — 질문을 꽤 쌓아 온 Pro 사용자에게만, 드물게(강의를 마치고 돌아보는 자리)
                     if PurchaseManager.shared.tier == .pro {
@@ -61,7 +61,7 @@ struct LectureSummaryView: View {
                     .scaledFont(.title2, weight: .bold)
                     .accessibilityAddTraits(.isHeader)
                 Text(lecture.createdAt.formatted(AppLocale.dateStyle(date: .long, time: .omitted)))
-                    .scaledFont(.caption)
+                    .scaledFont(.body)
                     .foregroundStyle(.secondary)
             }
             Spacer()
@@ -112,7 +112,7 @@ struct LectureSummaryView: View {
                         Spacer()
                         if !q.timeMark.isEmpty {
                             Text(q.timeMark)
-                                .scaledFont(.caption, monospacedDigit: true)
+                                .scaledFont(.body, monospacedDigit: true)
                                 .foregroundStyle(.secondary)
                         }
                     }
@@ -133,20 +133,20 @@ struct LectureSummaryView: View {
                     VStack(alignment: .leading, spacing: 4) {
                         HStack(alignment: .firstTextBaseline) {
                             Text(q.text)
-                                .scaledFont(.callout, weight: .semibold)
+                                .scaledFont(.body, weight: .semibold)
                                 .textSelection(.enabled)
                             Spacer()
                             Button("제외") {
                                 withAnimation { q.isLearned = false }
                             }
                             .buttonStyle(.borderless)
-                            .scaledFont(.caption)
+                            .scaledFont(.body)
                             .foregroundStyle(.secondary)
                             .help("배운 점에서 제외 (답은 그대로 남아요)")
                         }
                         let answer = q.answer.trimmingCharacters(in: .whitespacesAndNewlines)
                         Text(answer.isEmpty ? String(localized: "답 메모가 비어 있어요") : answer)
-                            .scaledFont(.callout)
+                            .scaledFont(.body)
                             .foregroundStyle(answer.isEmpty ? .secondary : .primary)
                             .textSelection(.enabled)
                     }
@@ -164,7 +164,7 @@ struct LectureSummaryView: View {
             ForEach(excluded, id: \.uuid) { q in
                 HStack(alignment: .firstTextBaseline) {
                     Text(q.text)
-                        .scaledFont(.callout)
+                        .scaledFont(.body)
                         .foregroundStyle(.secondary)
                         .textSelection(.enabled)
                     Spacer()
@@ -172,7 +172,7 @@ struct LectureSummaryView: View {
                         withAnimation { q.isLearned = true }
                     }
                     .buttonStyle(.borderless)
-                    .scaledFont(.caption)
+                    .scaledFont(.body)
                     .help("다시 배운 점으로")
                 }
             }
@@ -187,7 +187,7 @@ struct LectureSummaryView: View {
                 .scaledFont(.title3, weight: .semibold)
             if let count {
                 Text("\(count)")
-                    .scaledFont(.callout)
+                    .scaledFont(.body)
                     .foregroundStyle(.secondary)
             }
         }

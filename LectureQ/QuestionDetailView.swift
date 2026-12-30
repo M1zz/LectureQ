@@ -36,7 +36,7 @@ struct QuestionDetailView: View {
                             Spacer()
                             unlinkButton(parent)
                         }
-                        .scaledFont(.callout)
+                        .scaledFont(.body)
                     }
 
                     TextField("질문", text: $question.text, axis: .vertical)
@@ -49,7 +49,7 @@ struct QuestionDetailView: View {
                 followUpSection
 
                 Text("작성 \(question.createdAt.formatted(AppLocale.dateStyle(date: .abbreviated, time: .shortened)))")
-                    .scaledFont(.caption)
+                    .scaledFont(.body)
                     .foregroundStyle(.secondary)
             }
             .padding(24)
@@ -128,7 +128,7 @@ struct QuestionDetailView: View {
                 Spacer()
                 if let copied = copiedPrompt {
                     Text("\(copied.title) 복사됨")
-                        .scaledFont(.caption)
+                        .scaledFont(.body)
                         .foregroundStyle(.secondary)
                         .transition(.opacity)
                 }
@@ -158,7 +158,7 @@ struct QuestionDetailView: View {
             if question.isResolved, question.isLearned, !learnedText.isEmpty {
                 Button("이어생각에서 이어 생각하기") { continueInThinkFlow() }
                     .linkButtonStyle()
-                    .scaledFont(.caption)
+                    .scaledFont(.body)
             }
         }
     }
@@ -238,7 +238,7 @@ struct QuestionDetailView: View {
                 }
             }
 
-            TextField("새 꼬리질문 — Return으로 추가", text: $newFollowUp)
+            TextField("새 꼬리질문: Return으로 추가", text: $newFollowUp)
                 .textFieldStyle(.roundedBorder)
                 .onSubmit(addFollowUp)
 
@@ -295,14 +295,14 @@ struct QuestionDetailView: View {
     private func unlinkButton(_ other: Question) -> some View {
         Button("해제") { unlink(other) }
             .buttonStyle(.borderless)
-            .scaledFont(.caption)
+            .scaledFont(.body)
             .foregroundStyle(.secondary)
             .help("연결 해제 (질문은 지워지지 않아요)")
     }
 
     private func sectionTitle(_ title: LocalizedStringKey) -> some View {
         Text(title)
-            .scaledFont(.caption, weight: .semibold)
+            .scaledFont(.body, weight: .semibold)
             .foregroundStyle(.secondary)
             .accessibilityAddTraits(.isHeader)
     }

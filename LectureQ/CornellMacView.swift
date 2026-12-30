@@ -195,7 +195,7 @@ struct CornellMacNotePage: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
                 if !question.timeMark.isEmpty {
                     Text(verbatim: question.timeMark)
-                        .scaledFont(10, design: .monospaced)
+                        .scaledFont(13, design: .monospaced)
                         .foregroundStyle(CornellPalette.sub)
                 }
             }
@@ -222,7 +222,7 @@ struct CornellMacNotePage: View {
     private var learnedSection: some View {
         VStack(alignment: .leading, spacing: 0) {
             (Text("배운 점") + Text(verbatim: " · \(learned.count)"))
-                .scaledFont(10.5, weight: .bold, design: .monospaced)
+                .scaledFont(13, weight: .bold, design: .monospaced)
                 .foregroundStyle(CornellPalette.learned)
                 .leeoRolling(learned.count)
                 .padding(.bottom, 8)
@@ -274,7 +274,7 @@ private struct CornellMacBlockTime: View {
             showSettings = true
         } label: {
             Text(verbatim: timeMarkString(block.startTime) + " – " + timeMarkString(block.endTime))
-                .scaledFont(10, design: .monospaced)
+                .scaledFont(13, design: .monospaced)
                 .foregroundStyle(CornellPalette.sub)
                 .padding(.horizontal, 12)
                 .padding(.vertical, 5)
