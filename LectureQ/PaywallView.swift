@@ -30,6 +30,7 @@ struct PaywallView: View {
 
     @State private var purchases = PurchaseManager.shared
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.openURL) private var openURL
     /// 결제 시트를 이 페이월이 떠 있는 창에 띄운다.
     @Environment(\.purchase) private var purchaseAction
@@ -53,11 +54,14 @@ struct PaywallView: View {
                     if highlight == .unlimitedLectures, !purchases.allows(.unlimitedLectures) {
                         Text("쓰지 않는 강의 하나를 지우면 무료로 새 강의를 만들 수 있어요.")
                             .scaledFont(.body)
-                            .foregroundStyle(.secondary)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     plansStatus
-                    HStack(alignment: .top, spacing: 12) {
+                    // 폰 너비에서 세 칸을 나란히 세우면 "연 구독", 값, 결제 단추가 글자 중간에서 끊긴다. 좁으면 위아래로 쌓는다.
+                    let cards = sizeClass == .compact
+                        ? AnyLayout(VStackLayout(spacing: 12))
+                        : AnyLayout(HStackLayout(alignment: .top, spacing: 12))
+                    cards {
                         freeCard
                         paidCard(.plus)
                         paidCard(.pro)
@@ -134,17 +138,28 @@ struct PaywallView: View {
     private var freeCard: some View {
         card(.free) {
             EmptyView()
+        } detail: {
+            // 무료로 되는 것을 칸 안에 적는다. 이름만 있으면 칸 가운데가 비어 보인다.
+            // ⚠️ 카탈로그 키가 숫자 10 을 글로 담고 있다. LectureQSpec.freeLectureLimit 을 바꾸면 이 글도 함께 바꾼다.
+            Text("강의 10개까지, 질문을 남기고 답을 찾아 배운 점으로 정리해 보세요.",
+                 comment: "Paywall: free tier tagline")
+                .scaledFont(.body)
+                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
         }
     }
 
     private func paidCard(_ tier: LectureQTier) -> some View {
         card(tier) {
             purchaseArea(tier)
+        } detail: {
+            EmptyView()
         }
     }
 
-    private func card<Footer: View>(_ tier: LectureQTier,
-                                    @ViewBuilder footer: () -> Footer) -> some View {
+    private func card<Footer: View, Detail: View>(_ tier: LectureQTier,
+                                                  @ViewBuilder footer: () -> Footer,
+                                                  @ViewBuilder detail: () -> Detail) -> some View {
         let current = purchases.tier == tier
         let included = purchases.tier > tier && tier != .free
         let emphasized = highlight.map { $0.tier == tier } ?? (tier == .pro)
@@ -162,6 +177,7 @@ struct PaywallView: View {
                         .background(Color.accentColor, in: Capsule())
                 }
             }
+            detail()
             Spacer(minLength: 0)
             if current {
                 Label("지금 쓰는 중", systemImage: "checkmark.seal.fill")
