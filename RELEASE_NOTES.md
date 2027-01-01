@@ -7,8 +7,10 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 ### 앱스토어 (한국어)
 
+알림을 눌렀을 때 앱이 꺼지던 문제를 고쳤어요
+아이폰에서 요금제를 한눈에 비교할 수 있어요
+그래프의 확대와 축소 단추가 제대로 보여요
 작던 글자를 키워 더 읽기 편해졌어요
-알림을 눌러도 앱이 꺼지지 않아요
 
 ### App Store (Arabic)
 
@@ -17,13 +19,17 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 ### App Store (en)
 
-Small text is now larger, easier to read
-Tapping a notification no longer crashes
+Fixed a crash when tapping a notification
+Plans are easier to compare on iPhone
+Zoom buttons in the graph now show correctly
+Small text is larger and easier to read
 
 ### App Store (en-GB)
 
-Small text is now larger, easier to read
-Tapping a notification no longer crashes
+Fixed a crash when tapping a notification
+Plans are easier to compare on iPhone
+Zoom buttons in the graph now show correctly
+Small text is larger and easier to read
 
 ### App Store (zh-Hans)
 
